@@ -26,7 +26,27 @@ const concat = (name, files) => {
 }
 function deliver(name, options, w, h, seconds, count = 0) {
   const tmp = work + name + '.part.mp4'
-  ff([...options, '-c:v', 'copy', ...audio, '-movflags', '+faststart', tmp])
+  // VideoToolbox may retain the matrix while omitting transfer and primaries.
+  // Mark both the H.264 signal and the MP4 container without encoding pixels again.
+  ff([
+    ...options,
+    '-c:v',
+    'copy',
+    '-bsf:v',
+    'h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0',
+    '-colorspace',
+    'bt709',
+    '-color_primaries',
+    'bt709',
+    '-color_trc',
+    'bt709',
+    '-color_range',
+    'tv',
+    ...audio,
+    '-movflags',
+    '+faststart',
+    tmp,
+  ])
   const { streams, chapters } = probe(tmp)
   const v = streams.find((s) => s.codec_type === 'video'),
     a = streams.find((s) => s.codec_type === 'audio')
@@ -34,6 +54,7 @@ function deliver(name, options, w, h, seconds, count = 0) {
     [v.width, v.height, v.avg_frame_rate, v.pix_fmt, v.color_space, +v.nb_frames, +v.duration],
     [w, h, '50/1', 'yuv420p', 'bt709', seconds * 50, seconds],
   )
+  assert.deepEqual([v.color_primaries, v.color_transfer, v.color_range], ['bt709', 'bt709', 'tv'])
   assert.equal(+a.sample_rate, 48000)
   assert.equal(a.channels, 2)
   assert(Math.abs(+a.duration - seconds) < 0.025)
