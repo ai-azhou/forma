@@ -1,0 +1,256 @@
+{
+  "$schema": "../../agent/project.schema.json",
+  "variants": [
+    {
+      "name": "alloy-wide",
+      "look": "alloy",
+      "style": "nocturne",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30
+    },
+    {
+      "name": "alloy-tall",
+      "look": "alloy",
+      "style": "nocturne",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    {
+      "name": "ember-wide",
+      "look": "ember",
+      "style": "nocturne",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30
+    },
+    {
+      "name": "ember-tall",
+      "look": "ember",
+      "style": "nocturne",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    {
+      "name": "opal-wide",
+      "look": "opal",
+      "style": "nocturne",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30
+    },
+    {
+      "name": "opal-tall",
+      "look": "opal",
+      "style": "nocturne",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    }
+  ],
+  "tracks": [
+    {
+      "file": "film/v4/Score.wav",
+      "role": "score",
+      "gain": 0.88,
+      "offset": 24,
+      "fadeIn": 0.08,
+      "fadeOut": 0.57
+    },
+    {
+      "file": "film/v4/Foley.wav",
+      "role": "fx",
+      "gain": 0.93,
+      "offset": 24,
+      "fadeIn": 0.08,
+      "fadeOut": 0.57
+    }
+  ],
+  "shots": [
+    {
+      "seconds": 4.5,
+      "layers": [
+        {
+          "id": "x:palette",
+          "fadeIn": 0.17,
+          "fadeOut": 0.43,
+          "looks": {
+            "alloy": {
+              "finish": "chrome",
+              "text": "Alloy",
+              "detail": "01 / 03",
+              "ink": "#272831",
+              "color": "#8e9ab2",
+              "items": [
+                "POLISHED CHROME"
+              ],
+              "rig": {
+                "azimuth": [
+                  [
+                    0,
+                    -51
+                  ],
+                  [
+                    1.67,
+                    -17
+                  ],
+                  [
+                    4.5,
+                    82
+                  ]
+                ],
+                "dolly": [
+                  [
+                    0,
+                    3.64
+                  ],
+                  [
+                    1.67,
+                    4.82
+                  ],
+                  [
+                    3.28,
+                    4.89
+                  ],
+                  [
+                    4.5,
+                    4.13
+                  ]
+                ],
+                "spin": 31,
+                "sweep": [
+                  [
+                    0,
+                    -0.67
+                  ],
+                  [
+                    4.5,
+                    3.86
+                  ]
+                ],
+                "paper": 0.44,
+                "power": 0.73
+              }
+            },
+            "ember": {
+              "finish": "ceramic",
+              "text": "Ember",
+              "detail": "02 / 03",
+              "ink": "#fff6d9",
+              "color": "#e83707",
+              "items": [
+                "FIRED CERAMIC"
+              ],
+              "rig": {
+                "azimuth": [
+                  [
+                    0,
+                    -51
+                  ],
+                  [
+                    1.67,
+                    -17
+                  ],
+                  [
+                    4.5,
+                    82
+                  ]
+                ],
+                "dolly": [
+                  [
+                    0,
+                    3.64
+                  ],
+                  [
+                    1.67,
+                    4.82
+                  ],
+                  [
+                    3.28,
+                    4.89
+                  ],
+                  [
+                    4.5,
+                    4.13
+                  ]
+                ],
+                "spin": -26,
+                "sweep": [
+                  [
+                    0,
+                    -0.67
+                  ],
+                  [
+                    4.5,
+                    3.86
+                  ]
+                ],
+                "paper": 0.05,
+                "power": 0.86
+              }
+            },
+            "opal": {
+              "finish": "glass",
+              "text": "Opal",
+              "detail": "03 / 03",
+              "ink": "#e9e2ff",
+              "color": "#8a75ff",
+              "items": [
+                "OPTICAL GLASS"
+              ],
+              "rig": {
+                "azimuth": [
+                  [
+                    0,
+                    -51
+                  ],
+                  [
+                    1.67,
+                    -17
+                  ],
+                  [
+                    4.5,
+                    82
+                  ]
+                ],
+                "dolly": [
+                  [
+                    0,
+                    3.64
+                  ],
+                  [
+                    1.67,
+                    4.82
+                  ],
+                  [
+                    3.28,
+                    4.89
+                  ],
+                  [
+                    4.5,
+                    4.13
+                  ]
+                ],
+                "spin": 12,
+                "sweep": [
+                  [
+                    0,
+                    -0.67
+                  ],
+                  [
+                    4.5,
+                    3.86
+                  ]
+                ],
+                "paper": 0.24,
+                "power": 0.62
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

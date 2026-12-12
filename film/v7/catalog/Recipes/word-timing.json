@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "design": {
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9",
+    "background": "#07090e",
+    "surface": "#16191f",
+    "face": "sans",
+    "radius": 9,
+    "tracking": -0.045,
+    "weight": 365,
+    "motion": 1,
+    "preset": "light-sans"
+  },
+  "width": 768,
+  "height": 432,
+  "fps": 24,
+  "alpha": false,
+  "duration": 3,
+  "layers": [
+    {
+      "y": 0.51,
+      "id": "karaoke",
+      "color": "#ff9d66",
+      "fadeOut": 0.115,
+      "captionStyle": "editorial",
+      "weight": 375,
+      "size": 149,
+      "start": 0,
+      "duration": 3,
+      "text": "让每个词都跟上声音",
+      "items": [
+        "让",
+        "每个词",
+        "都跟上",
+        "声音"
+      ],
+      "starts": [
+        0,
+        0.38,
+        1.3,
+        2.02
+      ],
+      "ends": [
+        0.37,
+        1.15,
+        1.99,
+        3
+      ]
+    }
+  ],
+  "background": "#171619"
+}

@@ -1,0 +1,190 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "stack",
+      "start": 0,
+      "duration": 1,
+      "design": {
+        "accent": "#c4ccff",
+        "ink": "#ffffff",
+        "background": "#283ae1",
+        "surface": "#16191f",
+        "face": "sans",
+        "radius": 9,
+        "tracking": -0.045,
+        "weight": 365,
+        "motion": 1,
+        "preset": "light-sans"
+      },
+      "layers": [
+        {
+          "id": "label",
+          "text": "█",
+          "x": 0.5,
+          "y": 0.5,
+          "size": 3600,
+          "ink": "#283ae1"
+        },
+        {
+          "id": "mark",
+          "size": 223,
+          "x": 0.288,
+          "y": 0.51,
+          "start": 0,
+          "duration": 1,
+          "color": "#ffffff"
+        },
+        {
+          "id": "label",
+          "text": "Forma",
+          "x": 0.584,
+          "y": 0.51,
+          "size": 275,
+          "weight": 410,
+          "zoom": [
+            [
+              0,
+              0.92
+            ],
+            [
+              1,
+              1.04
+            ]
+          ],
+          "start": 0,
+          "duration": 1,
+          "color": "#ffffff"
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "start": 1,
+      "duration": 1,
+      "design": {
+        "accent": "#c4ccff",
+        "ink": "#222229",
+        "background": "#eeeae2",
+        "surface": "#16191f",
+        "face": "sans",
+        "radius": 9,
+        "tracking": -0.045,
+        "weight": 365,
+        "motion": 1,
+        "preset": "light-sans"
+      },
+      "layers": [
+        {
+          "id": "label",
+          "text": "█",
+          "x": 0.5,
+          "y": 0.5,
+          "size": 3600,
+          "ink": "#eeeae2"
+        },
+        {
+          "id": "mark",
+          "size": 223,
+          "x": 0.288,
+          "y": 0.51,
+          "start": 0,
+          "duration": 1,
+          "color": "#222229"
+        },
+        {
+          "id": "label",
+          "text": "Forma",
+          "x": 0.584,
+          "y": 0.51,
+          "size": 275,
+          "weight": 410,
+          "zoom": [
+            [
+              0,
+              0.92
+            ],
+            [
+              1,
+              1.04
+            ]
+          ],
+          "start": 0,
+          "duration": 1,
+          "color": "#222229"
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "start": 2,
+      "duration": 1,
+      "design": {
+        "accent": "#c4ccff",
+        "ink": "#ff9d66",
+        "background": "#17161d",
+        "surface": "#16191f",
+        "face": "sans",
+        "radius": 9,
+        "tracking": -0.045,
+        "weight": 365,
+        "motion": 1,
+        "preset": "light-sans"
+      },
+      "layers": [
+        {
+          "id": "label",
+          "text": "█",
+          "x": 0.5,
+          "y": 0.5,
+          "size": 3600,
+          "ink": "#17161d"
+        },
+        {
+          "id": "mark",
+          "size": 223,
+          "x": 0.288,
+          "y": 0.51,
+          "start": 0,
+          "duration": 1,
+          "color": "#ff9d66"
+        },
+        {
+          "id": "label",
+          "text": "Forma",
+          "x": 0.584,
+          "y": 0.51,
+          "size": 275,
+          "weight": 410,
+          "zoom": [
+            [
+              0,
+              0.92
+            ],
+            [
+              1,
+              1.04
+            ]
+          ],
+          "start": 0,
+          "duration": 1,
+          "color": "#ff9d66"
+        }
+      ]
+    }
+  ]
+}

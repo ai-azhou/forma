@@ -1,0 +1,84 @@
+{
+  "name": "forma-motion",
+  "version": "7.0.0",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "files": [
+    "lib",
+    "README.md",
+    "fonts",
+    "fonts.css",
+    "agent",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js"
+    },
+    "./fonts.css": "./fonts.css",
+    "./catalog.json": "./agent/catalog.json"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "scripts": {
+    "start": "vite --host 127.0.0.1",
+    "check": "tsc --noEmit",
+    "build": "npm run check && npm run lib && vite build",
+    "render": "node scripts/render.mjs",
+    "test": "npm run check && npm run lib && node --test scripts/test.mjs scripts/test-motion5.mjs scripts/workflow5.test.mjs scripts/sound5.test.mjs scripts/test-motion6.mjs scripts/light.test.mjs scripts/release.test.mjs scripts/editions.test.mjs film/v7/catalog/catalog.test.mjs",
+    "prepack": "npm run lib",
+    "lib": "tsc -p tsconfig.lib.json && node scripts/plates.mjs && node scripts/agent.mjs index",
+    "agent": "node scripts/agent.mjs",
+    "launch:v3": "node film/v3/cut.mjs && node scripts/agent.mjs render examples/v3/Launch.json --jobs 4 --out output/V3/Forma-Refraction.mp4",
+    "lesson": "node scripts/agent.mjs project examples/v3/Lesson.project.json --out output/V3/Lesson",
+    "samples": "node scripts/agent.mjs batch --ids streak,gobo,inflect,branch,handset,verbatim,attention,pursuit,planes --alpha --seconds 3 --width 1920 --height 1080 --fps 30 --out output/V3/Alpha",
+    "depth": "node scripts/agent.mjs render examples/v3/Depth.json --out output/V3/Rack-Focus.mp4",
+    "take": "node scripts/agent.mjs project examples/v3/Take.project.json --out output/V3/Take",
+    "launch:v4": "node film/v4/cut.mjs && node scripts/agent.mjs render examples/v4/Launch.json --jobs 4 --out output/V4/Forma-One-Take.mp4 && node film/v4/master.mjs",
+    "looks": "node scripts/agent.mjs project examples/v4/Campaign.project.json --out output/V4/Looks --jobs 2",
+    "display": "node scripts/agent.mjs render examples/v4/Display.json --jobs 2 --out output/V4/Display.mp4",
+    "studio:alpha": "node scripts/agent.mjs batch --alpha --width 1920 --height 1080 --fps 30 --seconds 3 --ids lens-stack,alloy-mark,studio-key,lamella,arc-glass,filament --out output/V4/Alpha --jobs 2",
+    "camera": "node scripts/agent.mjs render examples/v4/Camera.json --jobs 2 --out output/V4/Camera.mp4",
+    "identity": "node scripts/agent.mjs render examples/v4/Identity.json --jobs 3 --out output/V4/Identity.mp4",
+    "film:render": "node film/v7/render.mjs",
+    "film:master": "node film/v7/master.mjs",
+    "film:catalog": "node film/v7/catalog/build.mjs && node film/v7/catalog/check.mjs",
+    "film:score": "python3 film/v7/sound/bed.py",
+    "film:all": "npm run lib && npm run film:render -- Wide && npm run film:render -- Tall && npm run film:render -- Tall-EN && npm run film:catalog && npm run film:score && npm run film:master"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "0.180.0",
+    "ajv": "^8.20.0",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.90.0",
+    "playwright": "^1.60.0",
+    "prettier": "^3.10.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "5.9",
+    "vite": "^7.3.8"
+  },
+  "description": "Frame-driven React motion graphics for video and transparent overlays",
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ai-azhou/forma.git"
+  },
+  "homepage": "https://github.com/ai-azhou/forma#readme",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

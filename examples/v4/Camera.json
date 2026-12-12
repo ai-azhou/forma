@@ -1,0 +1,145 @@
+{
+  "$schema": "../../agent/recipe.schema.json",
+  "duration": 4,
+  "width": 1920,
+  "height": 810,
+  "fps": 60,
+  "background": "#030307",
+  "layers": [
+    {
+      "id": "arc-glass",
+      "start": 0,
+      "duration": 4,
+      "rig": {
+        "azimuth": [
+          [
+            0,
+            -127
+          ],
+          [
+            4,
+            71
+          ]
+        ],
+        "elevation": [
+          [
+            0,
+            12
+          ],
+          [
+            2.67,
+            6.8
+          ],
+          [
+            4,
+            14
+          ]
+        ],
+        "sweep": [
+          [
+            0,
+            0.25
+          ],
+          [
+            4,
+            2.71
+          ]
+        ],
+        "spin": 33,
+        "dolly": 3.92,
+        "fov": [
+          [
+            0,
+            39
+          ],
+          [
+            4,
+            30
+          ]
+        ],
+        "paper": 0,
+        "power": 0.67,
+        "iris": 0.36
+      },
+      "view": "set",
+      "fadeIn": 0.18,
+      "fadeOut": 0.21
+    },
+    {
+      "id": "x:finder",
+      "start": 0,
+      "duration": 4,
+      "rig": {
+        "azimuth": [
+          [
+            0,
+            -127
+          ],
+          [
+            4,
+            71
+          ]
+        ],
+        "elevation": [
+          [
+            0,
+            12
+          ],
+          [
+            2.67,
+            6.8
+          ],
+          [
+            4,
+            14
+          ]
+        ],
+        "sweep": [
+          [
+            0,
+            0.25
+          ],
+          [
+            4,
+            2.71
+          ]
+        ],
+        "spin": 33,
+        "dolly": 3.92,
+        "fov": [
+          [
+            0,
+            39
+          ],
+          [
+            4,
+            30
+          ]
+        ],
+        "paper": 0,
+        "power": 0.67,
+        "iris": 0.36
+      },
+      "color": "#6485ff",
+      "fadeOut": 0.21
+    }
+  ],
+  "tracks": [
+    {
+      "file": "film/v4/Score.wav",
+      "role": "score",
+      "gain": 0.88,
+      "offset": 16,
+      "fadeIn": 0.04,
+      "fadeOut": 0.21
+    },
+    {
+      "file": "film/v4/Foley.wav",
+      "role": "fx",
+      "gain": 0.93,
+      "offset": 16,
+      "fadeIn": 0.04,
+      "fadeOut": 0.21
+    }
+  ]
+}

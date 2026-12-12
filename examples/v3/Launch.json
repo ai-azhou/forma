@@ -1,0 +1,1064 @@
+{
+  "$schema": "../../agent/recipe.schema.json",
+  "duration": 56,
+  "width": 2560,
+  "height": 1080,
+  "fps": 60,
+  "background": "#040508",
+  "tracks": [
+    {
+      "file": "film/v3/Score.wav",
+      "role": "score",
+      "gain": 1.04
+    },
+    {
+      "file": "film/v3/Foley.wav",
+      "role": "fx",
+      "gain": 0.93
+    }
+  ],
+  "layers": [
+    {
+      "id": "photon",
+      "start": 0,
+      "duration": 3.8,
+      "y": 0.76,
+      "scale": 0.57,
+      "speed": 0.56,
+      "fadeIn": 0.91,
+      "fadeOut": 0.39,
+      "color": "#ff7435",
+      "zoom": [
+        [
+          0,
+          0.11
+        ],
+        [
+          1.7,
+          0.58
+        ],
+        [
+          3.18,
+          0.62
+        ],
+        [
+          3.8,
+          1.93
+        ]
+      ]
+    },
+    {
+      "id": "luma-dust",
+      "start": 0,
+      "duration": 3.54,
+      "intensity": 1.36,
+      "opacity": 0.51,
+      "fadeIn": 0.36,
+      "fadeOut": 0.23,
+      "color": "#ffd2a5"
+    },
+    {
+      "id": "x:headline",
+      "start": 0.32,
+      "duration": 3.21,
+      "text": "光，为什么会转弯？",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "y": 0.408,
+      "size": 141,
+      "weight": 515,
+      "detail": "TAKE  01     /     00.00",
+      "values": [
+        6,
+        7
+      ],
+      "zoom": [
+        [
+          0,
+          0.94
+        ],
+        [
+          3.21,
+          1.06
+        ]
+      ],
+      "fadeOut": 0.24
+    },
+    {
+      "id": "x:session",
+      "start": 3.43,
+      "duration": 4.18,
+      "color": "#ff7435",
+      "opacity": 0.46,
+      "camera": {
+        "pitch": [
+          [
+            0,
+            55
+          ],
+          [
+            2.82,
+            23
+          ],
+          [
+            4.18,
+            0
+          ]
+        ],
+        "yaw": [
+          [
+            0,
+            -17
+          ],
+          [
+            3.6,
+            10
+          ]
+        ],
+        "roll": [
+          [
+            0,
+            -13
+          ],
+          [
+            3.5,
+            4
+          ]
+        ],
+        "zoom": [
+          [
+            0,
+            2.78
+          ],
+          [
+            1.6,
+            1.41
+          ],
+          [
+            3.04,
+            1
+          ],
+          [
+            4.15,
+            0.48
+          ]
+        ],
+        "pan": [
+          [
+            0,
+            0.64,
+            0.3
+          ],
+          [
+            2,
+            0.34,
+            0.57
+          ],
+          [
+            3.5,
+            0.5,
+            0.5
+          ]
+        ],
+        "shake": 0.58
+      },
+      "fadeOut": 0.31
+    },
+    {
+      "id": "x:headline",
+      "start": 3.5,
+      "duration": 1,
+      "text": "对字幕。",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "size": 205,
+      "weight": 740,
+      "values": [
+        0
+      ],
+      "speed": 2.62
+    },
+    {
+      "id": "x:headline",
+      "start": 4.5,
+      "duration": 1,
+      "text": "补图解。",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "size": 205,
+      "weight": 740,
+      "values": [
+        0
+      ],
+      "speed": 2.62
+    },
+    {
+      "id": "x:headline",
+      "start": 5.5,
+      "duration": 1,
+      "text": "改竖版。",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "size": 205,
+      "weight": 740,
+      "values": [
+        0
+      ],
+      "speed": 2.62
+    },
+    {
+      "id": "x:headline",
+      "start": 6.5,
+      "duration": 1.24,
+      "text": "再剪一遍？",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "size": 223,
+      "speed": 2.46,
+      "fadeOut": 0.15
+    },
+    {
+      "id": "iris-drive",
+      "start": 7.69,
+      "duration": 0.46,
+      "offset": 1.08,
+      "speed": 2.6,
+      "zoom": [
+        [
+          0,
+          3.9
+        ],
+        [
+          0.46,
+          0.5
+        ]
+      ],
+      "fadeIn": 0.11
+    },
+    {
+      "id": "monument",
+      "start": 8,
+      "duration": 4.08,
+      "x": 0.305,
+      "offset": 0.83,
+      "zoom": [
+        [
+          0,
+          2.6
+        ],
+        [
+          0.74,
+          1.08
+        ],
+        [
+          3.76,
+          0.98
+        ],
+        [
+          4.08,
+          1.15
+        ]
+      ],
+      "turn": [
+        [
+          0,
+          -0.072
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "fadeOut": 0.22
+    },
+    {
+      "id": "x:sigil",
+      "start": 8.66,
+      "duration": 3.32,
+      "x": 0.713,
+      "y": 0.466,
+      "scale": 0.76,
+      "ink": "#0b0a0c",
+      "color": "#0b0a0c",
+      "items": [
+        "M O T I O N    S Y S T E M"
+      ],
+      "fadeOut": 0.19
+    },
+    {
+      "id": "streak",
+      "start": 8,
+      "duration": 1.35,
+      "color": "#ffd2a5",
+      "speed": 1.45,
+      "fadeOut": 0.48,
+      "opacity": 0.68
+    },
+    {
+      "id": "veil",
+      "start": 11.95,
+      "duration": 3.29,
+      "opacity": 0.33,
+      "color": "#3859a0",
+      "fadeIn": 0.15,
+      "fadeOut": 0.22
+    },
+    {
+      "id": "luma-dust",
+      "start": 12,
+      "duration": 3.23,
+      "intensity": 1.36,
+      "opacity": 0.51,
+      "fadeIn": 0.36,
+      "fadeOut": 0.23,
+      "color": "#ffd2a5"
+    },
+    {
+      "id": "label",
+      "start": 12.03,
+      "duration": 2.94,
+      "text": "DIRECT   /   AGENT",
+      "size": 27,
+      "x": 0.5,
+      "y": 0.321,
+      "fadeIn": 0.17,
+      "fadeOut": 0.12,
+      "ink": "#ffd2a5"
+    },
+    {
+      "id": "assistant",
+      "start": 12,
+      "duration": 3.05,
+      "text": "标出折射角，做三种风格，横竖版都要。",
+      "color": "#ffc27e",
+      "speed": 0.93,
+      "zoom": [
+        [
+          0,
+          1.35
+        ],
+        [
+          2.66,
+          1.86
+        ],
+        [
+          3.05,
+          3.74
+        ]
+      ],
+      "fadeOut": 0.17
+    },
+    {
+      "id": "wafer",
+      "start": 15,
+      "duration": 1.22,
+      "color": "#ffc581",
+      "zoom": [
+        [
+          0,
+          0.88
+        ],
+        [
+          0.64,
+          1.31
+        ],
+        [
+          1.22,
+          3.71
+        ]
+      ],
+      "turn": [
+        [
+          0,
+          -0.28
+        ],
+        [
+          1.22,
+          0.41
+        ]
+      ],
+      "fadeOut": 0.19
+    },
+    {
+      "id": "terminal",
+      "start": 16,
+      "duration": 2.12,
+      "color": "#967950",
+      "opacity": 0.13
+    },
+    {
+      "id": "branch",
+      "start": 16,
+      "duration": 2.05,
+      "items": [
+        "切分口播",
+        "标出折射角",
+        "套用风格",
+        "多版输出"
+      ],
+      "color": "#ff7435",
+      "scale": 1.18,
+      "speed": 1.26,
+      "fadeOut": 0.12
+    },
+    {
+      "id": "jumpcut",
+      "start": 18,
+      "duration": 2.13,
+      "color": "#ff7435",
+      "y": 0.57,
+      "scale": 1.18,
+      "fadeOut": 0.18
+    },
+    {
+      "id": "x:headline",
+      "start": 18,
+      "duration": 2,
+      "text": "剪掉停顿",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "size": 77,
+      "y": 0.216,
+      "detail": "01   /   ROUGH CUT",
+      "speed": 1.71,
+      "fadeOut": 0.14
+    },
+    {
+      "id": "x:prism",
+      "start": 19.9,
+      "duration": 4.9,
+      "fadeIn": 0.27,
+      "zoom": [
+        [
+          0,
+          2.55
+        ],
+        [
+          1.66,
+          1.03
+        ],
+        [
+          3.69,
+          1.07
+        ],
+        [
+          4.9,
+          1.91
+        ]
+      ],
+      "turn": [
+        [
+          0,
+          -0.15
+        ],
+        [
+          1.9,
+          0
+        ],
+        [
+          4.9,
+          0.065
+        ]
+      ],
+      "offset": 0.02,
+      "speed": 0.79,
+      "fadeOut": 0.22
+    },
+    {
+      "id": "luma-dust",
+      "start": 20,
+      "duration": 4.77,
+      "intensity": 1.36,
+      "opacity": 0.51,
+      "fadeIn": 0.36,
+      "fadeOut": 0.23,
+      "color": "#ffd2a5"
+    },
+    {
+      "id": "label",
+      "start": 20.43,
+      "duration": 4.05,
+      "text": "02   /   OPTICS",
+      "size": 27,
+      "x": 0.148,
+      "y": 0.888,
+      "fadeIn": 0.17,
+      "fadeOut": 0.12,
+      "ink": "#f5f5f2"
+    },
+    {
+      "id": "label",
+      "start": 20.43,
+      "duration": 4.05,
+      "text": "光的折射",
+      "size": 27,
+      "x": 0.884,
+      "y": 0.888,
+      "fadeIn": 0.17,
+      "fadeOut": 0.12,
+      "ink": "#ffd2a5"
+    },
+    {
+      "id": "streak",
+      "start": 20.02,
+      "duration": 1.58,
+      "color": "#ffd2a5",
+      "opacity": 0.34,
+      "fadeOut": 0.29,
+      "offset": 0.21
+    },
+    {
+      "id": "x:ray",
+      "start": 24.56,
+      "duration": 3.67,
+      "x": 0.644,
+      "scale": 0.91,
+      "amount": 1.5,
+      "values": [
+        45
+      ],
+      "color": "#ff7435",
+      "fadeIn": 0.24,
+      "fadeOut": 0.2
+    },
+    {
+      "id": "x:headline",
+      "start": 24.68,
+      "duration": 3.45,
+      "text": "光速变慢，",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "detail": "AIR     →     GLASS",
+      "x": 0.22,
+      "y": 0.403,
+      "size": 117,
+      "weight": 520,
+      "fadeOut": 0.22
+    },
+    {
+      "id": "x:headline",
+      "start": 24.98,
+      "duration": 3.15,
+      "text": "方向改变。",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "x": 0.22,
+      "y": 0.566,
+      "size": 117,
+      "weight": 520,
+      "values": [
+        0,
+        1
+      ],
+      "fadeOut": 0.22
+    },
+    {
+      "id": "label",
+      "start": 25.52,
+      "duration": 2.6,
+      "text": "n₁ sin θ₁  =  n₂ sin θ₂",
+      "size": 37,
+      "x": 0.222,
+      "y": 0.714,
+      "fadeIn": 0.17,
+      "fadeOut": 0.12,
+      "ink": "#ffd2a5"
+    },
+    {
+      "id": "planes",
+      "start": 28,
+      "duration": 2.77,
+      "items": [
+        "01   光场",
+        "02   图解",
+        "03   文字"
+      ],
+      "layers": [
+        {
+          "id": "photon",
+          "slot": 0,
+          "color": "#ff7435"
+        },
+        {
+          "id": "x:ray",
+          "slot": 1,
+          "scale": 0.86,
+          "color": "#9ac6ff"
+        },
+        {
+          "id": "x:headline",
+          "slot": 2,
+          "text": "折射",
+          "detail": "REFRACTION",
+          "size": 276,
+          "color": "#ff7435"
+        }
+      ],
+      "scale": 1.17,
+      "light": {
+        "power": 0.91,
+        "path": [
+          [
+            0,
+            -0.23,
+            0.42
+          ],
+          [
+            1.84,
+            0.71,
+            0.29
+          ],
+          [
+            2.74,
+            1,
+            0.58
+          ]
+        ],
+        "height": 610,
+        "ambient": 0.68,
+        "gloss": 0.29
+      },
+      "fadeOut": 0.23
+    },
+    {
+      "id": "label",
+      "start": 28.04,
+      "duration": 2.63,
+      "text": "03   /   镜头  ·  布光  ·  合成",
+      "size": 27,
+      "x": 0.5,
+      "y": 0.9,
+      "fadeIn": 0.17,
+      "fadeOut": 0.12,
+      "ink": "#f5f5f2"
+    },
+    {
+      "id": "gobo",
+      "start": 30.51,
+      "duration": 1.72,
+      "color": "#ad886d",
+      "fadeIn": 0.22,
+      "fadeOut": 0.23,
+      "intensity": 0.71
+    },
+    {
+      "id": "x:headline",
+      "start": 30.56,
+      "duration": 1.56,
+      "text": "换一种讲法。",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "detail": "SAME   SCRIPT",
+      "size": 158,
+      "values": [
+        0,
+        1
+      ],
+      "fadeOut": 0.1,
+      "speed": 1.67
+    },
+    {
+      "id": "x:edition",
+      "start": 32,
+      "duration": 2,
+      "design": {
+        "accent": "#ff7637",
+        "ink": "#fffbef",
+        "background": "#07090e",
+        "surface": "#16191f",
+        "face": "sans",
+        "radius": 27,
+        "tracking": -0.052,
+        "weight": 595,
+        "motion": 1
+      },
+      "detail": "NOCTURNE",
+      "camera": {
+        "zoom": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1.038
+          ]
+        ]
+      },
+      "speed": 1.25
+    },
+    {
+      "id": "x:edition",
+      "start": 34,
+      "duration": 2,
+      "design": {
+        "accent": "#ad3720",
+        "ink": "#241e16",
+        "background": "#eee9df",
+        "surface": "#fffcf3",
+        "face": "serif",
+        "radius": 3,
+        "tracking": -0.024,
+        "weight": 450,
+        "motion": 0.78
+      },
+      "detail": "FOLIO",
+      "camera": {
+        "zoom": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1.038
+          ]
+        ]
+      },
+      "speed": 1.25
+    },
+    {
+      "id": "x:edition",
+      "start": 36,
+      "duration": 2,
+      "design": {
+        "accent": "#c4ff4e",
+        "ink": "#eff7ff",
+        "background": "#101823",
+        "surface": "#202e3b",
+        "face": "mono",
+        "radius": 8,
+        "tracking": -0.046,
+        "weight": 530,
+        "motion": 1.28
+      },
+      "detail": "RELAY",
+      "camera": {
+        "zoom": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1.038
+          ]
+        ]
+      },
+      "speed": 1.25
+    },
+    {
+      "id": "retrieval",
+      "start": 38,
+      "duration": 1.14,
+      "color": "#ff7435",
+      "speed": 1.8,
+      "scale": 1.19,
+      "offset": 0.25,
+      "fadeOut": 0.12
+    },
+    {
+      "id": "patch",
+      "start": 39,
+      "duration": 1.06,
+      "offset": 0.23,
+      "speed": 1.94,
+      "camera": {
+        "yaw": [
+          [
+            0,
+            -14
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "pitch": 11,
+        "zoom": 1.15
+      },
+      "color": "#93e5b1",
+      "fadeOut": 0.08
+    },
+    {
+      "id": "locator",
+      "start": 40,
+      "duration": 1.13,
+      "scale": 1.22,
+      "color": "#ff7435",
+      "fadeOut": 0.13
+    },
+    {
+      "id": "flywall",
+      "start": 41,
+      "duration": 1.42,
+      "speed": 1.78,
+      "zoom": [
+        [
+          0,
+          0.94
+        ],
+        [
+          1.42,
+          2.3
+        ]
+      ],
+      "fadeOut": 0.22
+    },
+    {
+      "id": "silk",
+      "start": 42,
+      "duration": 4.1,
+      "color": "#76624e",
+      "intensity": 0.41,
+      "fadeIn": 0.22,
+      "fadeOut": 0.24
+    },
+    {
+      "id": "workstation",
+      "start": 42,
+      "duration": 4,
+      "x": 0.364,
+      "y": 0.45,
+      "box": [
+        1380,
+        775
+      ],
+      "text": "16  /  9",
+      "color": "#ff7435",
+      "pointer": [
+        [
+          0,
+          0.14,
+          0.47
+        ],
+        [
+          1.6,
+          0.61,
+          0.53
+        ],
+        [
+          4,
+          0.46,
+          0.51
+        ]
+      ],
+      "layers": [
+        {
+          "id": "x:edition",
+          "design": {
+            "accent": "#ff7637",
+            "ink": "#fffbef",
+            "background": "#07090e",
+            "surface": "#16191f",
+            "face": "sans",
+            "radius": 27,
+            "tracking": -0.052,
+            "weight": 595,
+            "motion": 1
+          }
+        }
+      ],
+      "zoom": [
+        [
+          0,
+          0.65
+        ],
+        [
+          0.89,
+          0.93
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "fadeOut": 0.18
+    },
+    {
+      "id": "handset",
+      "start": 42.46,
+      "duration": 3.54,
+      "x": 0.785,
+      "y": 0.446,
+      "scale": 0.98,
+      "layers": [
+        {
+          "id": "x:edition",
+          "design": {
+            "accent": "#ff7637",
+            "ink": "#fffbef",
+            "background": "#07090e",
+            "surface": "#16191f",
+            "face": "sans",
+            "radius": 27,
+            "tracking": -0.052,
+            "weight": 595,
+            "motion": 1
+          }
+        }
+      ],
+      "pointer": [
+        [
+          0,
+          0.21,
+          0.49
+        ],
+        [
+          1.57,
+          0.67,
+          0.36
+        ],
+        [
+          3.54,
+          0.43,
+          0.58
+        ]
+      ],
+      "fadeOut": 0.18
+    },
+    {
+      "id": "x:headline",
+      "start": 42.58,
+      "duration": 3.42,
+      "text": "一份分镜，横竖同步。",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "size": 69,
+      "y": 0.902,
+      "speed": 1.41,
+      "fadeOut": 0.18
+    },
+    {
+      "id": "x:wall",
+      "start": 46,
+      "duration": 2.14,
+      "fadeOut": 0.12
+    },
+    {
+      "id": "x:headline",
+      "start": 46.02,
+      "duration": 2.04,
+      "text": "180",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "size": 453,
+      "weight": 585,
+      "y": 0.444,
+      "speed": 1.96,
+      "fadeOut": 0.12
+    },
+    {
+      "id": "label",
+      "start": 46.22,
+      "duration": 1.78,
+      "text": "个可编排组件",
+      "size": 56,
+      "x": 0.5,
+      "y": 0.763,
+      "fadeIn": 0.17,
+      "fadeOut": 0.12,
+      "ink": "#f5f5f2",
+      "weight": 550
+    },
+    {
+      "id": "meridian",
+      "start": 48,
+      "duration": 2.07,
+      "color": "#ffd2a5",
+      "offset": 0.34,
+      "zoom": [
+        [
+          0,
+          2.01
+        ],
+        [
+          1.8,
+          1.1
+        ]
+      ],
+      "y": 0.645,
+      "fadeOut": 0.08
+    },
+    {
+      "id": "x:headline",
+      "start": 48.09,
+      "duration": 1.91,
+      "text": "你来讲。",
+      "color": "#ff7435",
+      "ink": "#f5f5f2",
+      "y": 0.245,
+      "intensity": 1,
+      "size": 143,
+      "weight": 510,
+      "fadeOut": 0.18
+    },
+    {
+      "id": "caldera",
+      "start": 50,
+      "duration": 2.4,
+      "color": "#ff9244",
+      "offset": 1.06,
+      "zoom": [
+        [
+          0,
+          1.46
+        ],
+        [
+          2.4,
+          1
+        ]
+      ],
+      "fadeOut": 0.43
+    },
+    {
+      "id": "x:headline",
+      "start": 50,
+      "duration": 2.26,
+      "text": "让画面跟上。",
+      "color": "#ff7435",
+      "ink": "#fff8eb",
+      "size": 126,
+      "intensity": 1,
+      "y": 0.775,
+      "weight": 630,
+      "fadeOut": 0.24
+    },
+    {
+      "id": "streak",
+      "start": 51.74,
+      "duration": 1.67,
+      "offset": 0.42,
+      "color": "#ff7435",
+      "opacity": 0.48,
+      "fadeIn": 0.18,
+      "fadeOut": 0.61
+    },
+    {
+      "id": "x:sigil",
+      "start": 52.04,
+      "duration": 3.96,
+      "y": 0.461,
+      "ink": "#f5f5f2",
+      "color": "#ff7435",
+      "items": [
+        "A G E N T    /    M O T I O N    S Y S T E M"
+      ],
+      "zoom": [
+        [
+          0,
+          0.86
+        ],
+        [
+          1.24,
+          0.94
+        ],
+        [
+          3.96,
+          0.99
+        ]
+      ],
+      "fadeOut": 0.62
+    }
+  ]
+}

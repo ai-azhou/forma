@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "studio-key",
+      "color": "#ff9d66",
+      "rig": {
+        "studio": "soft",
+        "ease": "continuous",
+        "grain": 0.009,
+        "bloom": 0.09,
+        "dolly": 4.38,
+        "azimuth": [
+          [
+            0,
+            -57
+          ],
+          [
+            3,
+            44
+          ]
+        ],
+        "elevation": -21,
+        "iris": 0.4,
+        "split": 0,
+        "bank": -13,
+        "drive": 0.42
+      }
+    }
+  ]
+}

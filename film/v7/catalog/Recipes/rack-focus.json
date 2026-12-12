@@ -1,0 +1,67 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "label",
+      "text": "远景",
+      "x": 0.756,
+      "y": 0.465,
+      "size": 252,
+      "depth": -280,
+      "ink": "#c4ccff"
+    },
+    {
+      "id": "label",
+      "text": "前景",
+      "x": 0.295,
+      "y": 0.565,
+      "size": 235,
+      "depth": 175
+    }
+  ],
+  "camera": {
+    "aperture": 142,
+    "focus": [
+      [
+        0,
+        175
+      ],
+      [
+        0.42,
+        175
+      ],
+      [
+        2.45,
+        -280
+      ],
+      [
+        3,
+        -280
+      ]
+    ],
+    "zoom": [
+      [
+        0,
+        0.95
+      ],
+      [
+        3,
+        1.06
+      ]
+    ]
+  }
+}

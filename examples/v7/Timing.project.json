@@ -1,0 +1,209 @@
+{
+  "$schema": "../../agent/project.schema.json",
+  "quality": "master",
+  "variants": [
+    {
+      "name": "visit",
+      "style": "folio",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25
+    }
+  ],
+  "anchors": {
+    "eyes": {
+      "path": [
+        [
+          0,
+          0.501,
+          0.3
+        ],
+        [
+          1.33,
+          0.503,
+          0.346
+        ],
+        [
+          2.54,
+          0.531,
+          0.444
+        ],
+        [
+          3.62,
+          0.486,
+          0.321
+        ],
+        [
+          4.2,
+          0.484,
+          0.338
+        ]
+      ],
+      "zoom": [
+        [
+          0.8,
+          1
+        ],
+        [
+          1.71,
+          1.017
+        ],
+        [
+          2.75,
+          1.038
+        ],
+        [
+          3.65,
+          1.045
+        ],
+        [
+          4.2,
+          1.045
+        ]
+      ]
+    }
+  },
+  "take": {
+    "file": "examples/v7/Timing.mp4",
+    "in": 0.8,
+    "out": 4.2,
+    "anchor": "eyes"
+  },
+  "wordTimings": [
+    {
+      "text": "Motion",
+      "start": 1.02,
+      "end": 1.42
+    },
+    {
+      "text": "light",
+      "start": 1.42,
+      "end": 1.76
+    },
+    {
+      "text": "space",
+      "start": 1.76,
+      "end": 2.52
+    },
+    {
+      "text": "and",
+      "start": 2.72,
+      "end": 3.06
+    },
+    {
+      "text": "timing",
+      "start": 3.22,
+      "end": 3.66
+    }
+  ],
+  "subtitles": {
+    "id": "karaoke",
+    "captionStyle": "editorial",
+    "size": 43,
+    "y": 0.913,
+    "color": "#f7ebcf",
+    "ink": "#fdf6eb",
+    "weight": 420,
+    "fadeIn": 0.14,
+    "fadeOut": 0.125
+  },
+  "outputs": [
+    "composite",
+    "clean",
+    "overlay"
+  ],
+  "shots": [
+    {
+      "seconds": 3.4,
+      "layers": [
+        {
+          "id": "label",
+          "role": "overlay",
+          "text": "Forma",
+          "x": 0.125,
+          "y": 0.128,
+          "size": 66,
+          "ink": "#FFFFFF",
+          "weight": 400,
+          "design": {
+            "face": "sans",
+            "tracking": -0.045
+          },
+          "start": 0.05,
+          "duration": 2.68,
+          "fadeIn": 0.46,
+          "fadeOut": 0.4,
+          "ease": "continuous",
+          "path": [
+            [
+              0,
+              0.124,
+              0.14
+            ],
+            [
+              0.7,
+              0.124,
+              0.124
+            ],
+            [
+              2.68,
+              0.124,
+              0.124
+            ]
+          ]
+        },
+        {
+          "id": "label",
+          "role": "overlay",
+          "text": "MOTION   /   STUDIO",
+          "x": 0.124,
+          "y": 0.18,
+          "size": 17,
+          "ink": "#F0F0FF",
+          "weight": 415,
+          "design": {
+            "face": "mono",
+            "tracking": 0.078
+          },
+          "start": 0.19,
+          "duration": 2.54,
+          "fadeIn": 0.42,
+          "fadeOut": 0.4
+        },
+        {
+          "id": "karaoke",
+          "role": "overlay",
+          "captionStyle": "editorial",
+          "text": "运镜、光影与节奏。",
+          "items": [
+            "运镜、",
+            "光影",
+            "与",
+            "节奏。"
+          ],
+          "start": 0.26,
+          "duration": 2.99,
+          "y": 0.84,
+          "weight": 400,
+          "size": 67,
+          "ink": "#fffef7",
+          "color": "#ffd88c",
+          "fadeIn": 0.19,
+          "fadeOut": 0.19,
+          "starts": [
+            0.2,
+            1.02,
+            1.66,
+            2.16
+          ],
+          "ends": [
+            1.02,
+            1.66,
+            2.16,
+            2.9
+          ]
+        }
+      ]
+    }
+  ]
+}

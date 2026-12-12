@@ -1,0 +1,135 @@
+{
+  "width": 2160,
+  "height": 3840,
+  "fps": 50,
+  "duration": 60,
+  "layers": [
+    {
+      "id": "x:motion-seven",
+      "start": 0,
+      "duration": 4,
+      "offset": 0,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 4,
+      "duration": 3,
+      "offset": 4,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 7,
+      "duration": 4,
+      "offset": 7,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 11,
+      "duration": 5,
+      "offset": 11,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 16,
+      "duration": 3,
+      "offset": 16,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 19,
+      "duration": 3,
+      "offset": 19,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 22,
+      "duration": 2.5,
+      "offset": 22,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 24.5,
+      "duration": 2.5,
+      "offset": 24.5,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 27,
+      "duration": 4.5,
+      "offset": 27,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 31.5,
+      "duration": 4.5,
+      "offset": 31.5,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 36,
+      "duration": 4,
+      "offset": 36,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 40,
+      "duration": 4,
+      "offset": 40,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 44,
+      "duration": 3,
+      "offset": 44,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 47,
+      "duration": 3,
+      "offset": 47,
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 50,
+      "duration": 6,
+      "offset": 50,
+      "images": [
+        "film/v7/Vertical-Wall.mp4"
+      ],
+      "detail": "zh"
+    },
+    {
+      "id": "x:motion-seven",
+      "start": 56,
+      "duration": 4,
+      "offset": 56,
+      "detail": "zh"
+    }
+  ],
+  "tracks": [
+    {
+      "file": "film/v6/audio/Score.wav",
+      "role": "score",
+      "gain": 1
+    },
+    {
+      "file": "film/v6/audio/Foley.wav",
+      "role": "fx",
+      "gain": 1
+    }
+  ]
+}

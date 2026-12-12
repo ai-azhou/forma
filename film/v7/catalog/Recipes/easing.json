@@ -1,0 +1,69 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "label",
+      "text": "匀速",
+      "x": 0.13,
+      "y": 0.34,
+      "size": 91
+    },
+    {
+      "id": "label",
+      "text": "缓动",
+      "x": 0.13,
+      "y": 0.66,
+      "size": 91
+    },
+    {
+      "id": "mark",
+      "size": 128,
+      "color": "#f6f5f9",
+      "ease": "linear",
+      "path": [
+        [
+          0,
+          0.246,
+          0.34
+        ],
+        [
+          2.89,
+          0.895,
+          0.34
+        ]
+      ]
+    },
+    {
+      "id": "mark",
+      "size": 128,
+      "color": "#c4ccff",
+      "ease": "smooth",
+      "path": [
+        [
+          0,
+          0.246,
+          0.66
+        ],
+        [
+          2.89,
+          0.895,
+          0.66
+        ]
+      ]
+    }
+  ]
+}

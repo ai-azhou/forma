@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../../agent/project.schema.json",
+  "variants": [
+    {
+      "name": "wide",
+      "style": "nocturne",
+      "width": 768,
+      "height": 432,
+      "fps": 24
+    },
+    {
+      "name": "tall",
+      "style": "nocturne",
+      "width": 432,
+      "height": 768,
+      "fps": 24
+    }
+  ],
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "shots": [
+    {
+      "seconds": 3,
+      "layers": [
+        {
+          "id": "footage",
+          "images": [
+            "src/plates/cine144.jpg"
+          ]
+        },
+        {
+          "id": "label",
+          "text": "天光",
+          "x": 0.265,
+          "y": 0.275,
+          "size": 184,
+          "portrait": {
+            "x": 0.5,
+            "y": 0.2,
+            "size": 257
+          },
+          "fadeIn": 0.23
+        }
+      ]
+    }
+  ]
+}

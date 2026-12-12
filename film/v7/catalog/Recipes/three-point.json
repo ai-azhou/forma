@@ -1,0 +1,87 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "alloy-mark",
+      "color": "#535fe4",
+      "rig": {
+        "studio": "soft",
+        "ease": "continuous",
+        "grain": 0.009,
+        "bloom": 0.09,
+        "dolly": 4.6,
+        "azimuth": [
+          [
+            0,
+            -17
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "elevation": 7,
+        "iris": 0.4,
+        "split": 0,
+        "key": [
+          [
+            0,
+            0.16
+          ],
+          [
+            1,
+            1.55
+          ],
+          [
+            2.8,
+            0.44
+          ]
+        ],
+        "fill": [
+          [
+            0,
+            0.08
+          ],
+          [
+            1.45,
+            1.4
+          ],
+          [
+            3,
+            0.31
+          ]
+        ],
+        "rim": [
+          [
+            0,
+            0.08
+          ],
+          [
+            1.6,
+            0.23
+          ],
+          [
+            2.7,
+            2.35
+          ]
+        ],
+        "sweep": 0.85
+      },
+      "finish": "ceramic"
+    }
+  ]
+}

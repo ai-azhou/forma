@@ -1,0 +1,70 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "footage",
+      "images": [
+        "src/plates/cine148.jpg"
+      ],
+      "anchor": "point"
+    },
+    {
+      "id": "pursuit",
+      "anchor": "point",
+      "box": [
+        431,
+        242
+      ],
+      "text": "01",
+      "color": "#e4efff"
+    }
+  ],
+  "anchors": {
+    "point": {
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "path": [
+        [
+          0,
+          0.612,
+          0.45
+        ],
+        [
+          3,
+          0.612,
+          0.45
+        ]
+      ],
+      "zoom": [
+        [
+          0,
+          1
+        ],
+        [
+          1.85,
+          1.82
+        ],
+        [
+          3,
+          1.58
+        ]
+      ]
+    }
+  }
+}

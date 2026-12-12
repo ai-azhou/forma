@@ -1,0 +1,2594 @@
+{
+  "fps": 50,
+  "duration": 408,
+  "frames": 20400,
+  "chapters": [
+    {
+      "page": 1,
+      "start": 0,
+      "end": 6,
+      "title": "光场与背景",
+      "english": "Light fields",
+      "ids": [
+        "pillar",
+        "prism",
+        "silk"
+      ],
+      "groups": [
+        "field"
+      ],
+      "items": [
+        {
+          "index": 1,
+          "id": "pillar",
+          "name": "体积光柱",
+          "group": "field",
+          "description": "让一束光托起开场片名"
+        },
+        {
+          "index": 2,
+          "id": "prism",
+          "name": "三棱光谱",
+          "group": "field",
+          "description": "用分光带引出色彩原理"
+        },
+        {
+          "index": 3,
+          "id": "silk",
+          "name": "褶皱绸缎",
+          "group": "field",
+          "description": "给静态标志铺一层流动绸面"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "start": 6,
+      "end": 12,
+      "title": "光场与背景",
+      "english": "Light fields",
+      "ids": [
+        "aurora",
+        "rays",
+        "veil"
+      ],
+      "groups": [
+        "field"
+      ],
+      "items": [
+        {
+          "index": 4,
+          "id": "aurora",
+          "name": "极光帘",
+          "group": "field",
+          "description": "在夜景标题后拉开彩色光幕"
+        },
+        {
+          "index": 5,
+          "id": "rays",
+          "name": "天光散射",
+          "group": "field",
+          "description": "让高处的光束指向画面主体"
+        },
+        {
+          "index": 6,
+          "id": "veil",
+          "name": "暗紫光幕",
+          "group": "field",
+          "description": "以暗面起伏衬托浅色字幕"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "start": 12,
+      "end": 18,
+      "title": "光场与背景",
+      "english": "Light fields",
+      "ids": [
+        "scanroom",
+        "orb",
+        "beams"
+      ],
+      "groups": [
+        "field"
+      ],
+      "items": [
+        {
+          "index": 7,
+          "id": "scanroom",
+          "name": "扫描空间",
+          "group": "field",
+          "description": "用透视网格交代空间纵深"
+        },
+        {
+          "index": 8,
+          "id": "orb",
+          "name": "光环呼吸",
+          "group": "field",
+          "description": "给语音助手一圈呼吸光"
+        },
+        {
+          "index": 9,
+          "id": "beams",
+          "name": "分段银光",
+          "group": "field",
+          "description": "以银色切面衔接金属特写"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "start": 18,
+      "end": 24,
+      "title": "光场与背景",
+      "english": "Light fields",
+      "ids": [
+        "galaxy",
+        "blinds",
+        "ferro"
+      ],
+      "groups": [
+        "field"
+      ],
+      "items": [
+        {
+          "index": 10,
+          "id": "galaxy",
+          "name": "跃迁星野",
+          "group": "field",
+          "description": "让星点在段落之间加速穿行"
+        },
+        {
+          "index": 11,
+          "id": "blinds",
+          "name": "渐变百叶",
+          "group": "field",
+          "description": "用明暗交替的叶片带出节奏"
+        },
+        {
+          "index": 12,
+          "id": "ferro",
+          "name": "磁流体",
+          "group": "field",
+          "description": "让磁性颗粒随指针聚散"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "start": 24,
+      "end": 30,
+      "title": "光场与背景",
+      "english": "Light fields",
+      "ids": [
+        "terrain",
+        "lightning",
+        "opal"
+      ],
+      "groups": [
+        "field"
+      ],
+      "items": [
+        {
+          "index": 13,
+          "id": "terrain",
+          "name": "等高山脊",
+          "group": "field",
+          "description": "将波动曲线铺成立体山脊"
+        },
+        {
+          "index": 14,
+          "id": "lightning",
+          "name": "分形闪电",
+          "group": "field",
+          "description": "在音乐重拍处划开一道闪电"
+        },
+        {
+          "index": 15,
+          "id": "opal",
+          "name": "珠光薄膜",
+          "group": "field",
+          "description": "用柔和珠光承接浅色画面"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "start": 30,
+      "end": 36,
+      "title": "光场与背景",
+      "english": "Light fields",
+      "ids": [
+        "express",
+        "grainfield",
+        "ripple"
+      ],
+      "groups": [
+        "field"
+      ],
+      "items": [
+        {
+          "index": 16,
+          "id": "express",
+          "name": "霓虹高速",
+          "group": "field",
+          "description": "让光轨贴地掠过速度数字"
+        },
+        {
+          "index": 17,
+          "id": "grainfield",
+          "name": "颗粒渐变",
+          "group": "field",
+          "description": "给纯色片头加细腻的颗粒感"
+        },
+        {
+          "index": 18,
+          "id": "ripple",
+          "name": "波纹网格",
+          "group": "field",
+          "description": "让网格随指针起伏变形"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "start": 36,
+      "end": 42,
+      "title": "光场与背景",
+      "english": "Light fields",
+      "ids": [
+        "chrome",
+        "burst",
+        "ascii"
+      ],
+      "groups": [
+        "field"
+      ],
+      "items": [
+        {
+          "index": 19,
+          "id": "chrome",
+          "name": "液态铬",
+          "group": "field",
+          "description": "用流动的黑白反射表现铬面"
+        },
+        {
+          "index": 20,
+          "id": "burst",
+          "name": "棱镜放射",
+          "group": "field",
+          "description": "从中央向外放射彩光"
+        },
+        {
+          "index": 21,
+          "id": "ascii",
+          "name": "字符天幕",
+          "group": "field",
+          "description": "让光影在字符阵列间流过"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "start": 42,
+      "end": 48,
+      "title": "光场与背景",
+      "english": "Light fields",
+      "ids": [
+        "terminal",
+        "rings",
+        "radar"
+      ],
+      "groups": [
+        "field"
+      ],
+      "items": [
+        {
+          "index": 22,
+          "id": "terminal",
+          "name": "故障终端",
+          "group": "field",
+          "description": "用跳动的字符引入终端演示"
+        },
+        {
+          "index": 23,
+          "id": "rings",
+          "name": "同心涟漪",
+          "group": "field",
+          "description": "从触点向外荡开一组圆环"
+        },
+        {
+          "index": 24,
+          "id": "radar",
+          "name": "雷达扫描",
+          "group": "field",
+          "description": "用旋转扫线引出搜索结果"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "start": 48,
+      "end": 54,
+      "title": "空间形态",
+      "english": "Spatial forms",
+      "ids": [
+        "lens",
+        "foldball",
+        "crystal"
+      ],
+      "groups": [
+        "space"
+      ],
+      "items": [
+        {
+          "index": 25,
+          "id": "lens",
+          "name": "水晶色散球",
+          "group": "space",
+          "description": "以球面折射展示玻璃质感"
+        },
+        {
+          "index": 26,
+          "id": "foldball",
+          "name": "钴蓝折叠球",
+          "group": "space",
+          "description": "让折面翻转露出深浅两面"
+        },
+        {
+          "index": 27,
+          "id": "crystal",
+          "name": "烟晶方块",
+          "group": "space",
+          "description": "用方块的转角展示透光边缘"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "start": 54,
+      "end": 60,
+      "title": "空间形态",
+      "english": "Spatial forms",
+      "ids": [
+        "plasma",
+        "eclipse",
+        "planet"
+      ],
+      "groups": [
+        "space"
+      ],
+      "items": [
+        {
+          "index": 28,
+          "id": "plasma",
+          "name": "等离子核心",
+          "group": "space",
+          "description": "为能量聚合配一颗发光核心"
+        },
+        {
+          "index": 29,
+          "id": "eclipse",
+          "name": "引力透镜",
+          "group": "space",
+          "description": "演示光线绕过暗核时的弯折"
+        },
+        {
+          "index": 30,
+          "id": "planet",
+          "name": "星球日出",
+          "group": "space",
+          "description": "从地平线亮起切入新章节"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "start": 60,
+      "end": 66,
+      "title": "空间形态",
+      "english": "Spatial forms",
+      "ids": [
+        "arcs",
+        "wavecube",
+        "glyph"
+      ],
+      "groups": [
+        "space"
+      ],
+      "items": [
+        {
+          "index": 31,
+          "id": "arcs",
+          "name": "波弧交汇",
+          "group": "space",
+          "description": "用两道相切光弧强调交汇点"
+        },
+        {
+          "index": 32,
+          "id": "wavecube",
+          "name": "波动体素",
+          "group": "space",
+          "description": "让点阵体块随波峰起伏"
+        },
+        {
+          "index": 33,
+          "id": "glyph",
+          "name": "字符球",
+          "group": "space",
+          "description": "用离散字符勾出球的轮廓"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "start": 66,
+      "end": 72,
+      "title": "空间与排版",
+      "english": "Space & type",
+      "ids": [
+        "winding",
+        "globe",
+        "focus-words"
+      ],
+      "groups": [
+        "space",
+        "type"
+      ],
+      "items": [
+        {
+          "index": 34,
+          "id": "winding",
+          "name": "螺旋点阵",
+          "group": "space",
+          "description": "以螺旋轨迹串起连续采样点"
+        },
+        {
+          "index": 35,
+          "id": "globe",
+          "name": "陆地点阵",
+          "group": "space",
+          "description": "让点阵地球转入全球视角"
+        },
+        {
+          "index": 36,
+          "id": "focus-words",
+          "name": "逐词调焦",
+          "group": "type",
+          "description": "逐词移焦突出句子重心"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "start": 72,
+      "end": 78,
+      "title": "动态排版",
+      "english": "Kinetic type",
+      "ids": [
+        "flipboard",
+        "tech-type",
+        "depth"
+      ],
+      "groups": [
+        "type"
+      ],
+      "items": [
+        {
+          "index": 37,
+          "id": "flipboard",
+          "name": "机械翻牌",
+          "group": "type",
+          "description": "用机械翻牌揭晓最终答案"
+        },
+        {
+          "index": 38,
+          "id": "tech-type",
+          "name": "字形测量",
+          "group": "type",
+          "description": "以测量线拆解标题字形"
+        },
+        {
+          "index": 39,
+          "id": "depth",
+          "name": "挤出立体字",
+          "group": "type",
+          "description": "借字侧厚度拉开标题与背景"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "start": 78,
+      "end": 84,
+      "title": "动态排版",
+      "english": "Kinetic type",
+      "ids": [
+        "hinge",
+        "outline",
+        "aftertype"
+      ],
+      "groups": [
+        "type"
+      ],
+      "items": [
+        {
+          "index": 40,
+          "id": "hinge",
+          "name": "铰链折字",
+          "group": "type",
+          "description": "让标题沿折线逐字展开"
+        },
+        {
+          "index": 41,
+          "id": "outline",
+          "name": "路径描字",
+          "group": "type",
+          "description": "先描出轮廓再填满字面"
+        },
+        {
+          "index": 42,
+          "id": "aftertype",
+          "name": "轮廓回声",
+          "group": "type",
+          "description": "给快速出现的短词留下余影"
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "start": 84,
+      "end": 90,
+      "title": "动态排版",
+      "english": "Kinetic type",
+      "ids": [
+        "graphed",
+        "pressure",
+        "arc-type"
+      ],
+      "groups": [
+        "type"
+      ],
+      "items": [
+        {
+          "index": 43,
+          "id": "graphed",
+          "name": "粒子成字",
+          "group": "type",
+          "description": "让散开的粒子汇成片名"
+        },
+        {
+          "index": 44,
+          "id": "pressure",
+          "name": "字重感应",
+          "group": "type",
+          "description": "让指针经过的字局部加粗"
+        },
+        {
+          "index": 45,
+          "id": "arc-type",
+          "name": "曲线跑马灯",
+          "group": "type",
+          "description": "沿波浪路径循环排列短句"
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "start": 90,
+      "end": 96,
+      "title": "动态排版",
+      "english": "Kinetic type",
+      "ids": [
+        "glitch",
+        "glyphline",
+        "seal"
+      ],
+      "groups": [
+        "type"
+      ],
+      "items": [
+        {
+          "index": 46,
+          "id": "glitch",
+          "name": "通道错位",
+          "group": "type",
+          "description": "在信号中断处错开文字色层"
+        },
+        {
+          "index": 47,
+          "id": "glyphline",
+          "name": "字符成像",
+          "group": "type",
+          "description": "用代码字符拼出关键词"
+        },
+        {
+          "index": 48,
+          "id": "seal",
+          "name": "圆形字章",
+          "group": "type",
+          "description": "将频道名绕成旋转印章"
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "start": 96,
+      "end": 102,
+      "title": "动态排版",
+      "english": "Kinetic type",
+      "ids": [
+        "mirror-type",
+        "iridium",
+        "ink-reveal"
+      ],
+      "groups": [
+        "type"
+      ],
+      "items": [
+        {
+          "index": 49,
+          "id": "mirror-type",
+          "name": "流彩字面",
+          "group": "type",
+          "description": "用流彩扫过主标题的笔画"
+        },
+        {
+          "index": 50,
+          "id": "iridium",
+          "name": "镀铬字面",
+          "group": "type",
+          "description": "让金属反光沿品牌字面移动"
+        },
+        {
+          "index": 51,
+          "id": "ink-reveal",
+          "name": "逐字点墨",
+          "group": "type",
+          "description": "按口播停顿逐字显出结论"
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "start": 102,
+      "end": 108,
+      "title": "排版与交互",
+      "english": "Type & interaction",
+      "ids": [
+        "ticker-word",
+        "drop-type",
+        "assistant"
+      ],
+      "groups": [
+        "type",
+        "interaction"
+      ],
+      "items": [
+        {
+          "index": 52,
+          "id": "ticker-word",
+          "name": "弹性换词",
+          "group": "type",
+          "description": "在同一位置轮换多个关键词"
+        },
+        {
+          "index": 53,
+          "id": "drop-type",
+          "name": "重力落字",
+          "group": "type",
+          "description": "让字母错时落下并回弹"
+        },
+        {
+          "index": 54,
+          "id": "assistant",
+          "name": "光核输入条",
+          "group": "interaction",
+          "description": "在录屏旁重现提问动作"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "start": 108,
+      "end": 114,
+      "title": "交互反馈",
+      "english": "Interactions",
+      "ids": [
+        "effort",
+        "keys",
+        "electric"
+      ],
+      "groups": [
+        "interaction"
+      ],
+      "items": [
+        {
+          "index": 55,
+          "id": "effort",
+          "name": "玻璃推杆",
+          "group": "interaction",
+          "description": "演示滑动调节参数的过程"
+        },
+        {
+          "index": 56,
+          "id": "keys",
+          "name": "背光键帽",
+          "group": "interaction",
+          "description": "在操作发生时点亮组合键"
+        },
+        {
+          "index": 57,
+          "id": "electric",
+          "name": "电弧边框",
+          "group": "interaction",
+          "description": "用跳动电弧圈出可点击区域"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "start": 114,
+      "end": 120,
+      "title": "交互反馈",
+      "english": "Interactions",
+      "ids": [
+        "laser",
+        "target",
+        "sparks"
+      ],
+      "groups": [
+        "interaction"
+      ],
+      "items": [
+        {
+          "index": 58,
+          "id": "laser",
+          "name": "激光汇聚",
+          "group": "interaction",
+          "description": "让几道光束汇到操作入口"
+        },
+        {
+          "index": 59,
+          "id": "target",
+          "name": "吸附准星",
+          "group": "interaction",
+          "description": "在指针接近时吸附到目标"
+        },
+        {
+          "index": 60,
+          "id": "sparks",
+          "name": "点击火花",
+          "group": "interaction",
+          "description": "点击瞬间向外弹出短光线"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "start": 120,
+      "end": 126,
+      "title": "交互反馈",
+      "english": "Interactions",
+      "ids": [
+        "dock",
+        "folder",
+        "haptic"
+      ],
+      "groups": [
+        "interaction"
+      ],
+      "items": [
+        {
+          "index": 61,
+          "id": "dock",
+          "name": "磁吸程序坞",
+          "group": "interaction",
+          "description": "放大指针下方的应用图标"
+        },
+        {
+          "index": 62,
+          "id": "folder",
+          "name": "弹出文件夹",
+          "group": "interaction",
+          "description": "将文件夹里的预览图弹出"
+        },
+        {
+          "index": 63,
+          "id": "haptic",
+          "name": "触觉刻度环",
+          "group": "interaction",
+          "description": "以刻度的变化反馈调节幅度"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "start": 126,
+      "end": 132,
+      "title": "交互反馈",
+      "english": "Interactions",
+      "ids": [
+        "scan",
+        "ribbon",
+        "liquid-dots"
+      ],
+      "groups": [
+        "interaction"
+      ],
+      "items": [
+        {
+          "index": 64,
+          "id": "scan",
+          "name": "面容扫光",
+          "group": "interaction",
+          "description": "用移动扫光表现识别进度"
+        },
+        {
+          "index": 65,
+          "id": "ribbon",
+          "name": "惯性丝带",
+          "group": "interaction",
+          "description": "给快速移动的指针留一条尾迹"
+        },
+        {
+          "index": 66,
+          "id": "liquid-dots",
+          "name": "融合光点",
+          "group": "interaction",
+          "description": "让相邻光点靠近后融成一体"
+        }
+      ]
+    },
+    {
+      "page": 23,
+      "start": 132,
+      "end": 138,
+      "title": "交互反馈",
+      "english": "Interactions",
+      "ids": [
+        "crosshair",
+        "command",
+        "heart"
+      ],
+      "groups": [
+        "interaction"
+      ],
+      "items": [
+        {
+          "index": 67,
+          "id": "crosshair",
+          "name": "坐标瞄点",
+          "group": "interaction",
+          "description": "用两条坐标线定位像素细节"
+        },
+        {
+          "index": 68,
+          "id": "command",
+          "name": "命令行提示",
+          "group": "interaction",
+          "description": "在操作前逐行输入命令"
+        },
+        {
+          "index": 69,
+          "id": "heart",
+          "name": "点赞回弹",
+          "group": "interaction",
+          "description": "点亮爱心时同步更新计数"
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "start": 138,
+      "end": 144,
+      "title": "图片编排",
+      "english": "Galleries",
+      "ids": [
+        "orbit-deck",
+        "spiral",
+        "accordion"
+      ],
+      "groups": [
+        "gallery"
+      ],
+      "items": [
+        {
+          "index": 70,
+          "id": "orbit-deck",
+          "name": "图像公转",
+          "group": "gallery",
+          "description": "让一组作品绕中心轮流出现"
+        },
+        {
+          "index": 71,
+          "id": "spiral",
+          "name": "螺旋画廊",
+          "group": "gallery",
+          "description": "沿螺旋路径依次展示照片"
+        },
+        {
+          "index": 72,
+          "id": "accordion",
+          "name": "折叠相册",
+          "group": "gallery",
+          "description": "展开当前图片并收窄相邻图"
+        }
+      ]
+    },
+    {
+      "page": 25,
+      "start": 144,
+      "end": 150,
+      "title": "图片编排",
+      "english": "Galleries",
+      "ids": [
+        "mosaic",
+        "tunnel",
+        "fan"
+      ],
+      "groups": [
+        "gallery"
+      ],
+      "items": [
+        {
+          "index": 73,
+          "id": "mosaic",
+          "name": "纵深拼贴",
+          "group": "gallery",
+          "description": "让多张图片铺成有纵深的墙"
+        },
+        {
+          "index": 74,
+          "id": "tunnel",
+          "name": "穿越阵列",
+          "group": "gallery",
+          "description": "穿过层层图片进入下一场景"
+        },
+        {
+          "index": 75,
+          "id": "fan",
+          "name": "扇形展开",
+          "group": "gallery",
+          "description": "将一叠备选封面扇形展开"
+        }
+      ]
+    },
+    {
+      "page": 26,
+      "start": 150,
+      "end": 156,
+      "title": "图片编排",
+      "english": "Galleries",
+      "ids": [
+        "depth-deck",
+        "pass",
+        "foil"
+      ],
+      "groups": [
+        "gallery"
+      ],
+      "items": [
+        {
+          "index": 76,
+          "id": "depth-deck",
+          "name": "景深轮播",
+          "group": "gallery",
+          "description": "只让轮到的那张卡片清晰"
+        },
+        {
+          "index": 77,
+          "id": "pass",
+          "name": "吊绳工牌",
+          "group": "gallery",
+          "description": "把嘉宾信息放在摆动的工牌上"
+        },
+        {
+          "index": 78,
+          "id": "foil",
+          "name": "全息卡片",
+          "group": "gallery",
+          "description": "转动卡片露出全息反光"
+        }
+      ]
+    },
+    {
+      "page": 27,
+      "start": 156,
+      "end": 162,
+      "title": "图片编排",
+      "english": "Galleries",
+      "ids": [
+        "swap",
+        "compare",
+        "image-trail"
+      ],
+      "groups": [
+        "gallery"
+      ],
+      "items": [
+        {
+          "index": 79,
+          "id": "swap",
+          "name": "卡片置换",
+          "group": "gallery",
+          "description": "将选中的封面换到最前面"
+        },
+        {
+          "index": 80,
+          "id": "compare",
+          "name": "拉杆对比",
+          "group": "gallery",
+          "description": "移动分界线对照修图前后"
+        },
+        {
+          "index": 81,
+          "id": "image-trail",
+          "name": "鼠标图片拖尾",
+          "group": "gallery",
+          "description": "沿指针路径留下一串照片"
+        }
+      ]
+    },
+    {
+      "page": 28,
+      "start": 162,
+      "end": 168,
+      "title": "材质与纹理",
+      "english": "Textures",
+      "ids": [
+        "fluted",
+        "dots",
+        "crt"
+      ],
+      "groups": [
+        "texture"
+      ],
+      "items": [
+        {
+          "index": 82,
+          "id": "fluted",
+          "name": "长虹折射",
+          "group": "texture",
+          "description": "隔着竖纹玻璃观察原图"
+        },
+        {
+          "index": 83,
+          "id": "dots",
+          "name": "网点印刷",
+          "group": "texture",
+          "description": "将连续的明暗拆成印刷网点"
+        },
+        {
+          "index": 84,
+          "id": "crt",
+          "name": "显像管",
+          "group": "texture",
+          "description": "把现代画面放回老显示器"
+        }
+      ]
+    },
+    {
+      "page": 29,
+      "start": 168,
+      "end": 174,
+      "title": "材质与纹理",
+      "english": "Textures",
+      "ids": [
+        "riso",
+        "slit",
+        "thermal"
+      ],
+      "groups": [
+        "texture"
+      ],
+      "items": [
+        {
+          "index": 85,
+          "id": "riso",
+          "name": "双色套印",
+          "group": "texture",
+          "description": "用两层错位油墨制作海报"
+        },
+        {
+          "index": 86,
+          "id": "slit",
+          "name": "狭缝扫描",
+          "group": "texture",
+          "description": "把不同时刻的画面切片拼接"
+        },
+        {
+          "index": 87,
+          "id": "thermal",
+          "name": "热成像",
+          "group": "texture",
+          "description": "用冷暖色阶重绘画面明暗"
+        }
+      ]
+    },
+    {
+      "page": 30,
+      "start": 174,
+      "end": 180,
+      "title": "材质与纹理",
+      "english": "Textures",
+      "ids": [
+        "etch",
+        "glass",
+        "blueprint"
+      ],
+      "groups": [
+        "texture"
+      ],
+      "items": [
+        {
+          "index": 88,
+          "id": "etch",
+          "name": "铜版雕刻",
+          "group": "texture",
+          "description": "将照片转成细密的铜版线条"
+        },
+        {
+          "index": 89,
+          "id": "glass",
+          "name": "玻璃放大镜",
+          "group": "texture",
+          "description": "用折射镜片扭转局部图像"
+        },
+        {
+          "index": 90,
+          "id": "blueprint",
+          "name": "工程蓝图",
+          "group": "texture",
+          "description": "把实体彩色图转成蓝底线稿"
+        }
+      ]
+    },
+    {
+      "page": 31,
+      "start": 180,
+      "end": 186,
+      "title": "纹理与转场",
+      "english": "Textures & transitions",
+      "ids": [
+        "vhs",
+        "pixels",
+        "curtain"
+      ],
+      "groups": [
+        "texture",
+        "wipe"
+      ],
+      "items": [
+        {
+          "index": 91,
+          "id": "vhs",
+          "name": "磁带掉帧",
+          "group": "texture",
+          "description": "模拟旧录像的横向抖动"
+        },
+        {
+          "index": 92,
+          "id": "pixels",
+          "name": "像素翻转",
+          "group": "wipe",
+          "description": "用翻动的像素块换一张图"
+        },
+        {
+          "index": 93,
+          "id": "curtain",
+          "name": "竖帘开场",
+          "group": "wipe",
+          "description": "让第二个画面从竖缝间出现"
+        }
+      ]
+    },
+    {
+      "page": 32,
+      "start": 186,
+      "end": 192,
+      "title": "镜头转场",
+      "english": "Transitions",
+      "ids": [
+        "liquify",
+        "zoom-rgb",
+        "burn"
+      ],
+      "groups": [
+        "wipe"
+      ],
+      "items": [
+        {
+          "index": 94,
+          "id": "liquify",
+          "name": "液体置换",
+          "group": "wipe",
+          "description": "让前后两幅图像流动交融"
+        },
+        {
+          "index": 95,
+          "id": "zoom-rgb",
+          "name": "通道推镜",
+          "group": "wipe",
+          "description": "用彩边推镜冲入下一场景"
+        },
+        {
+          "index": 96,
+          "id": "burn",
+          "name": "漏光灼烧",
+          "group": "wipe",
+          "description": "借一抹暖色漏光切换镜头"
+        }
+      ]
+    },
+    {
+      "page": 33,
+      "start": 192,
+      "end": 198,
+      "title": "镜头转场",
+      "english": "Transitions",
+      "ids": [
+        "shutter",
+        "dither",
+        "frost"
+      ],
+      "groups": [
+        "wipe"
+      ],
+      "items": [
+        {
+          "index": 97,
+          "id": "shutter",
+          "name": "旋转快门",
+          "group": "wipe",
+          "description": "让下一帧在光圈开合间出现"
+        },
+        {
+          "index": 98,
+          "id": "dither",
+          "name": "网屏显影",
+          "group": "wipe",
+          "description": "用疏密变化的网点换景"
+        },
+        {
+          "index": 99,
+          "id": "frost",
+          "name": "毛玻璃扫过",
+          "group": "wipe",
+          "description": "让新画面从一层雾面后显现"
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "start": 198,
+      "end": 204,
+      "title": "数据图表",
+      "english": "Data graphics",
+      "ids": [
+        "trace",
+        "rank",
+        "ratio"
+      ],
+      "groups": [
+        "data"
+      ],
+      "items": [
+        {
+          "index": 100,
+          "id": "trace",
+          "name": "趋势追踪",
+          "group": "data",
+          "description": "沿折线追到最新一笔数据"
+        },
+        {
+          "index": 101,
+          "id": "rank",
+          "name": "横向排名",
+          "group": "data",
+          "description": "对照各项数值的相对排名"
+        },
+        {
+          "index": 102,
+          "id": "ratio",
+          "name": "弧段分布",
+          "group": "data",
+          "description": "用圆环拆解总量中的各项占比"
+        }
+      ]
+    },
+    {
+      "page": 35,
+      "start": 204,
+      "end": 210,
+      "title": "数据图表",
+      "english": "Data graphics",
+      "ids": [
+        "nodes",
+        "spectrum",
+        "steps"
+      ],
+      "groups": [
+        "data"
+      ],
+      "items": [
+        {
+          "index": 103,
+          "id": "nodes",
+          "name": "信号路由",
+          "group": "data",
+          "description": "沿节点连线讲清信号去向"
+        },
+        {
+          "index": 104,
+          "id": "spectrum",
+          "name": "环形频谱",
+          "group": "data",
+          "description": "用环形振幅衬托音频片段"
+        },
+        {
+          "index": 105,
+          "id": "steps",
+          "name": "里程节点",
+          "group": "data",
+          "description": "依次点亮项目的关键里程碑"
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "start": 210,
+      "end": 216,
+      "title": "数据图表",
+      "english": "Data graphics",
+      "ids": [
+        "matrix",
+        "scope",
+        "meter"
+      ],
+      "groups": [
+        "data"
+      ],
+      "items": [
+        {
+          "index": 106,
+          "id": "matrix",
+          "name": "单位矩阵",
+          "group": "data",
+          "description": "用一百个格子说明完成比例"
+        },
+        {
+          "index": 107,
+          "id": "scope",
+          "name": "多轴能力图",
+          "group": "data",
+          "description": "在同一张图里比较多项能力"
+        },
+        {
+          "index": 108,
+          "id": "meter",
+          "name": "弧形仪表",
+          "group": "data",
+          "description": "用弧形刻度呈现当前读数"
+        }
+      ]
+    },
+    {
+      "page": 37,
+      "start": 216,
+      "end": 222,
+      "title": "基础包装",
+      "english": "Essentials",
+      "ids": [
+        "lower",
+        "note",
+        "focus"
+      ],
+      "groups": [
+        "classic"
+      ],
+      "items": [
+        {
+          "index": 109,
+          "id": "lower",
+          "name": "署名条",
+          "group": "classic",
+          "description": "在人物出场时交代姓名与身份"
+        },
+        {
+          "index": 110,
+          "id": "note",
+          "name": "引线标注",
+          "group": "classic",
+          "description": "从画面细节引出一条解释"
+        },
+        {
+          "index": 111,
+          "id": "focus",
+          "name": "取景强调",
+          "group": "classic",
+          "description": "用取景框圈住讲解区域"
+        }
+      ]
+    },
+    {
+      "page": 38,
+      "start": 222,
+      "end": 228,
+      "title": "基础包装",
+      "english": "Essentials",
+      "ids": [
+        "marker",
+        "pointer",
+        "caption"
+      ],
+      "groups": [
+        "classic"
+      ],
+      "items": [
+        {
+          "index": 112,
+          "id": "marker",
+          "name": "手绘记号",
+          "group": "classic",
+          "description": "手绘一圈强调关键选项"
+        },
+        {
+          "index": 113,
+          "id": "pointer",
+          "name": "点击指针",
+          "group": "classic",
+          "description": "重现鼠标移动和点击动作"
+        },
+        {
+          "index": 114,
+          "id": "caption",
+          "name": "同步字幕",
+          "group": "classic",
+          "description": "将短句按节奏同步到口播"
+        }
+      ]
+    },
+    {
+      "page": 39,
+      "start": 228,
+      "end": 234,
+      "title": "基础包装",
+      "english": "Essentials",
+      "ids": [
+        "punch",
+        "type",
+        "number"
+      ],
+      "groups": [
+        "classic"
+      ],
+      "items": [
+        {
+          "index": 115,
+          "id": "punch",
+          "name": "冲击花字",
+          "group": "classic",
+          "description": "在重音处弹出醒目的短语"
+        },
+        {
+          "index": 116,
+          "id": "type",
+          "name": "动感大字",
+          "group": "classic",
+          "description": "让章节关键词占据画面中心"
+        },
+        {
+          "index": 117,
+          "id": "number",
+          "name": "数字滚动",
+          "group": "classic",
+          "description": "将数值滚动到目标并保留单位"
+        }
+      ]
+    },
+    {
+      "page": 40,
+      "start": 234,
+      "end": 240,
+      "title": "基础包装",
+      "english": "Essentials",
+      "ids": [
+        "chapter",
+        "wave",
+        "switch"
+      ],
+      "groups": [
+        "classic"
+      ],
+      "items": [
+        {
+          "index": 118,
+          "id": "chapter",
+          "name": "章节标题",
+          "group": "classic",
+          "description": "用章节序号引出下一节标题"
+        },
+        {
+          "index": 119,
+          "id": "wave",
+          "name": "语音波形",
+          "group": "classic",
+          "description": "在旁白下方显示声音起伏"
+        },
+        {
+          "index": 120,
+          "id": "switch",
+          "name": "双态切换",
+          "group": "classic",
+          "description": "对照两种开关状态的变化"
+        }
+      ]
+    },
+    {
+      "page": 41,
+      "start": 240,
+      "end": 246,
+      "title": "基础包装",
+      "english": "Essentials",
+      "ids": [
+        "alloy",
+        "satin",
+        "field"
+      ],
+      "groups": [
+        "classic"
+      ],
+      "items": [
+        {
+          "index": 121,
+          "id": "alloy",
+          "name": "熔融金属",
+          "group": "classic",
+          "description": "让金属表面在转动中变形"
+        },
+        {
+          "index": 122,
+          "id": "satin",
+          "name": "蓝缎",
+          "group": "classic",
+          "description": "用蓝色缎面展示柔和反射"
+        },
+        {
+          "index": 123,
+          "id": "field",
+          "name": "橙色粒子",
+          "group": "classic",
+          "description": "为暗底转场加入暖色微粒"
+        }
+      ]
+    },
+    {
+      "page": 42,
+      "start": 246,
+      "end": 252,
+      "title": "基础包装",
+      "english": "Essentials",
+      "ids": [
+        "pulse",
+        "tide",
+        "orbit"
+      ],
+      "groups": [
+        "classic"
+      ],
+      "items": [
+        {
+          "index": 124,
+          "id": "pulse",
+          "name": "脉冲",
+          "group": "classic",
+          "description": "让一道光在节拍落点瞬间亮起"
+        },
+        {
+          "index": 125,
+          "id": "tide",
+          "name": "粒子潮汐",
+          "group": "classic",
+          "description": "用流动粒子连接两段解说"
+        },
+        {
+          "index": 126,
+          "id": "orbit",
+          "name": "环绕粒子",
+          "group": "classic",
+          "description": "让粒子绕主体聚成一条轨道"
+        }
+      ]
+    },
+    {
+      "page": 43,
+      "start": 252,
+      "end": 258,
+      "title": "细节动效",
+      "english": "Microinteractions",
+      "ids": [
+        "thinking",
+        "slots",
+        "liquid-level"
+      ],
+      "groups": [
+        "micro"
+      ],
+      "items": [
+        {
+          "index": 127,
+          "id": "thinking",
+          "name": "思考轨迹",
+          "group": "micro",
+          "description": "在等待答案时逐项显示进展"
+        },
+        {
+          "index": 128,
+          "id": "slots",
+          "name": "逐格输入",
+          "group": "micro",
+          "description": "将一串数字依次填入空格"
+        },
+        {
+          "index": 129,
+          "id": "liquid-level",
+          "name": "液位仪",
+          "group": "micro",
+          "description": "用液面高度表现剩余容量"
+        }
+      ]
+    },
+    {
+      "page": 44,
+      "start": 258,
+      "end": 264,
+      "title": "细节动效",
+      "english": "Microinteractions",
+      "ids": [
+        "refine",
+        "checklist",
+        "ticket"
+      ],
+      "groups": [
+        "micro"
+      ],
+      "items": [
+        {
+          "index": 130,
+          "id": "refine",
+          "name": "去噪生成",
+          "group": "micro",
+          "description": "演示图像从噪点中逐渐显现"
+        },
+        {
+          "index": 131,
+          "id": "checklist",
+          "name": "回弹清单",
+          "group": "micro",
+          "description": "每完成一步就勾掉一项"
+        },
+        {
+          "index": 132,
+          "id": "ticket",
+          "name": "撕开票根",
+          "group": "micro",
+          "description": "撕开票根揭晓活动信息"
+        }
+      ]
+    },
+    {
+      "page": 45,
+      "start": 264,
+      "end": 270,
+      "title": "细节动效",
+      "english": "Microinteractions",
+      "ids": [
+        "peel",
+        "glow-mark",
+        "rocker"
+      ],
+      "groups": [
+        "micro"
+      ],
+      "items": [
+        {
+          "index": 133,
+          "id": "peel",
+          "name": "贴纸卷边",
+          "group": "micro",
+          "description": "翻起贴纸一角提示新增功能"
+        },
+        {
+          "index": 134,
+          "id": "glow-mark",
+          "name": "辉光标志",
+          "group": "micro",
+          "description": "用游走的高光描出品牌图形"
+        },
+        {
+          "index": 135,
+          "id": "rocker",
+          "name": "点阵拨杆",
+          "group": "micro",
+          "description": "拨动开关切换两种观看模式"
+        }
+      ]
+    },
+    {
+      "page": 46,
+      "start": 270,
+      "end": 276,
+      "title": "画面标注",
+      "english": "Annotations",
+      "ids": [
+        "spotlight",
+        "snippet",
+        "quote"
+      ],
+      "groups": [
+        "annotation"
+      ],
+      "items": [
+        {
+          "index": 136,
+          "id": "spotlight",
+          "name": "追踪聚光",
+          "group": "annotation",
+          "description": "压暗周围并跟随当前操作"
+        },
+        {
+          "index": 137,
+          "id": "snippet",
+          "name": "逐行代码",
+          "group": "annotation",
+          "description": "逐行展开一段示例代码"
+        },
+        {
+          "index": 138,
+          "id": "quote",
+          "name": "引文摘录",
+          "group": "annotation",
+          "description": "单独摘出访谈中的一句原话"
+        }
+      ]
+    },
+    {
+      "page": 47,
+      "start": 276,
+      "end": 282,
+      "title": "画面标注",
+      "english": "Annotations",
+      "ids": [
+        "karaoke",
+        "measure",
+        "loupe"
+      ],
+      "groups": [
+        "annotation"
+      ],
+      "items": [
+        {
+          "index": 139,
+          "id": "karaoke",
+          "name": "逐词填色",
+          "group": "annotation",
+          "description": "跟着说话节奏逐词变色"
+        },
+        {
+          "index": 140,
+          "id": "measure",
+          "name": "尺寸引线",
+          "group": "annotation",
+          "description": "在两点之间标出实际尺寸"
+        },
+        {
+          "index": 141,
+          "id": "loupe",
+          "name": "跟随放大窗",
+          "group": "annotation",
+          "description": "放大跟随指针移动的局部细节"
+        }
+      ]
+    },
+    {
+      "page": 48,
+      "start": 282,
+      "end": 288,
+      "title": "画面标注",
+      "english": "Annotations",
+      "ids": [
+        "thread",
+        "torn",
+        "edit-track"
+      ],
+      "groups": [
+        "annotation"
+      ],
+      "items": [
+        {
+          "index": 142,
+          "id": "thread",
+          "name": "对话气泡",
+          "group": "annotation",
+          "description": "让双方的问答交替出现在画面"
+        },
+        {
+          "index": 143,
+          "id": "torn",
+          "name": "撕纸花字",
+          "group": "annotation",
+          "description": "把要点写在撕开的纸条上"
+        },
+        {
+          "index": 144,
+          "id": "edit-track",
+          "name": "剪辑时间线",
+          "group": "annotation",
+          "description": "指出剪辑时间线上当前的切点"
+        }
+      ]
+    },
+    {
+      "page": 49,
+      "start": 288,
+      "end": 294,
+      "title": "电影光效",
+      "english": "Cinematic light",
+      "ids": [
+        "caldera",
+        "monument",
+        "iris-drive"
+      ],
+      "groups": [
+        "cinema"
+      ],
+      "items": [
+        {
+          "index": 145,
+          "id": "caldera",
+          "name": "熔金海平线",
+          "group": "cinema",
+          "description": "用海面第一缕光打开序幕"
+        },
+        {
+          "index": 146,
+          "id": "monument",
+          "name": "光门遗迹",
+          "group": "cinema",
+          "description": "让远处的光勾出巨物轮廓"
+        },
+        {
+          "index": 147,
+          "id": "iris-drive",
+          "name": "微距镜组",
+          "group": "cinema",
+          "description": "从镜片深入观察光圈的开合"
+        }
+      ]
+    },
+    {
+      "page": 50,
+      "start": 294,
+      "end": 300,
+      "title": "电影光效",
+      "english": "Cinematic light",
+      "ids": [
+        "photon",
+        "wafer",
+        "meridian"
+      ],
+      "groups": [
+        "cinema"
+      ],
+      "items": [
+        {
+          "index": 148,
+          "id": "photon",
+          "name": "光纤声场",
+          "group": "cinema",
+          "description": "用流动光纤表现信号传递"
+        },
+        {
+          "index": 149,
+          "id": "wafer",
+          "name": "硅片城市",
+          "group": "cinema",
+          "description": "从电路纹理推近芯片核心"
+        },
+        {
+          "index": 150,
+          "id": "meridian",
+          "name": "行星晨昏线",
+          "group": "cinema",
+          "description": "沿晨昏线展开行星全景"
+        }
+      ]
+    },
+    {
+      "page": 51,
+      "start": 300,
+      "end": 306,
+      "title": "电影光效",
+      "english": "Cinematic light",
+      "ids": [
+        "streak",
+        "luma-dust",
+        "gobo"
+      ],
+      "groups": [
+        "cinema"
+      ],
+      "items": [
+        {
+          "index": 151,
+          "id": "streak",
+          "name": "横向镜头光斑",
+          "group": "cinema",
+          "description": "让横向光斑划过镜头边缘"
+        },
+        {
+          "index": 152,
+          "id": "luma-dust",
+          "name": "焦外浮尘",
+          "group": "cinema",
+          "description": "在逆光区域加入细小浮尘"
+        },
+        {
+          "index": 153,
+          "id": "gobo",
+          "name": "遮扉光影",
+          "group": "cinema",
+          "description": "让窗格阴影掠过背景墙面"
+        }
+      ]
+    },
+    {
+      "page": 52,
+      "start": 306,
+      "end": 312,
+      "title": "画面容器",
+      "english": "Containers",
+      "ids": [
+        "workstation",
+        "handset",
+        "duet"
+      ],
+      "groups": [
+        "stage"
+      ],
+      "items": [
+        {
+          "index": 154,
+          "id": "workstation",
+          "name": "悬浮桌面窗",
+          "group": "stage",
+          "description": "将桌面录屏置于悬浮窗口"
+        },
+        {
+          "index": 155,
+          "id": "handset",
+          "name": "钛边移动屏",
+          "group": "stage",
+          "description": "为竖版录屏套上金属屏框"
+        },
+        {
+          "index": 156,
+          "id": "duet",
+          "name": "主辅画中画",
+          "group": "stage",
+          "description": "在主画面一角补充第二视角"
+        }
+      ]
+    },
+    {
+      "page": 53,
+      "start": 312,
+      "end": 318,
+      "title": "画面容器",
+      "english": "Containers",
+      "ids": [
+        "triptych",
+        "planes",
+        "flywall"
+      ],
+      "groups": [
+        "stage"
+      ],
+      "items": [
+        {
+          "index": 157,
+          "id": "triptych",
+          "name": "三联分镜",
+          "group": "stage",
+          "description": "同时比较三个构图方案"
+        },
+        {
+          "index": 158,
+          "id": "planes",
+          "name": "分层解构",
+          "group": "stage",
+          "description": "分层拉开画面展示内部结构"
+        },
+        {
+          "index": 159,
+          "id": "flywall",
+          "name": "透视影廊",
+          "group": "stage",
+          "description": "让多块内容屏从镜头旁掠过"
+        }
+      ]
+    },
+    {
+      "page": 54,
+      "start": 318,
+      "end": 324,
+      "title": "画面容器",
+      "english": "Containers",
+      "ids": [
+        "portal",
+        "louvers",
+        "proof-sheet"
+      ],
+      "groups": [
+        "stage"
+      ],
+      "items": [
+        {
+          "index": 160,
+          "id": "portal",
+          "name": "圆形景窗",
+          "group": "stage",
+          "description": "通过圆形景窗观察画面局部"
+        },
+        {
+          "index": 161,
+          "id": "louvers",
+          "name": "翻棱屏风",
+          "group": "stage",
+          "description": "用翻转的竖片交替展示两面"
+        },
+        {
+          "index": 162,
+          "id": "proof-sheet",
+          "name": "底片接触印样",
+          "group": "stage",
+          "description": "把连续镜头排成一条底片"
+        }
+      ]
+    },
+    {
+      "page": 55,
+      "start": 324,
+      "end": 330,
+      "title": "AI 讲解",
+      "english": "AI concepts",
+      "ids": [
+        "token-stream",
+        "retrieval",
+        "attention"
+      ],
+      "groups": [
+        "intelligence"
+      ],
+      "items": [
+        {
+          "index": 163,
+          "id": "token-stream",
+          "name": "分词流",
+          "group": "intelligence",
+          "description": "按顺序显示词元及其编号"
+        },
+        {
+          "index": 164,
+          "id": "retrieval",
+          "name": "语义邻域",
+          "group": "intelligence",
+          "description": "把检索结果按相似度排开"
+        },
+        {
+          "index": 165,
+          "id": "attention",
+          "name": "词间注意力",
+          "group": "intelligence",
+          "description": "用明暗矩阵呈现词间权重"
+        }
+      ]
+    },
+    {
+      "page": 56,
+      "start": 330,
+      "end": 336,
+      "title": "AI 讲解",
+      "english": "AI concepts",
+      "ids": [
+        "branch",
+        "patch",
+        "context"
+      ],
+      "groups": [
+        "intelligence"
+      ],
+      "items": [
+        {
+          "index": 166,
+          "id": "branch",
+          "name": "分支决策",
+          "group": "intelligence",
+          "description": "画出一次决策的多个去向"
+        },
+        {
+          "index": 167,
+          "id": "patch",
+          "name": "代码改动对照",
+          "group": "intelligence",
+          "description": "逐行对照代码的新增与删除"
+        },
+        {
+          "index": 168,
+          "id": "context",
+          "name": "上下文容量",
+          "group": "intelligence",
+          "description": "显示输入内容占用的上下文"
+        }
+      ]
+    },
+    {
+      "page": 57,
+      "start": 336,
+      "end": 342,
+      "title": "AI 讲解",
+      "english": "AI concepts",
+      "ids": [
+        "citation",
+        "benchmark",
+        "equation"
+      ],
+      "groups": [
+        "intelligence"
+      ],
+      "items": [
+        {
+          "index": 169,
+          "id": "citation",
+          "name": "文献批注",
+          "group": "intelligence",
+          "description": "标出文献原句并附上出处"
+        },
+        {
+          "index": 170,
+          "id": "benchmark",
+          "name": "区间对照",
+          "group": "intelligence",
+          "description": "在同轴上对照多组测试区间"
+        },
+        {
+          "index": 171,
+          "id": "equation",
+          "name": "公式推导",
+          "group": "intelligence",
+          "description": "逐步代入数值并显示推导结果"
+        }
+      ]
+    },
+    {
+      "page": 58,
+      "start": 342,
+      "end": 348,
+      "title": "剪辑与口播",
+      "english": "Editorial",
+      "ids": [
+        "verbatim",
+        "jumpcut",
+        "pursuit"
+      ],
+      "groups": [
+        "editorial"
+      ],
+      "items": [
+        {
+          "index": 172,
+          "id": "verbatim",
+          "name": "声纹游标",
+          "group": "editorial",
+          "description": "沿声波标出当前播放位置"
+        },
+        {
+          "index": 173,
+          "id": "jumpcut",
+          "name": "停顿折叠",
+          "group": "editorial",
+          "description": "演示压缩两句之间的停顿"
+        },
+        {
+          "index": 174,
+          "id": "pursuit",
+          "name": "随动定位框",
+          "group": "editorial",
+          "description": "让标注框跟上移动的目标"
+        }
+      ]
+    },
+    {
+      "page": 59,
+      "start": 348,
+      "end": 354,
+      "title": "剪辑与口播",
+      "english": "Editorial",
+      "ids": [
+        "inflect",
+        "progress-line",
+        "locator"
+      ],
+      "groups": [
+        "editorial"
+      ],
+      "items": [
+        {
+          "index": 175,
+          "id": "inflect",
+          "name": "重音切片",
+          "group": "editorial",
+          "description": "切开句子单独突出重读词"
+        },
+        {
+          "index": 176,
+          "id": "progress-line",
+          "name": "章节导航条",
+          "group": "editorial",
+          "description": "标出当前章节及剩余进度"
+        },
+        {
+          "index": 177,
+          "id": "locator",
+          "name": "航线地图",
+          "group": "editorial",
+          "description": "沿地图曲线连接两个地点"
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "start": 354,
+      "end": 360,
+      "title": "剪辑与口播",
+      "english": "Editorial",
+      "ids": [
+        "end-roll",
+        "redact",
+        "cursor-zoom"
+      ],
+      "groups": [
+        "editorial"
+      ],
+      "items": [
+        {
+          "index": 178,
+          "id": "end-roll",
+          "name": "滚动片尾",
+          "group": "editorial",
+          "description": "让演职人员名单缓慢上移"
+        },
+        {
+          "index": 179,
+          "id": "redact",
+          "name": "跟随马赛克",
+          "group": "editorial",
+          "description": "沿指定轨迹遮住敏感信息"
+        },
+        {
+          "index": 180,
+          "id": "cursor-zoom",
+          "name": "操作聚焦镜头",
+          "group": "editorial",
+          "description": "将录屏推近到鼠标所在位置"
+        }
+      ]
+    },
+    {
+      "page": 61,
+      "start": 360,
+      "end": 366,
+      "title": "三维摄影棚",
+      "english": "Studio",
+      "ids": [
+        "lens-stack",
+        "alloy-mark",
+        "studio-key"
+      ],
+      "groups": [
+        "studio"
+      ],
+      "items": [
+        {
+          "index": 181,
+          "id": "lens-stack",
+          "name": "电影镜组",
+          "group": "studio",
+          "description": "拆开镜组展示镜片间距"
+        },
+        {
+          "index": 182,
+          "id": "alloy-mark",
+          "name": "切削标记",
+          "group": "studio",
+          "description": "将品牌轮廓制成立体金属件"
+        },
+        {
+          "index": 183,
+          "id": "studio-key",
+          "name": "机械按键",
+          "group": "studio",
+          "description": "用按键行程表现录制启动"
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "start": 366,
+      "end": 372,
+      "title": "三维摄影棚",
+      "english": "Studio",
+      "ids": [
+        "lamella",
+        "arc-glass",
+        "filament"
+      ],
+      "groups": [
+        "studio"
+      ],
+      "items": [
+        {
+          "index": 184,
+          "id": "lamella",
+          "name": "扭转翼片",
+          "group": "studio",
+          "description": "让一圈薄片扭转成连续曲面"
+        },
+        {
+          "index": 185,
+          "id": "arc-glass",
+          "name": "光学晶环",
+          "group": "studio",
+          "description": "转动透明晶环观察多重折射"
+        },
+        {
+          "index": 186,
+          "id": "filament",
+          "name": "发丝粒子",
+          "group": "studio",
+          "description": "让细密粒子汇成柔性线束"
+        }
+      ]
+    },
+    {
+      "page": 63,
+      "start": 372,
+      "end": 378,
+      "title": "三维摄影棚",
+      "english": "Studio",
+      "ids": [
+        "micro-slats",
+        "vault",
+        "drape"
+      ],
+      "groups": [
+        "studio"
+      ],
+      "items": [
+        {
+          "index": 187,
+          "id": "micro-slats",
+          "name": "翻片字幕",
+          "group": "studio",
+          "description": "用机械翻片逐列拼出文字"
+        },
+        {
+          "index": 188,
+          "id": "vault",
+          "name": "动态影廊",
+          "group": "studio",
+          "description": "在曲面上同时播放多段预览"
+        },
+        {
+          "index": 189,
+          "id": "drape",
+          "name": "流光帷幔",
+          "group": "studio",
+          "description": "让柔光沿帷幔褶皱流动"
+        }
+      ]
+    },
+    {
+      "page": 64,
+      "start": 378,
+      "end": 384,
+      "title": "摄影机",
+      "english": "Camera",
+      "ids": [
+        "camera-pan",
+        "rack-focus",
+        "orbit-camera"
+      ],
+      "groups": [
+        "camera"
+      ],
+      "items": [
+        {
+          "index": 190,
+          "id": "camera-pan",
+          "name": "平移推近",
+          "description": "沿指定画面路径改变取景范围",
+          "group": "camera"
+        },
+        {
+          "index": 191,
+          "id": "rack-focus",
+          "name": "焦点转移",
+          "description": "把清晰区域从前景移到远处",
+          "group": "camera"
+        },
+        {
+          "index": 192,
+          "id": "orbit-camera",
+          "name": "环绕运镜",
+          "description": "围绕主体改变拍摄角度",
+          "group": "camera"
+        }
+      ]
+    },
+    {
+      "page": 65,
+      "start": 384,
+      "end": 390,
+      "title": "灯光与材质",
+      "english": "Lighting",
+      "ids": [
+        "three-point",
+        "light-sweep",
+        "finishes"
+      ],
+      "groups": [
+        "light"
+      ],
+      "items": [
+        {
+          "index": 193,
+          "id": "three-point",
+          "name": "三点布光",
+          "description": "调节主光补光与轮廓光的比例",
+          "group": "light"
+        },
+        {
+          "index": 194,
+          "id": "light-sweep",
+          "name": "移动光源",
+          "description": "让高光掠过物体的曲面",
+          "group": "light"
+        },
+        {
+          "index": 195,
+          "id": "finishes",
+          "name": "表面材质",
+          "description": "在相同轮廓上比较不同材质",
+          "group": "light"
+        }
+      ]
+    },
+    {
+      "page": 66,
+      "start": 390,
+      "end": 396,
+      "title": "构图与合成",
+      "english": "Compositing",
+      "ids": [
+        "screen-stack",
+        "matte",
+        "shared-anchor"
+      ],
+      "groups": [
+        "composite"
+      ],
+      "items": [
+        {
+          "index": 196,
+          "id": "screen-stack",
+          "name": "嵌套画面",
+          "description": "让字幕和视频一起跟随屏幕",
+          "group": "composite"
+        },
+        {
+          "index": 197,
+          "id": "matte",
+          "name": "动态遮罩",
+          "description": "改变开口范围逐步露出底图",
+          "group": "composite"
+        },
+        {
+          "index": 198,
+          "id": "shared-anchor",
+          "name": "共享锚点",
+          "description": "让标注和底片共用同一条轨迹",
+          "group": "composite"
+        }
+      ]
+    },
+    {
+      "page": 67,
+      "start": 396,
+      "end": 402,
+      "title": "时间与字幕",
+      "english": "Timing",
+      "ids": [
+        "easing",
+        "word-timing",
+        "take"
+      ],
+      "groups": [
+        "timing"
+      ],
+      "items": [
+        {
+          "index": 199,
+          "id": "easing",
+          "name": "速度曲线",
+          "description": "比较匀速与缓入缓出的节奏",
+          "group": "timing"
+        },
+        {
+          "index": 200,
+          "id": "word-timing",
+          "name": "逐词对齐",
+          "description": "用每个词的起止时间控制填色",
+          "group": "timing"
+        },
+        {
+          "index": 201,
+          "id": "take",
+          "name": "连续镜头",
+          "description": "跨越两层画面延续同一段运镜",
+          "group": "timing"
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "start": 402,
+      "end": 408,
+      "title": "风格与交付",
+      "english": "Delivery",
+      "ids": [
+        "design",
+        "variants",
+        "alpha"
+      ],
+      "groups": [
+        "delivery"
+      ],
+      "items": [
+        {
+          "index": 202,
+          "id": "design",
+          "name": "设计变量",
+          "description": "替换字色和底色以匹配频道风格",
+          "group": "delivery"
+        },
+        {
+          "index": 203,
+          "id": "variants",
+          "name": "画幅适配",
+          "description": "为横竖两种构图分别安排标题",
+          "group": "delivery"
+        },
+        {
+          "index": 204,
+          "id": "alpha",
+          "name": "透明分轨",
+          "description": "分离字幕与底图供后期叠加",
+          "group": "delivery"
+        }
+      ]
+    }
+  ]
+}

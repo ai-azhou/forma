@@ -1,0 +1,696 @@
+{
+  "$schema": "../agent/recipe.schema.json",
+  "duration": 32,
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "audio": "film/volume-02.wav",
+  "background": "#040407",
+  "layers": [
+    {
+      "id": "rings",
+      "start": 0,
+      "duration": 1.5,
+      "color": "#73acff",
+      "intensity": 1.8,
+      "fadeIn": 0.26,
+      "zoom": [
+        [0, 1.7],
+        [1, 0.47],
+        [1.5, 3.1]
+      ]
+    },
+    {
+      "id": "orb",
+      "start": 0,
+      "duration": 1.5,
+      "blend": "screen",
+      "fadeIn": 0.19,
+      "speed": 1.26,
+      "zoom": [
+        [0, 0.02],
+        [0.86, 0.59],
+        [1, 0.54],
+        [1.5, 4.3]
+      ]
+    },
+    {
+      "id": "sparks",
+      "start": 0.77,
+      "duration": 0.73,
+      "color": "#769bff",
+      "offset": 0.45,
+      "scale": 1.32
+    },
+    {
+      "id": "eclipse",
+      "start": 1.5,
+      "duration": 1.65,
+      "color": "#afd1ff",
+      "zoom": [
+        [0, 1.76],
+        [0.6, 1.01],
+        [1.31, 0.92],
+        [1.65, 4.6]
+      ],
+      "turn": [
+        [0, -0.4],
+        [1.65, 0.31]
+      ]
+    },
+    {
+      "id": "planet",
+      "start": 2.89,
+      "duration": 1.26,
+      "intensity": 0.78,
+      "offset": 0.69,
+      "fadeIn": 0.34,
+      "fadeOut": 0.16,
+      "zoom": [
+        [0, 1.24],
+        [1.26, 1.63]
+      ],
+      "y": 0.35
+    },
+    {
+      "id": "iridium",
+      "start": 2.98,
+      "duration": 1.1,
+      "text": "Forma",
+      "y": 0.34,
+      "size": 317,
+      "weight": 665,
+      "fadeIn": 0.14,
+      "fadeOut": 0.1,
+      "zoom": [
+        [0, 0.86],
+        [1.1, 1.04]
+      ]
+    },
+    {
+      "id": "veil",
+      "start": 4,
+      "duration": 2,
+      "opacity": 0.74,
+      "fadeIn": 0.12,
+      "zoom": [
+        [0, 1],
+        [2, 1.24]
+      ],
+      "color": "#4574da"
+    },
+    {
+      "id": "assistant",
+      "start": 4,
+      "duration": 2,
+      "text": "让光有自己的形状",
+      "speed": 1.5,
+      "zoom": [
+        [0, 1.32],
+        [1.49, 1.41],
+        [2, 9.32]
+      ],
+      "path": [
+        [0, 0.5, 0.5],
+        [1.49, 0.5, 0.5],
+        [2, 2.45, 0.5]
+      ]
+    },
+    {
+      "id": "lens",
+      "start": 6,
+      "duration": 0.5,
+      "speed": 1.22,
+      "offset": 0,
+      "zoom": [
+        [0, 1.77],
+        [0.5, 1.01]
+      ],
+      "pointer": [
+        [0, 0.29, 0.3],
+        [0.57, 0.68, 0.54]
+      ]
+    },
+    {
+      "id": "crystal",
+      "start": 6.5,
+      "duration": 0.5,
+      "speed": 1.22,
+      "offset": 0.3,
+      "zoom": [
+        [0, 1.11],
+        [0.5, 1.01]
+      ],
+      "pointer": [
+        [0, 0.29, 0.3],
+        [0.57, 0.68, 0.54]
+      ]
+    },
+    {
+      "id": "foldball",
+      "start": 7,
+      "duration": 0.5,
+      "speed": 1.22,
+      "offset": 0.6,
+      "zoom": [
+        [0, 1.11],
+        [0.5, 1.01]
+      ],
+      "pointer": [
+        [0, 0.29, 0.3],
+        [0.57, 0.68, 0.54]
+      ]
+    },
+    {
+      "id": "wavecube",
+      "start": 7.5,
+      "duration": 0.5,
+      "speed": 1.22,
+      "offset": 0.8999999999999999,
+      "zoom": [
+        [0, 1.11],
+        [0.5, 1.65]
+      ],
+      "pointer": [
+        [0, 0.29, 0.3],
+        [0.57, 0.68, 0.54]
+      ]
+    },
+    {
+      "id": "label",
+      "start": 6,
+      "duration": 2,
+      "text": "01 / 04",
+      "x": 0.084,
+      "y": 0.886,
+      "size": 24,
+      "fadeIn": 0.17,
+      "ink": "#0d0f16",
+      "fadeOut": 0.12
+    },
+    {
+      "id": "label",
+      "start": 6,
+      "duration": 2,
+      "text": "MATERIAL",
+      "x": 0.852,
+      "y": 0.886,
+      "size": 24,
+      "fadeIn": 0.17,
+      "ink": "#0d0f16",
+      "fadeOut": 0.12
+    },
+    {
+      "id": "glyph",
+      "start": 8,
+      "duration": 1,
+      "zoom": [
+        [0, 1.56],
+        [0.4, 1.08],
+        [1, 1.18]
+      ],
+      "speed": 1.34
+    },
+    {
+      "id": "globe",
+      "start": 9,
+      "duration": 1,
+      "offset": 1.1,
+      "zoom": [
+        [0, 1.15],
+        [0.61, 1.24],
+        [1, 3.05]
+      ],
+      "speed": 1.6,
+      "color": "#b7e2ff"
+    },
+    {
+      "id": "crosshair",
+      "start": 8.26,
+      "duration": 1.66,
+      "pointer": [
+        [0, 0.18, 0.28],
+        [0.45, 0.61, 0.36],
+        [1.08, 0.54, 0.54],
+        [1.61, 0.74, 0.26]
+      ],
+      "fadeIn": 0.12,
+      "fadeOut": 0.21,
+      "opacity": 0.68
+    },
+    {
+      "id": "galaxy",
+      "start": 10,
+      "duration": 2,
+      "intensity": 1.42,
+      "zoom": [
+        [0, 1.15],
+        [2, 1.4]
+      ]
+    },
+    {
+      "id": "graphed",
+      "start": 10,
+      "duration": 1.61,
+      "text": "光落成字",
+      "color": "#76c4ff",
+      "size": 289,
+      "speed": 1.45,
+      "fadeOut": 0.19,
+      "pointer": [
+        [0, 0.04, 0.5],
+        [0.82, 0.63, 0.49],
+        [1.49, 0.91, 0.5]
+      ]
+    },
+    {
+      "id": "pressure",
+      "start": 11.5,
+      "duration": 0.5,
+      "text": "SHAPE",
+      "size": 305,
+      "weight": 580,
+      "color": "#769bff",
+      "pointer": [
+        [0, 0, 0.5],
+        [0.55, 1, 0.5]
+      ]
+    },
+    {
+      "id": "beams",
+      "start": 12,
+      "duration": 2,
+      "opacity": 0.44,
+      "scale": 1.42,
+      "speed": 1.6
+    },
+    {
+      "id": "flipboard",
+      "start": 12,
+      "duration": 2,
+      "text": "MOTION",
+      "size": 282,
+      "speed": 1.54,
+      "zoom": [
+        [0, 1.6],
+        [0.68, 1.1],
+        [1.79, 1],
+        [2, 1.25]
+      ]
+    },
+    {
+      "id": "label",
+      "start": 10,
+      "duration": 4,
+      "text": "02 / 04",
+      "x": 0.084,
+      "y": 0.886,
+      "size": 24,
+      "fadeIn": 0.17,
+      "ink": "#fafaff",
+      "fadeOut": 0.12
+    },
+    {
+      "id": "label",
+      "start": 10,
+      "duration": 4,
+      "text": "TYPOGRAPHY",
+      "x": 0.852,
+      "y": 0.886,
+      "size": 24,
+      "fadeIn": 0.17,
+      "ink": "#fafaff",
+      "fadeOut": 0.12
+    },
+    {
+      "id": "depth",
+      "start": 14,
+      "duration": 0.5,
+      "text": "Flow",
+      "size": 370,
+      "color": "#769bff",
+      "weight": 710,
+      "offset": 0.85,
+      "zoom": [
+        [0, 1.01],
+        [0.5, 1.07]
+      ]
+    },
+    {
+      "id": "aftertype",
+      "start": 14.5,
+      "duration": 0.5,
+      "text": "Flow",
+      "size": 370,
+      "color": "#ff5b27",
+      "weight": 710,
+      "offset": 0.85,
+      "zoom": [
+        [0, 1.07],
+        [0.5, 1.1300000000000001]
+      ]
+    },
+    {
+      "id": "glitch",
+      "start": 15,
+      "duration": 0.5,
+      "text": "Flow",
+      "size": 370,
+      "color": "#ff5b27",
+      "weight": 710,
+      "offset": 0.85,
+      "zoom": [
+        [0, 1.13],
+        [0.5, 1.19]
+      ]
+    },
+    {
+      "id": "mirror-type",
+      "start": 15.5,
+      "duration": 0.5,
+      "text": "Flow",
+      "size": 370,
+      "color": "#ff5b27",
+      "weight": 710,
+      "offset": 0.85,
+      "zoom": [
+        [0, 1.19],
+        [0.5, 1.25]
+      ]
+    },
+    {
+      "id": "fluted",
+      "start": 16,
+      "duration": 0.5,
+      "zoom": [
+        [0, 1.36],
+        [0.5, 1.28]
+      ],
+      "offset": 0,
+      "images": ["src/plates/alloy.jpg"]
+    },
+    {
+      "id": "blueprint",
+      "start": 16.5,
+      "duration": 0.5,
+      "zoom": [
+        [0, 1.28],
+        [0.5, 1.2]
+      ],
+      "offset": 0.5,
+      "images": ["src/plates/alloy.jpg"]
+    },
+    {
+      "id": "riso",
+      "start": 17,
+      "duration": 0.5,
+      "zoom": [
+        [0, 1.2000000000000002],
+        [0.5, 1.12]
+      ],
+      "offset": 1,
+      "images": ["src/plates/alloy.jpg"]
+    },
+    {
+      "id": "thermal",
+      "start": 17.5,
+      "duration": 0.5,
+      "zoom": [
+        [0, 1.12],
+        [0.5, 1.04]
+      ],
+      "offset": 1.5,
+      "images": ["src/plates/alloy.jpg"]
+    },
+    {
+      "id": "mosaic",
+      "start": 18,
+      "duration": 1.15,
+      "zoom": [
+        [0, 3.31],
+        [0.82, 1],
+        [1.15, 1.24]
+      ],
+      "speed": 1.2
+    },
+    {
+      "id": "spiral",
+      "start": 19.15,
+      "duration": 1.2,
+      "zoom": [
+        [0, 1.48],
+        [0.4, 0.86],
+        [1.2, 1]
+      ],
+      "speed": 1.87
+    },
+    {
+      "id": "foil",
+      "start": 20.35,
+      "duration": 1.23,
+      "text": "Forma",
+      "detail": "LIGHT STUDIES",
+      "images": ["src/plates/alloy.jpg"],
+      "pointer": [
+        [0, 0.13, 0.8],
+        [0.56, 0.72, 0.29],
+        [1.26, 0.31, 0.42]
+      ],
+      "zoom": [
+        [0, 0.78],
+        [0.54, 0.94],
+        [1.23, 0.99]
+      ],
+      "y": 0.47
+    },
+    {
+      "id": "label",
+      "start": 19.15,
+      "duration": 2.43,
+      "text": "03 / 04",
+      "x": 0.084,
+      "y": 0.886,
+      "size": 24,
+      "fadeIn": 0.17,
+      "ink": "#fafaff",
+      "fadeOut": 0.12
+    },
+    {
+      "id": "label",
+      "start": 19.15,
+      "duration": 2.43,
+      "text": "GALLERY",
+      "x": 0.852,
+      "y": 0.886,
+      "size": 24,
+      "fadeIn": 0.17,
+      "ink": "#fafaff",
+      "fadeOut": 0.12
+    },
+    {
+      "id": "tunnel",
+      "start": 21.58,
+      "duration": 1.42,
+      "zoom": [
+        [0, 1.57],
+        [0.49, 0.88],
+        [1.42, 1.48]
+      ],
+      "speed": 1.56
+    },
+    {
+      "id": "express",
+      "start": 23,
+      "duration": 1.15,
+      "color": "#6c9aff",
+      "zoom": [
+        [0, 1.12],
+        [1.15, 1.38]
+      ],
+      "fadeOut": 0.17
+    },
+    {
+      "id": "meter",
+      "start": 23,
+      "duration": 1.11,
+      "text": "Velocity",
+      "amount": 100,
+      "detail": "%",
+      "offset": 0.09,
+      "speed": 1.94,
+      "scale": 1.08,
+      "color": "#ade1ff",
+      "fadeOut": 0.11
+    },
+    {
+      "id": "silk",
+      "start": 24,
+      "duration": 3,
+      "opacity": 0.47,
+      "color": "#3e4ec5",
+      "fadeIn": 0.15
+    },
+    {
+      "id": "effort",
+      "start": 24,
+      "duration": 1,
+      "text": "推理强度",
+      "detail": "深度",
+      "scale": 1.52,
+      "pointer": [
+        [0, 0.06, 0.5],
+        [0.86, 0.88, 0.5]
+      ]
+    },
+    {
+      "id": "keys",
+      "start": 25,
+      "duration": 1,
+      "items": ["⇧", "⌘", "K"],
+      "scale": 1.6,
+      "offset": 0.14,
+      "speed": 2.07
+    },
+    {
+      "id": "target",
+      "start": 26,
+      "duration": 1,
+      "text": "Launch",
+      "scale": 1.91,
+      "speed": 1.55
+    },
+    {
+      "id": "sparks",
+      "start": 26.55,
+      "duration": 0.45,
+      "x": 0.59,
+      "y": 0.515,
+      "color": "#7fb0ff",
+      "offset": 0.61
+    },
+    {
+      "id": "label",
+      "start": 24,
+      "duration": 3,
+      "text": "04 / 04",
+      "x": 0.084,
+      "y": 0.886,
+      "size": 24,
+      "fadeIn": 0.17,
+      "ink": "#fafaff",
+      "fadeOut": 0.12
+    },
+    {
+      "id": "label",
+      "start": 24,
+      "duration": 3,
+      "text": "INTERACTION",
+      "x": 0.852,
+      "y": 0.886,
+      "size": 24,
+      "fadeIn": 0.17,
+      "ink": "#fafaff",
+      "fadeOut": 0.12
+    },
+    {
+      "id": "ripple",
+      "start": 27,
+      "duration": 0.25,
+      "color": "#a0bdff",
+      "scale": 1,
+      "speed": 1.4
+    },
+    {
+      "id": "terrain",
+      "start": 27.25,
+      "duration": 0.25,
+      "color": "#a0bdff",
+      "scale": 1.15,
+      "speed": 1.4
+    },
+    {
+      "id": "pillar",
+      "start": 27.5,
+      "duration": 0.25,
+      "color": "#a0bdff",
+      "scale": 1.3,
+      "speed": 1.4
+    },
+    {
+      "id": "burst",
+      "start": 27.75,
+      "duration": 0.25,
+      "color": "#a0bdff",
+      "scale": 1.45,
+      "speed": 1.4
+    },
+    {
+      "id": "arcs",
+      "start": 28,
+      "duration": 1.82,
+      "zoom": [
+        [0, 2.67],
+        [0.61, 1],
+        [1.37, 0.89],
+        [1.82, 0.31]
+      ],
+      "fadeOut": 0.33
+    },
+    {
+      "id": "orb",
+      "start": 28,
+      "duration": 1.83,
+      "blend": "screen",
+      "zoom": [
+        [0, 1.68],
+        [0.61, 0.82],
+        [1.37, 0.81],
+        [1.8, 0.042]
+      ],
+      "fadeOut": 0.13
+    },
+    {
+      "id": "mark",
+      "start": 28,
+      "duration": 1.7,
+      "color": "#fafaff",
+      "size": 220,
+      "fadeOut": 0.32,
+      "zoom": [
+        [0, 0.79],
+        [0.81, 1.06],
+        [1.46, 1.06],
+        [1.7, 0.23]
+      ]
+    },
+    {
+      "id": "label",
+      "start": 29.62,
+      "duration": 2.38,
+      "text": "Forma",
+      "x": 0.5,
+      "y": 0.442,
+      "size": 254,
+      "weight": 598,
+      "fadeIn": 0.18,
+      "fadeOut": 0.39,
+      "zoom": [
+        [0, 0.9],
+        [0.64, 1],
+        [2.38, 1.03]
+      ]
+    },
+    {
+      "id": "label",
+      "start": 29.83,
+      "duration": 2.17,
+      "text": "MOTION LIBRARY    /    VOL. 02",
+      "x": 0.5,
+      "y": 0.644,
+      "size": 28,
+      "fadeIn": 0.26,
+      "fadeOut": 0.4,
+      "ink": "#b8bccb"
+    }
+  ]
+}

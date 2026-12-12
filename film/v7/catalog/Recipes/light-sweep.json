@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "lens-stack",
+      "color": "#c4ccff",
+      "text": "FORMA",
+      "rig": {
+        "studio": "soft",
+        "ease": "continuous",
+        "grain": 0.009,
+        "bloom": 0.09,
+        "dolly": 5.04,
+        "azimuth": -28,
+        "elevation": 7,
+        "iris": 0.4,
+        "split": 0,
+        "sweep": [
+          [
+            0,
+            -2
+          ],
+          [
+            3,
+            3.09
+          ]
+        ],
+        "bank": -9,
+        "rim": 1.43
+      }
+    }
+  ]
+}

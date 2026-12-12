@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "workstation",
+      "scale": 0.94,
+      "pointer": [
+        [
+          0,
+          0.12,
+          0.65
+        ],
+        [
+          3,
+          0.87,
+          0.37
+        ]
+      ],
+      "layers": [
+        {
+          "id": "silk",
+          "color": "#7161ce"
+        },
+        {
+          "id": "label",
+          "text": "流动",
+          "x": 0.5,
+          "y": 0.49,
+          "size": 246
+        }
+      ]
+    }
+  ]
+}

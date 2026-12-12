@@ -1,0 +1,395 @@
+{
+  "fps": 50,
+  "width": 2160,
+  "height": 3840,
+  "spans": [
+    {
+      "first": 0,
+      "end": 118,
+      "ids": [
+        "alloy-mark"
+      ]
+    },
+    {
+      "first": 118,
+      "end": 153,
+      "ids": [
+        "drape"
+      ]
+    },
+    {
+      "first": 153,
+      "end": 200,
+      "ids": []
+    },
+    {
+      "first": 200,
+      "end": 275,
+      "ids": [
+        "lens-stack"
+      ]
+    },
+    {
+      "first": 275,
+      "end": 350,
+      "ids": [
+        "alloy-mark",
+        "luma-dust"
+      ]
+    },
+    {
+      "first": 350,
+      "end": 524,
+      "ids": [
+        "alloy-mark",
+        "gobo",
+        "streak"
+      ]
+    },
+    {
+      "first": 524,
+      "end": 550,
+      "ids": [
+        "iris-drive"
+      ]
+    },
+    {
+      "first": 550,
+      "end": 600,
+      "ids": [
+        "silk"
+      ]
+    },
+    {
+      "first": 600,
+      "end": 643,
+      "ids": [
+        "grainfield"
+      ]
+    },
+    {
+      "first": 643,
+      "end": 681,
+      "ids": [
+        "ferro"
+      ]
+    },
+    {
+      "first": 681,
+      "end": 719,
+      "ids": [
+        "opal"
+      ]
+    },
+    {
+      "first": 719,
+      "end": 755,
+      "ids": [
+        "beams"
+      ]
+    },
+    {
+      "first": 755,
+      "end": 800,
+      "ids": [
+        "lens",
+        "silk"
+      ]
+    },
+    {
+      "first": 800,
+      "end": 845,
+      "ids": [
+        "outline"
+      ]
+    },
+    {
+      "first": 845,
+      "end": 877,
+      "ids": [
+        "pressure"
+      ]
+    },
+    {
+      "first": 877,
+      "end": 909,
+      "ids": [
+        "hinge"
+      ]
+    },
+    {
+      "first": 909,
+      "end": 950,
+      "ids": [
+        "iridium",
+        "mirror-type"
+      ]
+    },
+    {
+      "first": 950,
+      "end": 988,
+      "ids": [
+        "flipboard"
+      ]
+    },
+    {
+      "first": 988,
+      "end": 1043,
+      "ids": [
+        "micro-slats"
+      ]
+    },
+    {
+      "first": 1043,
+      "end": 1075,
+      "ids": [
+        "arc-type"
+      ]
+    },
+    {
+      "first": 1075,
+      "end": 1100,
+      "ids": [
+        "focus-words"
+      ]
+    },
+    {
+      "first": 1100,
+      "end": 1143,
+      "ids": [
+        "fluted"
+      ]
+    },
+    {
+      "first": 1143,
+      "end": 1170,
+      "ids": [
+        "etch"
+      ]
+    },
+    {
+      "first": 1170,
+      "end": 1197,
+      "ids": [
+        "riso"
+      ]
+    },
+    {
+      "first": 1197,
+      "end": 1225,
+      "ids": [
+        "dots"
+      ]
+    },
+    {
+      "first": 1225,
+      "end": 1267,
+      "ids": [
+        "shutter"
+      ]
+    },
+    {
+      "first": 1267,
+      "end": 1308,
+      "ids": [
+        "frost"
+      ]
+    },
+    {
+      "first": 1308,
+      "end": 1350,
+      "ids": [
+        "liquify"
+      ]
+    },
+    {
+      "first": 1350,
+      "end": 1418,
+      "ids": [
+        "portal"
+      ]
+    },
+    {
+      "first": 1418,
+      "end": 1467,
+      "ids": [
+        "triptych"
+      ]
+    },
+    {
+      "first": 1467,
+      "end": 1525,
+      "ids": [
+        "planes"
+      ]
+    },
+    {
+      "first": 1525,
+      "end": 1575,
+      "ids": [
+        "louvers"
+      ]
+    },
+    {
+      "first": 1575,
+      "end": 1626,
+      "ids": [
+        "proof-sheet"
+      ]
+    },
+    {
+      "first": 1626,
+      "end": 1672,
+      "ids": [
+        "depth-deck"
+      ]
+    },
+    {
+      "first": 1672,
+      "end": 1714,
+      "ids": [
+        "fan"
+      ]
+    },
+    {
+      "first": 1714,
+      "end": 1758,
+      "ids": [
+        "foil"
+      ]
+    },
+    {
+      "first": 1758,
+      "end": 1800,
+      "ids": [
+        "mosaic"
+      ]
+    },
+    {
+      "first": 1800,
+      "end": 1863,
+      "ids": [
+        "haptic"
+      ]
+    },
+    {
+      "first": 1863,
+      "end": 1912,
+      "ids": [
+        "rocker"
+      ]
+    },
+    {
+      "first": 1912,
+      "end": 1955,
+      "ids": [
+        "peel"
+      ]
+    },
+    {
+      "first": 1955,
+      "end": 2000,
+      "ids": [
+        "liquid-dots"
+      ]
+    },
+    {
+      "first": 2000,
+      "end": 2050,
+      "ids": [
+        "pointer",
+        "ribbon"
+      ]
+    },
+    {
+      "first": 2050,
+      "end": 2097,
+      "ids": [
+        "pursuit"
+      ]
+    },
+    {
+      "first": 2097,
+      "end": 2144,
+      "ids": [
+        "loupe",
+        "spotlight"
+      ]
+    },
+    {
+      "first": 2144,
+      "end": 2200,
+      "ids": [
+        "cursor-zoom"
+      ]
+    },
+    {
+      "first": 2200,
+      "end": 2248,
+      "ids": [
+        "inflect"
+      ]
+    },
+    {
+      "first": 2248,
+      "end": 2294,
+      "ids": [
+        "token-stream"
+      ]
+    },
+    {
+      "first": 2294,
+      "end": 2350,
+      "ids": [
+        "trace"
+      ]
+    },
+    {
+      "first": 2350,
+      "end": 2390,
+      "ids": [
+        "rank"
+      ]
+    },
+    {
+      "first": 2390,
+      "end": 2425,
+      "ids": [
+        "matrix"
+      ]
+    },
+    {
+      "first": 2425,
+      "end": 2460,
+      "ids": [
+        "ratio"
+      ]
+    },
+    {
+      "first": 2460,
+      "end": 2500,
+      "ids": [
+        "equation"
+      ]
+    },
+    {
+      "first": 2500,
+      "end": 2630,
+      "ids": [
+        "vault"
+      ]
+    },
+    {
+      "first": 2630,
+      "end": 2800,
+      "ids": []
+    },
+    {
+      "first": 2800,
+      "end": 3000,
+      "ids": [
+        "alloy-mark"
+      ]
+    }
+  ]
+}

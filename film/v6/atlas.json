@@ -1,0 +1,1732 @@
+{
+  "columns": 15,
+  "rows": 13,
+  "width": 3840,
+  "height": 1872,
+  "frames": 150,
+  "fps": 25,
+  "cells": [
+    "aftertype",
+    "planes",
+    "riso",
+    "ferro",
+    "slots",
+    "effort",
+    "equation",
+    "dither",
+    "pixels",
+    "loupe",
+    "command",
+    "dock",
+    "focus",
+    "meter",
+    "vault",
+    "image-trail",
+    "heart",
+    "pulse",
+    "ink-reveal",
+    "patch",
+    "liquify",
+    "ascii",
+    "snippet",
+    "scan",
+    "cursor-zoom",
+    "scope",
+    "winding",
+    "meridian",
+    "pass",
+    "aurora",
+    "switch",
+    "glyphline",
+    "token-stream",
+    "satin",
+    "grainfield",
+    "peel",
+    "sparks",
+    "progress-line",
+    "nodes",
+    "planet",
+    "monument",
+    "crystal",
+    "terminal",
+    "type",
+    "graphed",
+    "flywall",
+    "slit",
+    "terrain",
+    "liquid-level",
+    "keys",
+    "glow-mark",
+    "frost",
+    "pressure",
+    "thread",
+    "orb",
+    "dots",
+    "marker",
+    "depth",
+    "handset",
+    "fluted",
+    "beams",
+    "tide",
+    "ticker-word",
+    "context",
+    "zoom-rgb",
+    "lens-stack",
+    "prism",
+    "flipboard",
+    "drape",
+    "tech-type",
+    "globe",
+    "streak",
+    "foil",
+    "rays",
+    "alloy",
+    "drop-type",
+    "retrieval",
+    "vhs",
+    "ripple",
+    "filament",
+    "lamella",
+    null,
+    null,
+    null,
+    "iris-drive",
+    "field",
+    "arcs",
+    "locator",
+    "tunnel",
+    "pillar",
+    "number",
+    "crosshair",
+    "portal",
+    "thermal",
+    "silk",
+    "alloy-mark",
+    null,
+    null,
+    null,
+    "studio-key",
+    "punch",
+    "trace",
+    "mosaic",
+    "torn",
+    "orbit-deck",
+    "verbatim",
+    "pointer",
+    "orbit",
+    "duet",
+    "arc-glass",
+    "iridium",
+    "hinge",
+    "seal",
+    "arc-type",
+    "chrome",
+    "rings",
+    "karaoke",
+    "liquid-dots",
+    "refine",
+    "lower",
+    "focus-words",
+    "luma-dust",
+    "swap",
+    "veil",
+    "blueprint",
+    "mirror-type",
+    "attention",
+    "lens",
+    "burn",
+    "rocker",
+    "folder",
+    "end-roll",
+    "steps",
+    "crt",
+    "photon",
+    "fan",
+    "quote",
+    "chapter",
+    "citation",
+    "louvers",
+    "etch",
+    "opal",
+    "checklist",
+    "laser",
+    "pursuit",
+    "rank",
+    "plasma",
+    "edit-track",
+    "spiral",
+    "micro-slats",
+    "caption",
+    "outline",
+    "triptych",
+    "wavecube",
+    "blinds",
+    "thinking",
+    "assistant",
+    "benchmark",
+    "shutter",
+    "radar",
+    "measure",
+    "foldball",
+    "electric",
+    "note",
+    "ribbon",
+    "gobo",
+    "compare",
+    "scanroom",
+    "spectrum",
+    "galaxy",
+    "branch",
+    "curtain",
+    "burst",
+    "spotlight",
+    "haptic",
+    "redact",
+    "matrix",
+    "glyph",
+    "wafer",
+    "depth-deck",
+    "lightning",
+    "wave",
+    "glitch",
+    "proof-sheet",
+    "glass",
+    "express",
+    "ticket",
+    "target",
+    "inflect",
+    "ratio",
+    "eclipse",
+    "caldera",
+    "accordion",
+    "workstation",
+    "jumpcut"
+  ],
+  "opening": {
+    "id": "alloy-mark",
+    "center": [
+      1408,
+      936
+    ]
+  },
+  "title": {
+    "x": 1536,
+    "y": 720,
+    "width": 768,
+    "height": 288
+  },
+  "sources": [
+    {
+      "id": "aftertype",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.12080536912751678,
+      "inset": 192,
+      "source": "3741f91327990746cf54e287aa1e45c1dcccb926e13dc91007c49143a5ee708a"
+    },
+    {
+      "id": "planes",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5973154362416108,
+      "inset": 256,
+      "source": "98f90545f92a09b20cd336afa2f8b23fa888cdd486ad876740c90bcefa8f07b4"
+    },
+    {
+      "id": "riso",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5302013422818792,
+      "inset": 256,
+      "source": "9711c47d8d73b5e8c75e877bd7d5208e91b027d48400790de1522c51a76c155d"
+    },
+    {
+      "id": "ferro",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.46308724832214765,
+      "inset": 256,
+      "source": "65be93f58944a8703adfe2f65d98403ef764c024218c4acc10e48916eeecf6d5"
+    },
+    {
+      "id": "slots",
+      "lo": 1,
+      "hi": 35,
+      "phase": 0.9395973154362416,
+      "inset": 256,
+      "source": "02ae805982ee4a969a1cc5ee425c7e7fd4fe28b7406d7689ea501e6f90ccb833"
+    },
+    {
+      "id": "effort",
+      "lo": 2,
+      "hi": 61,
+      "phase": 0.87248322147651,
+      "inset": 256,
+      "source": "a7fc5d5b40a87ff8a8700f30cdd0322592cde557796bcd686893c3a881d904f1"
+    },
+    {
+      "id": "equation",
+      "lo": 2,
+      "hi": 60,
+      "phase": 0.348993288590604,
+      "inset": 160,
+      "source": "5d716595efef367e9ebd1a75bd67669540de2e8296c36a1a01393e1401614d2a"
+    },
+    {
+      "id": "dither",
+      "lo": 28,
+      "hi": 44,
+      "phase": 0.28187919463087246,
+      "inset": 256,
+      "source": "61293f5269575d76f79f662f2c6c68d7d0a91be9862823e38f4a41240089f8bf"
+    },
+    {
+      "id": "pixels",
+      "lo": 28,
+      "hi": 44,
+      "phase": 0.5503355704697986,
+      "inset": 256,
+      "source": "f0eee754b3427c4347bb22feb19069f920d1700a827a5f6961aa839c91b205be"
+    },
+    {
+      "id": "loupe",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6912751677852349,
+      "inset": 256,
+      "source": "9aafab14c43a4d980397bdf017cbc4119cc3b6eb048880528109f22a321ccc99"
+    },
+    {
+      "id": "command",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.6241610738255033,
+      "inset": 256,
+      "source": "22d82a7854342992bd042d888b1e5d2fff45b566d176a17776193cd44ba1f853"
+    },
+    {
+      "id": "dock",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.6040268456375839,
+      "inset": 256,
+      "source": "001052d4992f08861be79284fa9022e4da82d9a1f57e6069896816a46f959a3e"
+    },
+    {
+      "id": "focus",
+      "lo": 1,
+      "hi": 68,
+      "phase": 0.03355704697986577,
+      "inset": 256,
+      "source": "23d0159e215cbf07a000eb18d65af1d889fdc2a7b6bb50cc4b3e76c48feba999"
+    },
+    {
+      "id": "meter",
+      "lo": 1,
+      "hi": 37,
+      "phase": 0.16778523489932887,
+      "inset": 256,
+      "source": "83d042a6cac8fa5b821d11c5e2388b911e0ab1408620d361080e751967cb72dd"
+    },
+    {
+      "id": "vault",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.2550335570469799,
+      "inset": 256,
+      "source": "80303554ffad19d4b0e91e6d2f8e9daad02d3e2b5daca1625ca377ae061486f6"
+    },
+    {
+      "id": "image-trail",
+      "lo": 1,
+      "hi": 71,
+      "phase": 0.37583892617449666,
+      "inset": 256,
+      "source": "dcd75ae26e0d6041ce19f557efac51f9faa846bf3e634ec7330f6ba210c8ca66"
+    },
+    {
+      "id": "heart",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.912751677852349,
+      "inset": 256,
+      "source": "b26051c254a7ce6dc8e8ff69c1bdb1f5759652fc754d656c372a5b8eba44f9c2"
+    },
+    {
+      "id": "pulse",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.785234899328859,
+      "inset": 256,
+      "source": "603d80e1b39bce694174c030b15f52e56ea7ba1400658cb7d95207fe74d7cf28"
+    },
+    {
+      "id": "ink-reveal",
+      "lo": 1,
+      "hi": 22,
+      "phase": 0.7181208053691275,
+      "inset": 192,
+      "source": "1a27548d98e6c80edfa2dd089f0a943c8cd73043b8cd2755a1045d324e452229"
+    },
+    {
+      "id": "patch",
+      "lo": 3,
+      "hi": 24,
+      "phase": 0.19463087248322147,
+      "inset": 256,
+      "source": "3448c713720459225eab5f6e9dcaf2303e6517ea1ea5b06d6ba60d4d20d186f1"
+    },
+    {
+      "id": "liquify",
+      "lo": 28,
+      "hi": 44,
+      "phase": 0.12751677852348994,
+      "inset": 256,
+      "source": "be1a843f02acfda02ca835995177f97b4036ab7d72b77bcc8af0f1afe13dd2b1"
+    },
+    {
+      "id": "ascii",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.06040268456375839,
+      "inset": 256,
+      "source": "826a51b4e37efe7aceaafe603b05e608dc594c0cb6f9ae70d9520b42959e8ebe"
+    },
+    {
+      "id": "snippet",
+      "lo": 2,
+      "hi": 47,
+      "phase": 0.5369127516778524,
+      "inset": 256,
+      "source": "7949b72af01a3176c5a6d2ba6b40cd78481bbf359104bcfa1d4005ff5195cc87"
+    },
+    {
+      "id": "scan",
+      "lo": 0,
+      "hi": 45,
+      "phase": 0.4697986577181208,
+      "inset": 256,
+      "source": "e6bfd2e59b1e382eb083b09ed9c64189287312a9acac52cbfc99fd9a7f3aa3c7"
+    },
+    {
+      "id": "cursor-zoom",
+      "lo": 6,
+      "hi": 71,
+      "phase": 0.9463087248322147,
+      "inset": 256,
+      "source": "f393c27e6f09564dd247e5db3ead1b93202e74611c0b6b1abac76c97d5e96d0a"
+    },
+    {
+      "id": "scope",
+      "lo": 1,
+      "hi": 36,
+      "phase": 0.8791946308724832,
+      "inset": 256,
+      "source": "833eb9275b3581af0ebceee7e913f24ab530727a4fe2b10f2007f8120062031a"
+    },
+    {
+      "id": "winding",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.8120805369127517,
+      "inset": 256,
+      "source": "a77e1f92804ab3af8af256ea24e1ecdceff326ad61f50011f47e7b67188ab07c"
+    },
+    {
+      "id": "meridian",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.28859060402684567,
+      "inset": 256,
+      "source": "c813bda62e36f6dfd5350dc9dfcd798735c401a03782f17170ca527e4a49db20"
+    },
+    {
+      "id": "pass",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.2214765100671141,
+      "inset": 256,
+      "source": "a4ee7bd11ba0d113525b3eaf92ac627f6addbd79f4d0958f8897f0bf77288c01"
+    },
+    {
+      "id": "aurora",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.15436241610738255,
+      "inset": 256,
+      "source": "7eee8a34ea2fc8b52bc99472581f68d9482d9e86ea2d21e189f17f81266e0be6"
+    },
+    {
+      "id": "switch",
+      "lo": 22,
+      "hi": 69,
+      "phase": 0.6308724832214765,
+      "inset": 256,
+      "source": "262d718bcfa1208789d6e6f8f99d34ba01ed6da1af2677ad75765b10750c3c41"
+    },
+    {
+      "id": "glyphline",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5637583892617449,
+      "inset": 256,
+      "source": "858846f09cd9093e7ed8872b3872928f9463ed7c6ac3199316c37b54c161c9ec"
+    },
+    {
+      "id": "token-stream",
+      "lo": 2,
+      "hi": 51,
+      "phase": 0.040268456375838924,
+      "inset": 256,
+      "source": "95c86629805796dbb5ddf525a1f91b4a291ee25a34e3886e82fb55350b9f1b7c"
+    },
+    {
+      "id": "satin",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.2080536912751678,
+      "inset": 256,
+      "source": "6609236133c22a0c97e3eaf62a524bffc39bae336bc2f6d1be727a8c565eaaa1"
+    },
+    {
+      "id": "grainfield",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.9060402684563759,
+      "inset": 256,
+      "source": "16f73a7b7292c7c2f1cde22349385da14ce19ea8fa8567fc3349b88af0b3af21"
+    },
+    {
+      "id": "peel",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.3825503355704698,
+      "inset": 256,
+      "source": "5ade42c5a2a1340ce60a9471a5a01bfa5559d6503bbc1439d010fadd322cb6c1"
+    },
+    {
+      "id": "sparks",
+      "lo": 17,
+      "hi": 22,
+      "phase": 0.31543624161073824,
+      "inset": 256,
+      "source": "ea308d2bc901e9ef3a7033255168e734e00f077d6823cf8da4deffa80e663443"
+    },
+    {
+      "id": "progress-line",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.7919463087248322,
+      "inset": 256,
+      "source": "eb5c62964766ec8e5894430e869a5098fac3f1f22ff48d54c54bccdeaf54a44c"
+    },
+    {
+      "id": "nodes",
+      "lo": 1,
+      "hi": 71,
+      "phase": 0.7248322147651006,
+      "inset": 256,
+      "source": "c71bce4bff3c02c4463d1affa4db585db9e90ab39c10a7aa0daa030c23d252d4"
+    },
+    {
+      "id": "planet",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6577181208053692,
+      "inset": 256,
+      "source": "72494e15c8010293c0388f31159e685eb0e99ada7e95a416a13643ddfdb1b038"
+    },
+    {
+      "id": "monument",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.1342281879194631,
+      "inset": 256,
+      "source": "bc4ab8f5824b162baf38e34db9a39e50632a790c92fa649d434eba496557e057"
+    },
+    {
+      "id": "crystal",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.7919463087248322,
+      "inset": 256,
+      "source": "de8b5847d69fe359b30eac57250aa56fc631dd20356b26d0bebaee4877563767"
+    },
+    {
+      "id": "terminal",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.348993288590604,
+      "inset": 256,
+      "source": "b5c27296f2d935929cdff049e033aeb3166bbe2d50be8837f4670424083a99c7"
+    },
+    {
+      "id": "type",
+      "lo": 3,
+      "hi": 69,
+      "phase": 0.47651006711409394,
+      "inset": 192,
+      "source": "0b25f34563e0949971041d3d867c53a64e0d743fe364df7a5cd7fd56f41d0f30"
+    },
+    {
+      "id": "graphed",
+      "lo": 12,
+      "hi": 71,
+      "phase": 0.40939597315436244,
+      "inset": 256,
+      "source": "17f1378575e363b2ecec712417c29f4b82d7f5c793f7fd1e3e65994dd00145a8"
+    },
+    {
+      "id": "flywall",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.8859060402684564,
+      "inset": 256,
+      "source": "07d5b5114e74e496ddb17987194257d1b3604f6149b0a420523e9c742204c8eb"
+    },
+    {
+      "id": "slit",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.8187919463087249,
+      "inset": 256,
+      "source": "801f805841c835b87a897933a54aee9529c8859f8f088d2a2f4297b31aa992b3"
+    },
+    {
+      "id": "terrain",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.7516778523489933,
+      "inset": 256,
+      "source": "3da4940c63fe4471448f580e1b9564dd7e48dc0f936124f4a7eed118fbf5ddf8"
+    },
+    {
+      "id": "liquid-level",
+      "lo": 0,
+      "hi": 64,
+      "phase": 0.22818791946308725,
+      "inset": 256,
+      "source": "aeac224917e4f19666b70f3854a35f20d222d6aa92d70cf6e346ad418c31e64c"
+    },
+    {
+      "id": "keys",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.1610738255033557,
+      "inset": 256,
+      "source": "42d55c7c4cef99bb2fc9652844b698658017ba182dccf4385a399fa29507f420"
+    },
+    {
+      "id": "glow-mark",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6711409395973155,
+      "inset": 256,
+      "source": "35dc65e4ecebcfcc693d0ca29066d959fe20f492a631e4bf54a33ac29937504e"
+    },
+    {
+      "id": "frost",
+      "lo": 28,
+      "hi": 44,
+      "phase": 0.5704697986577181,
+      "inset": 256,
+      "source": "3184887eae3808d0163b872f0d6138d0bf23110f2923014c090674d77a7fb2bf"
+    },
+    {
+      "id": "pressure",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.697986577181208,
+      "inset": 192,
+      "source": "4e6b776e230d3497f9c5872865fd16ffef4da5a1bec7a26d4056c002a951e8be"
+    },
+    {
+      "id": "thread",
+      "lo": 2,
+      "hi": 44,
+      "phase": 0.9798657718120806,
+      "inset": 256,
+      "source": "02cc35f1ab24eee7ce8adbd99028b8390e7302559b68818b220f4749a44af084"
+    },
+    {
+      "id": "orb",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.3087248322147651,
+      "inset": 256,
+      "source": "f717930a483fc6a0fdec953151dd4c3ab2be45fa1ca5b7594d0f3b7c43aeede9"
+    },
+    {
+      "id": "dots",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.9530201342281879,
+      "inset": 256,
+      "source": "d20f3bfeafb09438e117f61e4c058fb230b061f9b1c81b6fba526da7dfe4a73c"
+    },
+    {
+      "id": "marker",
+      "lo": 1,
+      "hi": 69,
+      "phase": 0.3221476510067114,
+      "inset": 256,
+      "source": "56b3b0189fd9d66b83b8d972f9f8776cfb81d53107c86b694f3e7c44a1a7345a"
+    },
+    {
+      "id": "depth",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.2550335570469799,
+      "inset": 192,
+      "source": "4d3383dfe394f7287a96c37b4049d809c54159562b8e4d0eae65dd05ac0c1612"
+    },
+    {
+      "id": "handset",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.7315436241610739,
+      "inset": 256,
+      "source": "6533b0317a289636ecb383e6808f7ad7e3bb5aa84d8d239c7bbb3d35eff041d0"
+    },
+    {
+      "id": "fluted",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6644295302013423,
+      "inset": 256,
+      "source": "10d6806f065540eb0857c2342c1285cd934c89d297c1293f8a37275b276a64ac"
+    },
+    {
+      "id": "beams",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5973154362416108,
+      "inset": 256,
+      "source": "54e41aab74f338e99f382e92420fbb169513a9b41449eab3a858d8d786d9a2f5"
+    },
+    {
+      "id": "tide",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.0738255033557047,
+      "inset": 256,
+      "source": "477e0ad70821ada49ade79caf77fa032d7d8df6f2723fd18f741f460d9b92afc"
+    },
+    {
+      "id": "ticker-word",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.006711409395973154,
+      "inset": 192,
+      "source": "2d812d2a8afc6c5910a9e26a24d9ee1ddf9421ff0d047013cbcb97e45775d5f6"
+    },
+    {
+      "id": "context",
+      "lo": 1,
+      "hi": 45,
+      "phase": 0.48322147651006714,
+      "inset": 256,
+      "source": "fc853c8e52eb520d7fc54ff240490dca53c62231e499ace9e521c6b62e17ade4"
+    },
+    {
+      "id": "zoom-rgb",
+      "lo": 28,
+      "hi": 44,
+      "phase": 0.4161073825503356,
+      "inset": 256,
+      "source": "acb491ba3acdeb3d2aaebd8af623fdd0bcea6c468d5e40c9f30e3cfaaacbe96c"
+    },
+    {
+      "id": "lens-stack",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.2348993288590604,
+      "inset": 256,
+      "source": "dc6e364beb90d24e9978ddb93fe3b142d7ae7d3c87bb3db6650fca488952b5a0"
+    },
+    {
+      "id": "prism",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5771812080536913,
+      "inset": 256,
+      "source": "fb316bbb4ed3401f8c66d0dfcb401d52020450764a02323c1dd18f0ea9a9bd89"
+    },
+    {
+      "id": "flipboard",
+      "lo": 0,
+      "hi": 40,
+      "phase": 0.6778523489932886,
+      "inset": 256,
+      "source": "ad70f9101b990f7ca11d81a9c28e342e119c7d4b433c97381dd8a66b71dfbb30"
+    },
+    {
+      "id": "drape",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5436241610738255,
+      "inset": 256,
+      "source": "dc5b0b6819f0e135481b29b96b9cda5cd9803064199f3f2c01d808cc1026001d"
+    },
+    {
+      "id": "tech-type",
+      "lo": 3,
+      "hi": 71,
+      "phase": 0.9664429530201343,
+      "inset": 192,
+      "source": "c19e23891e7ba0948c8b218526a25a22efb07416444b07942a2d4eac2059824e"
+    },
+    {
+      "id": "globe",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.10067114093959731,
+      "inset": 256,
+      "source": "88b1582ba38bf280aaaa9986e56978bd279fd74fe08c8cefe8927882a10ccd17"
+    },
+    {
+      "id": "streak",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5771812080536913,
+      "inset": 256,
+      "source": "f1806bd5489237d73851bf6af56a6da88ef3eaa330dff01bb77a44909e5fc0df"
+    },
+    {
+      "id": "foil",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5100671140939598,
+      "inset": 256,
+      "source": "8571e3ed15d7453fd3f485c36eb516273e3bc1f646a90d75b311415f95a5177d"
+    },
+    {
+      "id": "rays",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.4429530201342282,
+      "inset": 256,
+      "source": "82357656b1f99900027e74d81075754bc6737da12cabbd54a83a6f99afaec69d"
+    },
+    {
+      "id": "alloy",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.9194630872483222,
+      "inset": 256,
+      "source": "048c370318186a2be03ca2c78102652d564f8b8c2e9342008af481291f6d5f04"
+    },
+    {
+      "id": "drop-type",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.2953020134228188,
+      "inset": 192,
+      "source": "1eef6f068a059d6a59503172aae1d8e9bc189bcc415ae4be8e7e21bf01f1f43b"
+    },
+    {
+      "id": "retrieval",
+      "lo": 1,
+      "hi": 71,
+      "phase": 0.3288590604026846,
+      "inset": 256,
+      "source": "567633b40d4945ab34a59a0f5ca8380f1458cc3f892badac150fb5dc9f665a9f"
+    },
+    {
+      "id": "vhs",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.26174496644295303,
+      "inset": 256,
+      "source": "2c99f0384fcd08138233273e37f78aa6e6bcfbb04e89d883ed8f4d845b6be616"
+    },
+    {
+      "id": "ripple",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.19463087248322147,
+      "inset": 256,
+      "source": "52cdf554ec73c399b874ac461fcc6ed14825b130053ecd2bbe9fcf0f6fd0a8cc"
+    },
+    {
+      "id": "filament",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6778523489932886,
+      "inset": 256,
+      "source": "fa3dc965faba83d535ebaf89564e1eff56f2b15ac3faba92fd2ea363a56a0abd"
+    },
+    {
+      "id": "lamella",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.10067114093959731,
+      "inset": 256,
+      "source": "5679c540983dfdea50a7b12aedfd629435459943b20d5e3242a6a607969d1b37"
+    },
+    {
+      "id": "iris-drive",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.4228187919463087,
+      "inset": 256,
+      "source": "3b04df4d97eef72a9ad1b8481d707086d050f7417613d456958ddb88ae03b5ae"
+    },
+    {
+      "id": "field",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.4966442953020134,
+      "inset": 256,
+      "source": "e82cfd41e83cd32d7f9fbc26cb4846329450e0ea7d49238a57261bf59781bbce"
+    },
+    {
+      "id": "arcs",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.9463087248322147,
+      "inset": 256,
+      "source": "4c60e28a9a5f9fdf7579ad6cc22d8b3da0d370930b097c9dd6b6ebacd746f008"
+    },
+    {
+      "id": "locator",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.08053691275167785,
+      "inset": 256,
+      "source": "1e148162cf1b00008a42d0bd167dc7f63fa2ee49b351273b362c98e1543af487"
+    },
+    {
+      "id": "tunnel",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.35570469798657717,
+      "inset": 256,
+      "source": "00b2e9d9146ddae479ae1885b41b327fe62b1a4f940a9997d7af64168c3593d7"
+    },
+    {
+      "id": "pillar",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.28859060402684567,
+      "inset": 256,
+      "source": "049bfe582e145e955630384870e3549a9559bbe99a3278ed39ca95bb5bcf7788"
+    },
+    {
+      "id": "number",
+      "lo": 0,
+      "hi": 69,
+      "phase": 0.7651006711409396,
+      "inset": 256,
+      "source": "8e34e39799548fb215739dea5cfe4c1d7b48771e41a987dd8e55f204e952c7e6"
+    },
+    {
+      "id": "crosshair",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.33557046979865773,
+      "inset": 256,
+      "source": "178c25c1b185fb46bc448bcf4ef9724ad31dbff6845f4409d2145d29132102d4"
+    },
+    {
+      "id": "portal",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.174496644295302,
+      "inset": 256,
+      "source": "e1e2ca3b3d03ae2ae420d71f37e7f4685a0ba8d9efcb623f80b61d3cd4ca9e7f"
+    },
+    {
+      "id": "thermal",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.10738255033557047,
+      "inset": 256,
+      "source": "08ad28ad0a07aeeadc510593062bf51c28c0436ded221f67316b074b51422c5e"
+    },
+    {
+      "id": "silk",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.8657718120805369,
+      "inset": 256,
+      "source": "6c2ba3a7b3d361034add98e81f3b21cbadd769a5a821b649bb3ca76e8aff14ee"
+    },
+    {
+      "id": "alloy-mark",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.2657168649850929,
+      "inset": 256,
+      "source": "13db7e7278c4d2156795efbc0e8c76a47f0c494ae389379553793921606b51e3"
+    },
+    {
+      "id": "studio-key",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.8120805369127517,
+      "inset": 256,
+      "source": "60fac71e9bc930e8a4f3d3be86fa7e03dba2417c4468e8786702fe7b96d4ff23"
+    },
+    {
+      "id": "punch",
+      "lo": 1,
+      "hi": 69,
+      "phase": 0.18791946308724833,
+      "inset": 192,
+      "source": "1ab5d4e0f94c1fcced8cf74cdbb70ab59274dcaa8fdfbd26d52c11f24ba27c5f"
+    },
+    {
+      "id": "trace",
+      "lo": 1,
+      "hi": 51,
+      "phase": 0.8590604026845637,
+      "inset": 256,
+      "source": "f55dc13a68675e519ad28aebcb571eda372279f79010b91610f1b2e37f085161"
+    },
+    {
+      "id": "mosaic",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.06711409395973154,
+      "inset": 256,
+      "source": "85b5369fdbd7a9946ccd8a7d1592c79ff9e59bfc6ca0d17a7e5939d1c97baf98"
+    },
+    {
+      "id": "torn",
+      "lo": 1,
+      "hi": 16,
+      "phase": 0.2684563758389262,
+      "inset": 192,
+      "source": "d84209b254ea789280ee81ce950fb3f0b6a23d204a6b5d49bc8ab51745fc30ec"
+    },
+    {
+      "id": "orbit-deck",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.20134228187919462,
+      "inset": 256,
+      "source": "a14c8f777eaec662f0e307665a4c477b199f9dff45a30ac68b6c151c8df32461"
+    },
+    {
+      "id": "verbatim",
+      "lo": 1,
+      "hi": 71,
+      "phase": 0.6375838926174496,
+      "inset": 256,
+      "source": "3e7ff85281af749fe28ae5ad6ef06992d5949f1beac708e903a8a95202c9b1d8"
+    },
+    {
+      "id": "pointer",
+      "lo": 1,
+      "hi": 69,
+      "phase": 0.610738255033557,
+      "inset": 256,
+      "source": "f6caf4621d583eaf13ff7d5229b2897e15dba8387b90a57edffd5746df62774c"
+    },
+    {
+      "id": "orbit",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.3624161073825503,
+      "inset": 256,
+      "source": "c225d51d5f8647ebd9787f4c231d32adc16bc49535fdaba25d38e0fcb82cb371"
+    },
+    {
+      "id": "duet",
+      "lo": 2,
+      "hi": 65,
+      "phase": 0.020134228187919462,
+      "inset": 256,
+      "source": "57758876bb0dbb8fcf2a43cccbd1355dda9e3aa763496377a385fd9014b4dd19"
+    },
+    {
+      "id": "arc-glass",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.38926174496644295,
+      "inset": 256,
+      "source": "b8105e89b9765967f606476cb4412201cddd031293138cbaed2680f975e527f7"
+    },
+    {
+      "id": "iridium",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.42953020134228187,
+      "inset": 256,
+      "source": "f082585384e3684dd19d154ecf644c086a546f2b271f93297982211bdaa18aa4"
+    },
+    {
+      "id": "hinge",
+      "lo": 3,
+      "hi": 28,
+      "phase": 0.5436241610738255,
+      "inset": 192,
+      "source": "47ae4531fa1f6ec6818491c88a137ea603b9935378f74aee91927dc91ca1a2d3"
+    },
+    {
+      "id": "seal",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.8523489932885906,
+      "inset": 256,
+      "source": "111b6c08f67837f615c90dcb4e2b3fa83f7d36e843686dbc2db8fed64b8e7602"
+    },
+    {
+      "id": "arc-type",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.9865771812080537,
+      "inset": 256,
+      "source": "1f44a9338959c6c740c29a3d2c815903cc8ac7d8fa23a79e070ade20f8fd9f37"
+    },
+    {
+      "id": "chrome",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.48322147651006714,
+      "inset": 256,
+      "source": "35399b17613aed41d59e5c6cd0a5ee2bac512399dd2d7f0fb1233f70cc94df1b"
+    },
+    {
+      "id": "rings",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6375838926174496,
+      "inset": 256,
+      "source": "bec8276fd31282cd6fb680c391b735de96587b4750f72f897fc610a3d1c95842"
+    },
+    {
+      "id": "karaoke",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.11409395973154363,
+      "inset": 256,
+      "source": "fa2bddfbf96f6b7d7a549c1f7b4347b3a446a2515ea38402560f16aac2cd8ea0"
+    },
+    {
+      "id": "liquid-dots",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.04697986577181208,
+      "inset": 256,
+      "source": "13057abdaac74cd96e29c26a50a092da4dea745ee33a502a4e04f578cc35ef3b"
+    },
+    {
+      "id": "refine",
+      "lo": 1,
+      "hi": 64,
+      "phase": 0.5167785234899329,
+      "inset": 256,
+      "source": "47562af7b906264978cc68f51908963a2c358db3e9271740411e25b7976190de"
+    },
+    {
+      "id": "lower",
+      "lo": 2,
+      "hi": 69,
+      "phase": 0.4563758389261745,
+      "inset": 256,
+      "source": "06ecbbfa06f61e6bb82dc5ea7367c608211d6f3c24a71bbbf1d7c53ec86759e9"
+    },
+    {
+      "id": "focus-words",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.38926174496644295,
+      "inset": 192,
+      "source": "e8889bc89959421e1ea46e6ab4cb1d8b9bf57bdbe50f95e34243c3b114b40600"
+    },
+    {
+      "id": "luma-dust",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.8657718120805369,
+      "inset": 256,
+      "source": "b7dcc84a1cbdea681582ace45ba2061ec1291502f932441fa6e24e1db0ec6756"
+    },
+    {
+      "id": "swap",
+      "lo": 11,
+      "hi": 69,
+      "phase": 0.7986577181208053,
+      "inset": 256,
+      "source": "52edd5f538c801eecb43039ccc4ae09549868ef693e628137a1cb2904e918b23"
+    },
+    {
+      "id": "veil",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.7315436241610739,
+      "inset": 256,
+      "source": "9151d44e32b779bd93970187a3d3add12a3e19c4ea26b2b3f0c6d25fadefd291"
+    },
+    {
+      "id": "blueprint",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.9731543624161074,
+      "inset": 256,
+      "source": "696f5289c3e053886ffa7b0a3397c6d2a92550aefef4f5ea12ed147831d5906b"
+    },
+    {
+      "id": "mirror-type",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.14093959731543623,
+      "inset": 192,
+      "source": "d1a6094b027c06c095638a97edd8328e711adb89925b0dec0b6446d4c0930139"
+    },
+    {
+      "id": "attention",
+      "lo": 2,
+      "hi": 50,
+      "phase": 0.6174496644295302,
+      "inset": 256,
+      "source": "c84420299621ae998da2e60d8e8104d75cf034ddea3faa3976b46066ada30f3a"
+    },
+    {
+      "id": "lens",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.21476510067114093,
+      "inset": 256,
+      "source": "6507d3daad390f7115d94a529eac7b3a25a0f2da6ab27af092ae0ff0ac456b31"
+    },
+    {
+      "id": "burn",
+      "lo": 28,
+      "hi": 44,
+      "phase": 0.7046979865771812,
+      "inset": 256,
+      "source": "ad8966fce8a0c29f57c42877178922e349e5f4b60027938ee00a5f004cce5076"
+    },
+    {
+      "id": "rocker",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.959731543624161,
+      "inset": 256,
+      "source": "4a23938ecdaa2a740b1977e0fa154153fc1792cba0ee60a3f5316b9cd472e808"
+    },
+    {
+      "id": "folder",
+      "lo": 4,
+      "hi": 23,
+      "phase": 0.8926174496644296,
+      "inset": 256,
+      "source": "7f084422d85294fbf78ce96d80eb7909e537dc228eaaa680efb9d52472595117"
+    },
+    {
+      "id": "end-roll",
+      "lo": 0,
+      "hi": 60,
+      "phase": 0.3691275167785235,
+      "inset": 256,
+      "source": "a384147d332b509bb742ce6135e34738ecec497e56de243e4a151b29e22290a9"
+    },
+    {
+      "id": "steps",
+      "lo": 2,
+      "hi": 55,
+      "phase": 0.30201342281879195,
+      "inset": 256,
+      "source": "ae1d5ef82c78bed3db0ee41d22e06d418151c54440e835a3303ced821cbacea2"
+    },
+    {
+      "id": "crt",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.24161073825503357,
+      "inset": 256,
+      "source": "2490a69897df96285417ba951b95ff5ab5f882b885a0044d7f3b35a1508345cd"
+    },
+    {
+      "id": "photon",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.7114093959731543,
+      "inset": 256,
+      "source": "603904f783912ad9ad8b9984a41e76e7967f8438fba0a6e02cbf1bd610098772"
+    },
+    {
+      "id": "fan",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6442953020134228,
+      "inset": 256,
+      "source": "27c81dfd543bc1a263283270e09463ed47768a2cff00eaa41071edf432fbd7d9"
+    },
+    {
+      "id": "quote",
+      "lo": 1,
+      "hi": 23,
+      "phase": 0.825503355704698,
+      "inset": 160,
+      "source": "acf2dce21fe67332bbe797b70a8f0b118a61f8176caccc8957487754015215e3"
+    },
+    {
+      "id": "chapter",
+      "lo": 4,
+      "hi": 69,
+      "phase": 0.053691275167785234,
+      "inset": 160,
+      "source": "487bca8fb2892bdc918574db85758e4712349e85fa1e23ad44e3723e55669d09"
+    },
+    {
+      "id": "citation",
+      "lo": 2,
+      "hi": 28,
+      "phase": 0.7718120805369127,
+      "inset": 160,
+      "source": "6efa411484afcbee49117efb08a27cd8cad1f35754d95362e72307dfab54f561"
+    },
+    {
+      "id": "louvers",
+      "lo": 13,
+      "hi": 69,
+      "phase": 0.46308724832214765,
+      "inset": 256,
+      "source": "04c8b9f1a772e35731c3bb1cccdfddd3d2580deefd0eee1307c77583a6271089"
+    },
+    {
+      "id": "etch",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.3959731543624161,
+      "inset": 256,
+      "source": "d873f9c569425f9e0431a0fa314a54c5530c609bddf30f85487c14135c89bc52"
+    },
+    {
+      "id": "opal",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.3288590604026846,
+      "inset": 256,
+      "source": "78130c8e9c8fcd5ee4ee09fbaa287afd4ee07a58923aba69899ea1f05fd2c1f0"
+    },
+    {
+      "id": "checklist",
+      "lo": 1,
+      "hi": 60,
+      "phase": 0.8053691275167785,
+      "inset": 256,
+      "source": "864c0e957b26af8df04c8d284f1f6b36724c3e814e7b309daec98a875e027fca"
+    },
+    {
+      "id": "laser",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.738255033557047,
+      "inset": 256,
+      "source": "cdc5a010fa985b5ca38d4e28bed00feaf7b8a46186e1c8874bd9cebcdba75720"
+    },
+    {
+      "id": "pursuit",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.21476510067114093,
+      "inset": 256,
+      "source": "c5724a5e7d63a7f5c7345b96ecd27fbd3949042fe0facd4ce23f1d09d235eb5f"
+    },
+    {
+      "id": "rank",
+      "lo": 1,
+      "hi": 41,
+      "phase": 0.1476510067114094,
+      "inset": 256,
+      "source": "f7cbfe4cc5b91dd35b922966584b2a8fd55bfdc8c3a9a05c09c04a886bc6f0cb"
+    },
+    {
+      "id": "plasma",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.08053691275167785,
+      "inset": 256,
+      "source": "9e7863936225584b0fd0c45f132e48e186789c2e316fab2ea020ed56a32e9250"
+    },
+    {
+      "id": "edit-track",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.5570469798657718,
+      "inset": 256,
+      "source": "5d2d2fc3b8ee4b8a432c6d76f761ed82bf9c69355debbf0f76d6796e7c963252"
+    },
+    {
+      "id": "spiral",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.4899328859060403,
+      "inset": 256,
+      "source": "5844e67221d0e62bc3e8c9bfe89d2db1da94cc0494ef52dc29ce0a6beb3c1dbd"
+    },
+    {
+      "id": "micro-slats",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.9664429530201343,
+      "inset": 192,
+      "source": "c996458fe161bbe768ee2b194cd04e43d24fe27a955f275c82bcb5bbfd7ab68c"
+    },
+    {
+      "id": "caption",
+      "lo": 1,
+      "hi": 69,
+      "phase": 0.8993288590604027,
+      "inset": 256,
+      "source": "0a0fc172b66ab3ea264cdb8e173f7a3fd1c2ed3c6a1aaa37f647c278729a541e"
+    },
+    {
+      "id": "outline",
+      "lo": 1,
+      "hi": 45,
+      "phase": 0.8322147651006712,
+      "inset": 256,
+      "source": "b4f569b1f0a565356d94fb94a45e80409f5a17089634fb1ccd12f86392992744"
+    },
+    {
+      "id": "triptych",
+      "lo": 3,
+      "hi": 71,
+      "phase": 0.3087248322147651,
+      "inset": 256,
+      "source": "4febf3083b0c9d58bc23713370a98932555813a8a5b9fd09e092beb51468f2f6"
+    },
+    {
+      "id": "wavecube",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.2348993288590604,
+      "inset": 256,
+      "source": "4fa2ff41a9c6b70f065c89305e04281fd8f948d3e8188d8c726a9ce6a99bfac3"
+    },
+    {
+      "id": "blinds",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.174496644295302,
+      "inset": 256,
+      "source": "998a9005c26b94089acc2ae413b8fd61c8e3851f3671a0c8022f16f472879b2d"
+    },
+    {
+      "id": "thinking",
+      "lo": 2,
+      "hi": 60,
+      "phase": 0.6510067114093959,
+      "inset": 256,
+      "source": "8315e83f0180aa9eb2c9bd7af1b93f195fac7ab01dd629979757092364845de0"
+    },
+    {
+      "id": "assistant",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.5838926174496645,
+      "inset": 256,
+      "source": "2c01d8f18370be9f35acb58b72a13b1ac2a682788dade755e90391436c44231a"
+    },
+    {
+      "id": "benchmark",
+      "lo": 2,
+      "hi": 39,
+      "phase": 0.06040268456375839,
+      "inset": 256,
+      "source": "5e78d33a639e5b154e08dcecf3da55fe7f6438ea438381cd5c7d4119df08afe3"
+    },
+    {
+      "id": "shutter",
+      "lo": 28,
+      "hi": 44,
+      "phase": 0.9932885906040269,
+      "inset": 256,
+      "source": "1a094c4b18043a28e29ab03ff23fa608cb96b4c5926a6e6d862c8747b17b1dfd"
+    },
+    {
+      "id": "radar",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.9261744966442953,
+      "inset": 256,
+      "source": "16f1774ba457bf7cb8b841b2cccc916f0aff124e92a2db48937079079d88884d"
+    },
+    {
+      "id": "measure",
+      "lo": 2,
+      "hi": 23,
+      "phase": 0.40268456375838924,
+      "inset": 256,
+      "source": "87470274928b07bf74932f2b73df1eafff1b2481f829ec5c5d7b8fd68105a2eb"
+    },
+    {
+      "id": "foldball",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5033557046979866,
+      "inset": 256,
+      "source": "ecb4790a205dcdbc9d433a290ba42f7c986446e36c98b809d657df4260632771"
+    },
+    {
+      "id": "electric",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.44966442953020136,
+      "inset": 256,
+      "source": "4e274506810e832f02157ddce530857e1fe17515245b5e43e2db15dfec1a5270"
+    },
+    {
+      "id": "note",
+      "lo": 1,
+      "hi": 69,
+      "phase": 0.7449664429530202,
+      "inset": 256,
+      "source": "2454e91c68f47f1b553fc5b197354830482f2476e958888c40ec700e90800a9a"
+    },
+    {
+      "id": "ribbon",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.7583892617449665,
+      "inset": 256,
+      "source": "44bcdc839016381f949ea12beab541be58a2c783abadd3f1201dc126a7dfc88d"
+    },
+    {
+      "id": "gobo",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.15436241610738255,
+      "inset": 256,
+      "source": "bb75a02f7141b4be41a643e1702021bffc528f53f342015947bd0e29e72b2f81"
+    },
+    {
+      "id": "compare",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.087248322147651,
+      "inset": 256,
+      "source": "3883778ede72e0bbe1140153f949ecef6614239eea5bfe8d79c9bfc2fd575888"
+    },
+    {
+      "id": "scanroom",
+      "lo": 12,
+      "hi": 56,
+      "phase": 0.020134228187919462,
+      "inset": 256,
+      "source": "1ec016f49cf2ae16319f8b7397911856fa76b1adf8fa9e655931a4525ca9e38c"
+    },
+    {
+      "id": "spectrum",
+      "lo": 1,
+      "hi": 71,
+      "phase": 0.013422818791946308,
+      "inset": 256,
+      "source": "65654895af16bd1f587adb85d48692beba853154c4b138fadd972f46653e2806"
+    },
+    {
+      "id": "galaxy",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.8859060402684564,
+      "inset": 256,
+      "source": "0779400cafb6623490868a8811c7b46aeef2462be3510ce5b9976a1a4825d138"
+    },
+    {
+      "id": "branch",
+      "lo": 2,
+      "hi": 71,
+      "phase": 0.9060402684563759,
+      "inset": 256,
+      "source": "287a7b9b12ee2dc151566d56c273e70f50ca8ee44af676d18881df1e5cea5af1"
+    },
+    {
+      "id": "curtain",
+      "lo": 28,
+      "hi": 44,
+      "phase": 0.8389261744966443,
+      "inset": 256,
+      "source": "da8d07e9b5134c36379ff49b6ae8fe6592ad48a00d3f38192648eb97a4f5012d"
+    },
+    {
+      "id": "burst",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.7718120805369127,
+      "inset": 256,
+      "source": "0749331c0e1b636b256f5a992bdef8eb6c696b3c16a96964776cee12a29aded9"
+    },
+    {
+      "id": "spotlight",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.2483221476510067,
+      "inset": 256,
+      "source": "ca787adaa1bea51137ce2d87074401519541aae8aacaf78e1c30521524074931"
+    },
+    {
+      "id": "haptic",
+      "lo": 0,
+      "hi": 65,
+      "phase": 0.18120805369127516,
+      "inset": 256,
+      "source": "2ea76bdb92f3e13da74d2de44b87369670bc71d46a6f7d764a3ce8e7c26ffc78"
+    },
+    {
+      "id": "redact",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6577181208053692,
+      "inset": 256,
+      "source": "9c7422cef29e223951f01c1f9c117c4e53221097c6b3508afeb4d3f00d5113f5"
+    },
+    {
+      "id": "matrix",
+      "lo": 1,
+      "hi": 37,
+      "phase": 0.5906040268456376,
+      "inset": 256,
+      "source": "365304e25dea5b0cad471b08dd8d132e021137ded9658f15d32a6e91b096a163"
+    },
+    {
+      "id": "glyph",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.5234899328859061,
+      "inset": 256,
+      "source": "72c0e89f33a524f05d160965a28814294e43e08120ed1661cf932475bb22e6e9"
+    },
+    {
+      "id": "wafer",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0,
+      "inset": 256,
+      "source": "0c805ce05a42cf83ca2ee08ffec03110ac4c0f9cee615e2f8ba82cff5bf375ac"
+    },
+    {
+      "id": "depth-deck",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.9328859060402684,
+      "inset": 256,
+      "source": "911a31f19645ea51e766f459f227233100a7e99bc011dee124972ab7f41d6bbe"
+    },
+    {
+      "id": "lightning",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.040268456375838924,
+      "inset": 256,
+      "source": "f8cf85ad5cf750b531668ff95571c8151fee0d3f1ecf1bb98219cd1d8554f609"
+    },
+    {
+      "id": "wave",
+      "lo": 1,
+      "hi": 69,
+      "phase": 0.3422818791946309,
+      "inset": 256,
+      "source": "190f783cf4d478c1010d4c1cb63e64784afebdcbb067ae14d0f4eafb185b092e"
+    },
+    {
+      "id": "glitch",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.2751677852348993,
+      "inset": 192,
+      "source": "4b624c79218dd1e5f41b1f989788162b1431f8a8ab6eaee00aae53e6e0e668c7"
+    },
+    {
+      "id": "proof-sheet",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.7516778523489933,
+      "inset": 256,
+      "source": "dc6614246168751035083afb341bb98d5e7683f4b80e1d3c6e7fa623469babcb"
+    },
+    {
+      "id": "glass",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6845637583892618,
+      "inset": 256,
+      "source": "8224202b906c4fa641b0c76d3723184b3d6c84c4c811bf251afd0c6203b5dacd"
+    },
+    {
+      "id": "express",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.6174496644295302,
+      "inset": 256,
+      "source": "9c3b280ec7fd59ec6d4328003513a685c92c6726536ceb6119f8ac10096e77fe"
+    },
+    {
+      "id": "ticket",
+      "lo": 1,
+      "hi": 71,
+      "phase": 0.09395973154362416,
+      "inset": 256,
+      "source": "c78f1dfb12b3f763a0789c75160fea53ff04e395b24973ada59951d97ea013bf"
+    },
+    {
+      "id": "target",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.026845637583892617,
+      "inset": 256,
+      "source": "ce578e3298c2f12fce2b44c116eba1dcf4a57921dc412f49e22ade00b3aad336"
+    },
+    {
+      "id": "inflect",
+      "lo": 1,
+      "hi": 18,
+      "phase": 0.5033557046979866,
+      "inset": 192,
+      "source": "074fb4094ba36ac10ac6861859ff0e81e8011790cb29c01a5a570b33f5a16c88"
+    },
+    {
+      "id": "ratio",
+      "lo": 1,
+      "hi": 46,
+      "phase": 0.436241610738255,
+      "inset": 256,
+      "source": "31ef5eeb699d385679091d012f917400cf6b37407cfe668b9ffc63e342e9eda1"
+    },
+    {
+      "id": "eclipse",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.3691275167785235,
+      "inset": 256,
+      "source": "cd93b7e87343c0437af624e6509d426b5f60936c69be0796879cd4c010ca93ed"
+    },
+    {
+      "id": "caldera",
+      "lo": 0,
+      "hi": 71,
+      "phase": 0.8456375838926175,
+      "inset": 256,
+      "source": "2c28eaee09d2c1e10be6715e87c8df12fc63720e50f265582fd4a496b425f521"
+    },
+    {
+      "id": "accordion",
+      "lo": 3,
+      "hi": 71,
+      "phase": 0.7785234899328859,
+      "inset": 256,
+      "source": "9d9bcd406150611ef22b3baaa3e167b1e09ebf400ca90f21200fd8189815e47e"
+    },
+    {
+      "id": "workstation",
+      "lo": 2,
+      "hi": 65,
+      "phase": 0.4429530201342282,
+      "inset": 256,
+      "source": "f96c1f92168efa6a3f4fc59f265cc71281b96945268efd2b0834ab32dff3c9af"
+    },
+    {
+      "id": "jumpcut",
+      "lo": 1,
+      "hi": 60,
+      "phase": 0.9261744966442953,
+      "inset": 256,
+      "source": "72b445e757ccb8a29f80af748c7fc8a1e5099897408067b2710e75cb2c6a6358"
+    }
+  ]
+}

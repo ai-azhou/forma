@@ -1,0 +1,85 @@
+{
+  "$schema": "../../agent/project.schema.json",
+  "variants": [
+    { "name": "nocturne-wide", "style": "nocturne", "width": 1920, "height": 1080 },
+    { "name": "nocturne-tall", "style": "nocturne", "width": 1080, "height": 1920 },
+    { "name": "folio-wide", "style": "folio", "width": 1920, "height": 1080 },
+    { "name": "folio-tall", "style": "folio", "width": 1080, "height": 1920 },
+    { "name": "relay-wide", "style": "relay", "width": 1920, "height": 1080 },
+    { "name": "relay-tall", "style": "relay", "width": 1080, "height": 1920 }
+  ],
+  "tracks": [
+    { "role": "score", "file": "film/v3/Score.wav", "offset": 20, "fadeIn": 0.2, "fadeOut": 0.79 },
+    { "role": "fx", "file": "film/v3/Foley.wav", "offset": 20, "fadeOut": 0.71 }
+  ],
+  "shots": [
+    {
+      "seconds": 2.5,
+      "layers": [
+        {
+          "id": "x:prism",
+          "fadeIn": 0.31,
+          "offset": 0.6,
+          "zoom": [
+            [0, 1.9],
+            [1.65, 1.05],
+            [2.5, 1.08]
+          ],
+          "portrait": {
+            "zoom": [
+              [0, 1.78],
+              [1.65, 1],
+              [2.5, 1]
+            ]
+          }
+        },
+        { "query": "焦外浮尘", "opacity": 0.52, "fadeIn": 0.31, "fadeOut": 0.23 },
+        {
+          "id": "label",
+          "text": "01   /   LIGHT",
+          "ink": "#fffefa",
+          "size": 32,
+          "x": 0.125,
+          "y": 0.89,
+          "fadeIn": 0.52,
+          "portrait": { "x": 0.5, "y": 0.78 }
+        }
+      ]
+    },
+    {
+      "seconds": 3.5,
+      "layers": [
+        {
+          "id": "x:edition",
+          "items": ["光为什么", "会转弯？"],
+          "values": [45],
+          "amount": 1.5,
+          "text": "从空气斜射入玻璃，光线偏向法线。",
+          "detail": "REFRACTION",
+          "matte": {
+            "shape": "horizontal",
+            "open": [
+              [0, 0.01],
+              [0.39, 1]
+            ]
+          },
+          "camera": {
+            "zoom": [
+              [0, 1],
+              [3.5, 1.028]
+            ]
+          },
+          "portrait": {
+            "matte": {
+              "shape": "vertical",
+              "open": [
+                [0, 0.01],
+                [0.39, 1]
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

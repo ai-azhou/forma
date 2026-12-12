@@ -1,0 +1,119 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "fps": 50,
+  "duration": 60,
+  "layers": [
+    {
+      "id": "x:motion-six",
+      "start": 0,
+      "duration": 4,
+      "offset": 0
+    },
+    {
+      "id": "x:motion-six",
+      "start": 4,
+      "duration": 3,
+      "offset": 4
+    },
+    {
+      "id": "x:motion-six",
+      "start": 7,
+      "duration": 4,
+      "offset": 7
+    },
+    {
+      "id": "x:motion-six",
+      "start": 11,
+      "duration": 5,
+      "offset": 11
+    },
+    {
+      "id": "x:motion-six",
+      "start": 16,
+      "duration": 3,
+      "offset": 16
+    },
+    {
+      "id": "x:motion-six",
+      "start": 19,
+      "duration": 3,
+      "offset": 19
+    },
+    {
+      "id": "x:motion-six",
+      "start": 22,
+      "duration": 2.5,
+      "offset": 22
+    },
+    {
+      "id": "x:motion-six",
+      "start": 24.5,
+      "duration": 2.5,
+      "offset": 24.5
+    },
+    {
+      "id": "x:motion-six",
+      "start": 27,
+      "duration": 4.5,
+      "offset": 27
+    },
+    {
+      "id": "x:motion-six",
+      "start": 31.5,
+      "duration": 4.5,
+      "offset": 31.5
+    },
+    {
+      "id": "x:motion-six",
+      "start": 36,
+      "duration": 4,
+      "offset": 36
+    },
+    {
+      "id": "x:motion-six",
+      "start": 40,
+      "duration": 4,
+      "offset": 40
+    },
+    {
+      "id": "x:motion-six",
+      "start": 44,
+      "duration": 3,
+      "offset": 44
+    },
+    {
+      "id": "x:motion-six",
+      "start": 47,
+      "duration": 3,
+      "offset": 47
+    },
+    {
+      "id": "x:motion-six",
+      "start": 50,
+      "duration": 6,
+      "offset": 50,
+      "images": [
+        "film/v7/Wide-Wall.mp4"
+      ]
+    },
+    {
+      "id": "x:motion-six",
+      "start": 56,
+      "duration": 4,
+      "offset": 56
+    }
+  ],
+  "tracks": [
+    {
+      "file": "film/v6/audio/Score.wav",
+      "role": "score",
+      "gain": 1
+    },
+    {
+      "file": "film/v6/audio/Foley.wav",
+      "role": "fx",
+      "gain": 1
+    }
+  ]
+}

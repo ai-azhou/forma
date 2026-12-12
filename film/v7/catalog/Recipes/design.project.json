@@ -1,0 +1,78 @@
+{
+  "$schema": "../../../../agent/project.schema.json",
+  "variants": [
+    {
+      "name": "blue",
+      "style": "nocturne",
+      "width": 768,
+      "height": 432,
+      "fps": 24,
+      "design": {
+        "background": "#283ae1",
+        "ink": "#ffffff"
+      }
+    },
+    {
+      "name": "cream",
+      "style": "nocturne",
+      "width": 768,
+      "height": 432,
+      "fps": 24,
+      "design": {
+        "background": "#eeeae2",
+        "ink": "#222229"
+      }
+    },
+    {
+      "name": "black",
+      "style": "nocturne",
+      "width": 768,
+      "height": 432,
+      "fps": 24,
+      "design": {
+        "background": "#17161d",
+        "ink": "#ff9d66"
+      }
+    }
+  ],
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "shots": [
+    {
+      "seconds": 3,
+      "layers": [
+        {
+          "id": "mark",
+          "size": 223,
+          "x": 0.288,
+          "y": 0.51
+        },
+        {
+          "id": "label",
+          "text": "Forma",
+          "x": 0.584,
+          "y": 0.51,
+          "size": 275,
+          "weight": 410,
+          "zoom": [
+            [
+              0,
+              0.92
+            ],
+            [
+              1,
+              1.04
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

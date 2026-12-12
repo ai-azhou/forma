@@ -1,0 +1,37 @@
+{
+  "$schema": "../../agent/project.schema.json",
+  "variants": [
+    { "name": "recut", "style": "nocturne", "width": 960, "height": 540, "fps": 30 },
+    { "name": "overlay", "style": "nocturne", "width": 1920, "height": 1080, "fps": 30, "alpha": true }
+  ],
+  "take": { "file": "examples/v3/Take.mp4", "trim": true, "threshold": -38, "minPause": 0.44, "pad": 0.12 },
+  "srt": "examples/v3/Take.srt",
+  "subtitles": { "id": "karaoke", "y": 0.83, "portrait": { "y": 0.71 } },
+  "rules": [
+    {
+      "contains": "正文",
+      "layer": {
+        "id": "verbatim",
+        "wave": "examples/v3/Take.mp4",
+        "waveStart": 0.08,
+        "scale": 0.49,
+        "y": 0.15
+      }
+    },
+    {
+      "contains": "停顿",
+      "layer": {
+        "id": "label",
+        "text": "02   /   RIPPLE CUT",
+        "x": 0.19,
+        "y": 0.095,
+        "ink": "#ffffff",
+        "size": 35
+      }
+    },
+    { "contains": "字幕", "layer": { "query": "焦外浮尘", "intensity": 1.8 } }
+  ],
+  "tracks": [
+    { "role": "score", "file": "film/v3/Score.wav", "offset": 8, "gain": 0.54, "duck": true, "fadeOut": 0.35 }
+  ]
+}

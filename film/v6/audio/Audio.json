@@ -1,0 +1,40 @@
+{
+  "seconds": 60,
+  "bpm": 120,
+  "fps": 50,
+  "framesPerBeat": 25,
+  "sampleRate": 48000,
+  "channels": 2,
+  "samplesPerChannel": 2880000,
+  "bitsPerSample": 24,
+  "tracks": [
+    {
+      "file": "film/v6/audio/Score.wav",
+      "gain": 1,
+      "codec": "pcm_s24le",
+      "lufs": -15.2,
+      "lra": 7.1,
+      "dBTP": -2.4
+    },
+    {
+      "file": "film/v6/audio/Foley.wav",
+      "gain": 1,
+      "codec": "pcm_s24le",
+      "lufs": -23.5,
+      "lra": 8.1,
+      "dBTP": -4.6
+    }
+  ],
+  "PCM": {
+    "codec": "pcm_s24le",
+    "lufs": -14.8,
+    "lra": 6.8,
+    "dBTP": -2.3
+  },
+  "AAC_320k": {
+    "codec": "aac",
+    "lufs": -14.8,
+    "lra": 6.8,
+    "dBTP": -2.4
+  }
+}

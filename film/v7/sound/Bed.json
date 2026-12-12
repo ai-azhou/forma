@@ -1,0 +1,102 @@
+{
+  "file": ".work/v7/bed.wav",
+  "gain": 1,
+  "seconds": 408,
+  "pages": 68,
+  "pageDuration": 6,
+  "fps": 50,
+  "frames": 20400,
+  "rate": 48000,
+  "channels": 2,
+  "bits": 24,
+  "samplesPerChannel": 19584000,
+  "lufs": -17.2,
+  "lra": 2.9,
+  "dBTP": -4.5,
+  "markers": [
+    {
+      "title": "Light fields",
+      "seconds": 0
+    },
+    {
+      "title": "Space",
+      "seconds": 48
+    },
+    {
+      "title": "Type",
+      "seconds": 66
+    },
+    {
+      "title": "Interaction",
+      "seconds": 102
+    },
+    {
+      "title": "Gallery",
+      "seconds": 138
+    },
+    {
+      "title": "Textures",
+      "seconds": 162
+    },
+    {
+      "title": "Transitions",
+      "seconds": 180
+    },
+    {
+      "title": "Data",
+      "seconds": 198
+    },
+    {
+      "title": "Classics",
+      "seconds": 216
+    },
+    {
+      "title": "Micro",
+      "seconds": 252
+    },
+    {
+      "title": "Annotations",
+      "seconds": 270
+    },
+    {
+      "title": "Cinema",
+      "seconds": 288
+    },
+    {
+      "title": "Stage",
+      "seconds": 306
+    },
+    {
+      "title": "Intelligence",
+      "seconds": 324
+    },
+    {
+      "title": "Editorial",
+      "seconds": 342
+    },
+    {
+      "title": "Studio",
+      "seconds": 360
+    },
+    {
+      "title": "Camera",
+      "seconds": 378
+    },
+    {
+      "title": "Lighting",
+      "seconds": 384
+    },
+    {
+      "title": "Composition",
+      "seconds": 390
+    },
+    {
+      "title": "Time",
+      "seconds": 396
+    },
+    {
+      "title": "Delivery",
+      "seconds": 402
+    }
+  ]
+}

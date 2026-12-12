@@ -1,0 +1,29 @@
+{
+  "alpha": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "duration": 4,
+  "layers": [
+    {
+      "id": "karaoke",
+      "text": "先 让 光 落在 标题上",
+      "color": "#e7ff46",
+      "start": 0.15,
+      "duration": 2.05,
+      "starts": [0, 0.25625, 0.5125, 0.76875, 1.28125],
+      "y": 0.725,
+      "fadeOut": 0.115
+    },
+    {
+      "id": "karaoke",
+      "text": "再 跟着 节奏 切换",
+      "color": "#e7ff46",
+      "start": 2.2800000000000002,
+      "duration": 1.72,
+      "starts": [0, 0.245714, 0.737143, 1.228571],
+      "y": 0.725,
+      "fadeOut": 0.115
+    }
+  ]
+}

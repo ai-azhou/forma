@@ -1,0 +1,44 @@
+{
+  "$schema": "../agent/recipe.schema.json",
+  "width": 1280,
+  "height": 720,
+  "duration": 6,
+  "fps": 30,
+  "audio": "public/launch.mp4",
+  "audioStart": 2,
+  "layers": [
+    { "id": "footage", "images": ["public/launch.mp4"], "sourceStart": 2, "duration": 2.5 },
+    {
+      "id": "note",
+      "text": "材质",
+      "detail": "OPTICS",
+      "path": [
+        [0, 0.38, 0.55],
+        [1.2, 0.46, 0.51],
+        [2.5, 0.41, 0.58]
+      ],
+      "duration": 2.5
+    },
+    {
+      "id": "burn",
+      "images": ["public/launch.mp4", "src/plates/coral.jpg"],
+      "sourceStart": 4.5,
+      "start": 2.5,
+      "duration": 1
+    },
+    {
+      "id": "compare",
+      "images": ["src/plates/coral.jpg", "public/launch.mp4"],
+      "sourceStart": 6,
+      "start": 3.5,
+      "duration": 2.5,
+      "text": "静帧",
+      "detail": "视频",
+      "pointer": [
+        [0, 0.75, 0.5],
+        [1.05, 0.18, 0.5],
+        [2.4, 0.51, 0.5]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "workstation",
+      "scale": 0.68,
+      "x": 0.348,
+      "y": 0.515,
+      "layers": [
+        {
+          "id": "footage",
+          "images": [
+            "src/plates/cine144.jpg"
+          ],
+          "start": 0,
+          "duration": 3
+        },
+        {
+          "id": "label",
+          "text": "天光",
+          "x": 0.265,
+          "y": 0.275,
+          "size": 184,
+          "fadeIn": 0.23,
+          "start": 0,
+          "duration": 3
+        }
+      ]
+    },
+    {
+      "id": "handset",
+      "scale": 0.98,
+      "x": 0.81,
+      "y": 0.5,
+      "layers": [
+        {
+          "id": "footage",
+          "images": [
+            "src/plates/cine144.jpg"
+          ],
+          "start": 0,
+          "duration": 3
+        },
+        {
+          "id": "label",
+          "text": "天光",
+          "x": 0.5,
+          "y": 0.2,
+          "size": 257,
+          "fadeIn": 0.23,
+          "start": 0,
+          "duration": 3
+        }
+      ]
+    }
+  ]
+}

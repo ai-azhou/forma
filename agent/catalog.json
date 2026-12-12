@@ -1,0 +1,5864 @@
+[
+  {
+    "id": "pillar",
+    "name": "体积光柱",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/light-pillar",
+    "keywords": "光束 能量 聚合 启动 魔法",
+    "defaults": {
+      "id": "pillar",
+      "color": "#d598ff"
+    },
+    "index": 1,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/pillar.mp4",
+    "poster": "media/Frames/pillar.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "pillar",
+          "color": "#d598ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "prism",
+    "name": "三棱光谱",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/prism",
+    "keywords": "折射 演进 空间 未来 透明",
+    "defaults": {
+      "id": "prism",
+      "color": "#8edbff"
+    },
+    "index": 2,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/prism.mp4",
+    "poster": "media/Frames/prism.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "prism",
+          "color": "#8edbff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "silk",
+    "name": "褶皱绸缎",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/silk",
+    "keywords": "奢侈品 柔和 布料 紫",
+    "defaults": {
+      "id": "silk",
+      "color": "#7752ff"
+    },
+    "index": 3,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/silk.mp4",
+    "poster": "media/Frames/silk.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "silk",
+          "color": "#7752ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "aurora",
+    "name": "极光帘",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/aurora",
+    "keywords": "北欧 天空 氛围 空白",
+    "defaults": {
+      "id": "aurora",
+      "color": "#21ffa9"
+    },
+    "index": 4,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/aurora.mp4",
+    "poster": "media/Frames/aurora.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "aurora",
+          "color": "#21ffa9"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rays",
+    "name": "天光散射",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/light-rays",
+    "keywords": "神圣 展台 开场 聚光",
+    "defaults": {
+      "id": "rays",
+      "color": "#e6edff"
+    },
+    "index": 5,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/rays.mp4",
+    "poster": "media/Frames/rays.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "rays",
+          "color": "#e6edff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "veil",
+    "name": "暗紫光幕",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/dark-veil",
+    "keywords": "神秘 渐变 深色",
+    "defaults": {
+      "id": "veil",
+      "color": "#7620ed"
+    },
+    "index": 6,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/veil.mp4",
+    "poster": "media/Frames/veil.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "veil",
+          "color": "#7620ed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scanroom",
+    "name": "扫描空间",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/grid-scan",
+    "keywords": "隧道 网格 空间 透视",
+    "defaults": {
+      "id": "scanroom",
+      "color": "#7fc4ff"
+    },
+    "index": 7,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/scanroom.mp4",
+    "poster": "media/Frames/scanroom.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "scanroom",
+          "color": "#7fc4ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "orb",
+    "name": "光环呼吸",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/orb",
+    "keywords": "语音 助手 听觉 AI",
+    "defaults": {
+      "id": "orb",
+      "color": "#59bcff"
+    },
+    "index": 8,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/orb.mp4",
+    "poster": "media/Frames/orb.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "orb",
+          "color": "#59bcff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "beams",
+    "name": "分段银光",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/beams",
+    "keywords": "反射 条纹 材料",
+    "defaults": {
+      "id": "beams",
+      "color": "#f5f5ff"
+    },
+    "index": 9,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/beams.mp4",
+    "poster": "media/Frames/beams.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "beams",
+          "color": "#f5f5ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "galaxy",
+    "name": "跃迁星野",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/galaxy",
+    "keywords": "宇宙 夜空 星星 空间",
+    "defaults": {
+      "id": "galaxy",
+      "color": "#cfebff"
+    },
+    "index": 10,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/galaxy.mp4",
+    "poster": "media/Frames/galaxy.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "galaxy",
+          "color": "#cfebff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "blinds",
+    "name": "渐变百叶",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/gradient-blinds",
+    "keywords": "折射 紫 渐变 栅格",
+    "defaults": {
+      "id": "blinds",
+      "color": "#542eff"
+    },
+    "index": 11,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/blinds.mp4",
+    "poster": "media/Frames/blinds.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "blinds",
+          "color": "#542eff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ferro",
+    "name": "磁流体",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/ferrofluid",
+    "keywords": "磁性 波动 黑金属 表面",
+    "defaults": {
+      "id": "ferro",
+      "color": "#b3c9ff"
+    },
+    "index": 12,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/ferro.mp4",
+    "poster": "media/Frames/ferro.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "ferro",
+          "color": "#b3c9ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "terrain",
+    "name": "等高山脊",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/topography",
+    "keywords": "地图 地形 数据 波峰",
+    "defaults": {
+      "id": "terrain",
+      "color": "#72a9f9"
+    },
+    "index": 13,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/terrain.mp4",
+    "poster": "media/Frames/terrain.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "terrain",
+          "color": "#72a9f9"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lightning",
+    "name": "分形闪电",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/lightning",
+    "keywords": "电流 能量 冲击",
+    "defaults": {
+      "id": "lightning",
+      "color": "#5e8aff"
+    },
+    "index": 14,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/lightning.mp4",
+    "poster": "media/Frames/lightning.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "lightning",
+          "color": "#5e8aff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "opal",
+    "name": "珠光薄膜",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/iridescence",
+    "keywords": "虹彩 浅色 梦幻 水",
+    "defaults": {
+      "id": "opal",
+      "color": "#62e3ff"
+    },
+    "index": 15,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/opal.mp4",
+    "poster": "media/Frames/opal.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "opal",
+          "color": "#62e3ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "express",
+    "name": "霓虹高速",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/hyperspeed",
+    "keywords": "加速 赛道 速度 交通",
+    "defaults": {
+      "id": "express",
+      "color": "#2cdbff"
+    },
+    "index": 16,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/express.mp4",
+    "poster": "media/Frames/express.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "express",
+          "color": "#2cdbff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "grainfield",
+    "name": "颗粒渐变",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/grainient",
+    "keywords": "暖色 海报 橙色 噪点",
+    "defaults": {
+      "id": "grainfield",
+      "color": "#ff690c"
+    },
+    "index": 17,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/grainfield.mp4",
+    "poster": "media/Frames/grainfield.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "grainfield",
+          "color": "#ff690c"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ripple",
+    "name": "波纹网格",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/ripple-grid",
+    "keywords": "脉冲 弹性 极简",
+    "defaults": {
+      "id": "ripple",
+      "color": "#c0daff"
+    },
+    "index": 18,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/ripple.mp4",
+    "poster": "media/Frames/ripple.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "ripple",
+          "color": "#c0daff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "chrome",
+    "name": "液态铬",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/liquid-chrome",
+    "keywords": "银 金属 液体 对比",
+    "defaults": {
+      "id": "chrome",
+      "color": "#ffffff"
+    },
+    "index": 19,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/chrome.mp4",
+    "poster": "media/Frames/chrome.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "chrome",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "burst",
+    "name": "棱镜放射",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/prismatic-burst",
+    "keywords": "爆发 光束 速度",
+    "defaults": {
+      "id": "burst",
+      "color": "#b56dff"
+    },
+    "index": 20,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/burst.mp4",
+    "poster": "media/Frames/burst.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "burst",
+          "color": "#b56dff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ascii",
+    "name": "字符天幕",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/gradient-ascii",
+    "keywords": "计算机 字符 编码",
+    "defaults": {
+      "id": "ascii",
+      "color": "#59c7ff"
+    },
+    "index": 21,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/ascii.mp4",
+    "poster": "media/Frames/ascii.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "ascii",
+          "color": "#59c7ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "terminal",
+    "name": "故障终端",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/faulty-terminal",
+    "keywords": "复古 显示器 像素 扫描",
+    "defaults": {
+      "id": "terminal",
+      "color": "#91ff90"
+    },
+    "index": 22,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/terminal.mp4",
+    "poster": "media/Frames/terminal.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "terminal",
+          "color": "#91ff90"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rings",
+    "name": "同心涟漪",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/magic-rings",
+    "keywords": "声波 无线 感知",
+    "defaults": {
+      "id": "rings",
+      "color": "#723eff"
+    },
+    "index": 23,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/rings.mp4",
+    "poster": "media/Frames/rings.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "rings",
+          "color": "#723eff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "radar",
+    "name": "雷达扫描",
+    "group": "field",
+    "alpha": false,
+    "reference": "https://reactbits.dev/backgrounds/radar",
+    "keywords": "定位 搜索 信号",
+    "defaults": {
+      "id": "radar",
+      "color": "#15fb96"
+    },
+    "index": 24,
+    "usage": "全屏程序背景，适合叠加字幕与主体",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/radar.mp4",
+    "poster": "media/Frames/radar.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "radar",
+          "color": "#15fb96"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lens",
+    "name": "水晶色散球",
+    "group": "space",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/chromatic-orb",
+    "keywords": "玻璃 折射 透明",
+    "defaults": {
+      "id": "lens",
+      "color": "#bbd8ff"
+    },
+    "index": 25,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity",
+      "transparent"
+    ],
+    "preview": "media/Clips/lens.mp4",
+    "poster": "media/Frames/lens.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "lens",
+          "color": "#bbd8ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "foldball",
+    "name": "钴蓝折叠球",
+    "group": "space",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/cobalt-sphere",
+    "keywords": "蓝色 丝缎 材质 立体",
+    "defaults": {
+      "id": "foldball",
+      "color": "#173aff"
+    },
+    "index": 26,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity",
+      "transparent"
+    ],
+    "preview": "media/Clips/foldball.mp4",
+    "poster": "media/Frames/foldball.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "foldball",
+          "color": "#173aff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "crystal",
+    "name": "烟晶方块",
+    "group": "space",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/crystal-cube",
+    "keywords": "玻璃 透射 立方体",
+    "defaults": {
+      "id": "crystal",
+      "color": "#b3caf9"
+    },
+    "index": 27,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "pointer",
+      "seed",
+      "intensity",
+      "transparent"
+    ],
+    "preview": "media/Clips/crystal.mp4",
+    "poster": "media/Frames/crystal.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "crystal",
+          "color": "#b3caf9"
+        }
+      ]
+    }
+  },
+  {
+    "id": "plasma",
+    "name": "等离子核心",
+    "group": "space",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/plasma-orb",
+    "keywords": "AI 能源 核心 助手",
+    "defaults": {
+      "id": "plasma",
+      "color": "#61bdff"
+    },
+    "index": 28,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "seed",
+      "intensity",
+      "transparent"
+    ],
+    "preview": "media/Clips/plasma.mp4",
+    "poster": "media/Frames/plasma.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "plasma",
+          "color": "#61bdff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eclipse",
+    "name": "引力透镜",
+    "group": "space",
+    "alpha": false,
+    "reference": "https://horizonx.so/tools/cinematic-black-hole",
+    "keywords": "黑洞 宇宙 天体 吸积盘",
+    "defaults": {
+      "id": "eclipse",
+      "color": "#ffc893"
+    },
+    "index": 29,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/eclipse.mp4",
+    "poster": "media/Frames/eclipse.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "eclipse",
+          "color": "#ffc893"
+        }
+      ]
+    }
+  },
+  {
+    "id": "planet",
+    "name": "星球日出",
+    "group": "space",
+    "alpha": false,
+    "reference": "https://horizonx.so/tools/planetrise",
+    "keywords": "星球 大气 希望 发布",
+    "defaults": {
+      "id": "planet",
+      "color": "#a589ff"
+    },
+    "index": 30,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/planet.mp4",
+    "poster": "media/Frames/planet.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "planet",
+          "color": "#a589ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "arcs",
+    "name": "波弧交汇",
+    "group": "space",
+    "alpha": false,
+    "reference": "https://horizonx.so/tools/wave-arcs",
+    "keywords": "数据 连线 交互",
+    "defaults": {
+      "id": "arcs",
+      "color": "#eeeeff"
+    },
+    "index": 31,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/arcs.mp4",
+    "poster": "media/Frames/arcs.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "arcs",
+          "color": "#eeeeff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "wavecube",
+    "name": "波动体素",
+    "group": "space",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/blue-wave-cube",
+    "keywords": "体素 粒子 方块 计算",
+    "defaults": {
+      "id": "wavecube",
+      "color": "#00a8ff"
+    },
+    "index": 32,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "pointer",
+      "transparent"
+    ],
+    "preview": "media/Clips/wavecube.mp4",
+    "poster": "media/Frames/wavecube.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "wavecube",
+          "color": "#00a8ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "glyph",
+    "name": "字符球",
+    "group": "space",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/glyph-sphere",
+    "keywords": "编码 文字 字符 粒子",
+    "defaults": {
+      "id": "glyph",
+      "color": "#ffffff"
+    },
+    "index": 33,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "text",
+      "pointer",
+      "transparent"
+    ],
+    "preview": "media/Clips/glyph.mp4",
+    "poster": "media/Frames/glyph.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "glyph",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "winding",
+    "name": "螺旋点阵",
+    "group": "space",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/particle-winding",
+    "keywords": "绕线 螺旋 轨道 点",
+    "defaults": {
+      "id": "winding",
+      "color": "#38efff"
+    },
+    "index": 34,
+    "usage": "三维或空间主体，适合产品开场",
+    "controls": [
+      "pointer",
+      "transparent"
+    ],
+    "preview": "media/Clips/winding.mp4",
+    "poster": "media/Frames/winding.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "winding",
+          "color": "#38efff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "globe",
+    "name": "陆地点阵",
+    "group": "space",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/dotted-globe",
+    "keywords": "地球 海外 全球 分布",
+    "defaults": {
+      "id": "globe",
+      "color": "#c3d1e6"
+    },
+    "index": 35,
+    "usage": "Natural Earth 陆地点阵",
+    "controls": [
+      "pointer",
+      "transparent"
+    ],
+    "preview": "media/Clips/globe.mp4",
+    "poster": "media/Frames/globe.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "globe",
+          "color": "#c3d1e6"
+        }
+      ]
+    }
+  },
+  {
+    "id": "focus-words",
+    "name": "逐词调焦",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/true-focus",
+    "keywords": "关键词 虚焦 切换",
+    "defaults": {
+      "id": "focus-words",
+      "color": "#a387ff",
+      "text": "True Focus"
+    },
+    "index": 36,
+    "usage": "text 用空格划分焦点",
+    "controls": [
+      "text",
+      "starts",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/focus-words.mp4",
+    "poster": "media/Frames/focus-words.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "focus-words",
+          "color": "#a387ff",
+          "text": "True Focus"
+        }
+      ]
+    }
+  },
+  {
+    "id": "flipboard",
+    "name": "机械翻牌",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/split-flap-text",
+    "keywords": "机场 翻转 公布 结果",
+    "defaults": {
+      "id": "flipboard",
+      "color": "#ff6b44",
+      "text": "TAKE OFF"
+    },
+    "index": 37,
+    "usage": "短标题，建议 8 字以内",
+    "controls": [
+      "text",
+      "detail",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/flipboard.mp4",
+    "poster": "media/Frames/flipboard.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "flipboard",
+          "color": "#ff6b44",
+          "text": "TAKE OFF"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tech-type",
+    "name": "字形测量",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/tech-text",
+    "keywords": "测量 字符 设计 扫描",
+    "defaults": {
+      "id": "tech-type",
+      "color": "#91ccff",
+      "text": "Forma Type"
+    },
+    "index": 38,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight",
+      "pointer"
+    ],
+    "preview": "media/Clips/tech-type.mp4",
+    "poster": "media/Frames/tech-type.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "tech-type",
+          "color": "#91ccff",
+          "text": "Forma Type"
+        }
+      ]
+    }
+  },
+  {
+    "id": "depth",
+    "name": "挤出立体字",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/depth-text",
+    "keywords": "3D 阴影 纵深",
+    "defaults": {
+      "id": "depth",
+      "color": "#9262fb",
+      "text": "Elevate"
+    },
+    "index": 39,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/depth.mp4",
+    "poster": "media/Frames/depth.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "depth",
+          "color": "#9262fb",
+          "text": "Elevate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hinge",
+    "name": "铰链折字",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/fold-text",
+    "keywords": "入场 逐字 折叠",
+    "defaults": {
+      "id": "hinge",
+      "color": "#fc5732",
+      "text": "折叠空间"
+    },
+    "index": 40,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/hinge.mp4",
+    "poster": "media/Frames/hinge.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "hinge",
+          "color": "#fc5732",
+          "text": "折叠空间"
+        }
+      ]
+    }
+  },
+  {
+    "id": "outline",
+    "name": "路径描字",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/stroke-text",
+    "keywords": "标题 轮廓 描边",
+    "defaults": {
+      "id": "outline",
+      "color": "#b0f6ec",
+      "text": "Outline"
+    },
+    "index": 41,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/outline.mp4",
+    "poster": "media/Frames/outline.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "outline",
+          "color": "#b0f6ec",
+          "text": "Outline"
+        }
+      ]
+    }
+  },
+  {
+    "id": "aftertype",
+    "name": "轮廓回声",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/echo-text",
+    "keywords": "残影 速度 轮廓",
+    "defaults": {
+      "id": "aftertype",
+      "color": "#9d88ff",
+      "text": "Echo"
+    },
+    "index": 42,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/aftertype.mp4",
+    "poster": "media/Frames/aftertype.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "aftertype",
+          "color": "#9d88ff",
+          "text": "Echo"
+        }
+      ]
+    }
+  },
+  {
+    "id": "graphed",
+    "name": "粒子成字",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/particle-text",
+    "keywords": "吸附 文字 聚拢 解构",
+    "defaults": {
+      "id": "graphed",
+      "color": "#ff7737",
+      "text": "Particles"
+    },
+    "index": 43,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight",
+      "pointer"
+    ],
+    "preview": "media/Clips/graphed.mp4",
+    "poster": "media/Frames/graphed.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "graphed",
+          "color": "#ff7737",
+          "text": "Particles"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pressure",
+    "name": "字重感应",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/text-pressure",
+    "keywords": "变量 字重 悬停",
+    "defaults": {
+      "id": "pressure",
+      "color": "#c6fe67",
+      "text": "PRESSURE"
+    },
+    "index": 44,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight",
+      "pointer"
+    ],
+    "preview": "media/Clips/pressure.mp4",
+    "poster": "media/Frames/pressure.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "pressure",
+          "color": "#c6fe67",
+          "text": "PRESSURE"
+        }
+      ]
+    }
+  },
+  {
+    "id": "arc-type",
+    "name": "曲线跑马灯",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/curved-loop",
+    "keywords": "循环 滚动 标语",
+    "defaults": {
+      "id": "arc-type",
+      "color": "#ffffff",
+      "text": "MAKE IT MOVE"
+    },
+    "index": 45,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/arc-type.mp4",
+    "poster": "media/Frames/arc-type.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "arc-type",
+          "color": "#ffffff",
+          "text": "MAKE IT MOVE"
+        }
+      ]
+    }
+  },
+  {
+    "id": "glitch",
+    "name": "通道错位",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/glitch-text",
+    "keywords": "故障 信号 RGB",
+    "defaults": {
+      "id": "glitch",
+      "color": "#0cfafd",
+      "text": "Glitch"
+    },
+    "index": 46,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/glitch.mp4",
+    "poster": "media/Frames/glitch.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "glitch",
+          "color": "#0cfafd",
+          "text": "Glitch"
+        }
+      ]
+    }
+  },
+  {
+    "id": "glyphline",
+    "name": "字符成像",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/ascii-text",
+    "keywords": "复古 终端 文字",
+    "defaults": {
+      "id": "glyphline",
+      "color": "#33fff2",
+      "text": "SIGNAL"
+    },
+    "index": 47,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/glyphline.mp4",
+    "poster": "media/Frames/glyphline.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "glyphline",
+          "color": "#33fff2",
+          "text": "SIGNAL"
+        }
+      ]
+    }
+  },
+  {
+    "id": "seal",
+    "name": "圆形字章",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/circular-text",
+    "keywords": "贴纸 徽章 旋转",
+    "defaults": {
+      "id": "seal",
+      "color": "#fc6635",
+      "text": "FORMA MOTION"
+    },
+    "index": 48,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text"
+    ],
+    "preview": "media/Clips/seal.mp4",
+    "poster": "media/Frames/seal.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "seal",
+          "color": "#fc6635",
+          "text": "FORMA MOTION"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mirror-type",
+    "name": "流彩字面",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/gradient-text",
+    "keywords": "渐变 光泽 标题",
+    "defaults": {
+      "id": "mirror-type",
+      "color": "#73d6ff",
+      "text": "Spectrum"
+    },
+    "index": 49,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight",
+      "pointer"
+    ],
+    "preview": "media/Clips/mirror-type.mp4",
+    "poster": "media/Frames/mirror-type.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "mirror-type",
+          "color": "#73d6ff",
+          "text": "Spectrum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "iridium",
+    "name": "镀铬字面",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/metallic-paint",
+    "keywords": "金属 倒影 标志",
+    "defaults": {
+      "id": "iridium",
+      "color": "#bdc7f8",
+      "text": "Iridium"
+    },
+    "index": 50,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight",
+      "pointer"
+    ],
+    "preview": "media/Clips/iridium.mp4",
+    "poster": "media/Frames/iridium.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "iridium",
+          "color": "#bdc7f8",
+          "text": "Iridium"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ink-reveal",
+    "name": "逐字点墨",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/scroll-reveal",
+    "keywords": "光标 揭示 口播",
+    "defaults": {
+      "id": "ink-reveal",
+      "color": "#f75b30",
+      "text": "代码改变画面"
+    },
+    "index": 51,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/ink-reveal.mp4",
+    "poster": "media/Frames/ink-reveal.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "ink-reveal",
+          "color": "#f75b30",
+          "text": "代码改变画面"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ticker-word",
+    "name": "弹性换词",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/rotating-text",
+    "keywords": "轮换词 强调 口播",
+    "defaults": {
+      "id": "ticker-word",
+      "color": "#3d4bff",
+      "text": "设计",
+      "detail": "动效"
+    },
+    "index": 52,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "detail",
+      "items",
+      "weight"
+    ],
+    "preview": "media/Clips/ticker-word.mp4",
+    "poster": "media/Frames/ticker-word.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "ticker-word",
+          "color": "#3d4bff",
+          "text": "设计",
+          "detail": "动效"
+        }
+      ]
+    }
+  },
+  {
+    "id": "drop-type",
+    "name": "重力落字",
+    "group": "type",
+    "alpha": true,
+    "reference": "https://reactbits.dev/text-animations/falling-text",
+    "keywords": "坠落 分解 破碎",
+    "defaults": {
+      "id": "drop-type",
+      "color": "#ffffff",
+      "text": "Gravity"
+    },
+    "index": 53,
+    "usage": "字效与视频标题，适合短句",
+    "controls": [
+      "text",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/drop-type.mp4",
+    "poster": "media/Frames/drop-type.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "drop-type",
+          "color": "#ffffff",
+          "text": "Gravity"
+        }
+      ]
+    }
+  },
+  {
+    "id": "assistant",
+    "name": "光核输入条",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/assistant-pill",
+    "keywords": "AI 生成 输入 语音",
+    "defaults": {
+      "id": "assistant",
+      "color": "#7dccff",
+      "text": "想要一束什么样的光？"
+    },
+    "index": 54,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "text"
+    ],
+    "preview": "media/Clips/assistant.mp4",
+    "poster": "media/Frames/assistant.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "assistant",
+          "color": "#7dccff",
+          "text": "想要一束什么样的光？"
+        }
+      ]
+    }
+  },
+  {
+    "id": "effort",
+    "name": "玻璃推杆",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/effort-slider-glass",
+    "keywords": "滑块 强度 调节",
+    "defaults": {
+      "id": "effort",
+      "color": "#ff997d",
+      "text": "推理强度",
+      "detail": "深度"
+    },
+    "index": 55,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "text",
+      "detail",
+      "pointer"
+    ],
+    "preview": "media/Clips/effort.mp4",
+    "poster": "media/Frames/effort.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "effort",
+          "color": "#ff997d",
+          "text": "推理强度",
+          "detail": "深度"
+        }
+      ]
+    }
+  },
+  {
+    "id": "keys",
+    "name": "背光键帽",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/glass-keys",
+    "keywords": "快捷键 键盘 触发",
+    "defaults": {
+      "id": "keys",
+      "color": "#52bdff"
+    },
+    "index": 56,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "items",
+      "pointer"
+    ],
+    "preview": "media/Clips/keys.mp4",
+    "poster": "media/Frames/keys.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "keys",
+          "color": "#52bdff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "electric",
+    "name": "电弧边框",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/electric-border",
+    "keywords": "强调 发光 抖动",
+    "defaults": {
+      "id": "electric",
+      "color": "#abf4ff",
+      "text": "High voltage"
+    },
+    "index": 57,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "text"
+    ],
+    "preview": "media/Clips/electric.mp4",
+    "poster": "media/Frames/electric.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "electric",
+          "color": "#abf4ff",
+          "text": "High voltage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "laser",
+    "name": "激光汇聚",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/laser-flow",
+    "keywords": "照亮 发布 高亮",
+    "defaults": {
+      "id": "laser",
+      "color": "#8087ff",
+      "text": "Light engine"
+    },
+    "index": 58,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "text",
+      "pointer"
+    ],
+    "preview": "media/Clips/laser.mp4",
+    "poster": "media/Frames/laser.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "laser",
+          "color": "#8087ff",
+          "text": "Light engine"
+        }
+      ]
+    }
+  },
+  {
+    "id": "target",
+    "name": "吸附准星",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/target-cursor",
+    "keywords": "悬停 按钮 光标",
+    "defaults": {
+      "id": "target",
+      "color": "#f9fbff",
+      "text": "Explore"
+    },
+    "index": 59,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "text",
+      "pointer"
+    ],
+    "preview": "media/Clips/target.mp4",
+    "poster": "media/Frames/target.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "target",
+          "color": "#f9fbff",
+          "text": "Explore"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sparks",
+    "name": "点击火花",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/click-spark",
+    "keywords": "点击 星芒 反馈",
+    "defaults": {
+      "id": "sparks",
+      "color": "#ff8055"
+    },
+    "index": 60,
+    "usage": "短促点击，首次明显亮起在 0.8 秒附近，用 x 和 y 定位",
+    "controls": [],
+    "preview": "media/Clips/sparks.mp4",
+    "poster": "media/Frames/sparks.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "sparks",
+          "color": "#ff8055"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dock",
+    "name": "磁吸程序坞",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://reactbits.dev/components/dock",
+    "keywords": "工具 集合 切换",
+    "defaults": {
+      "id": "dock",
+      "color": "#3185ff"
+    },
+    "index": 61,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "items",
+      "pointer"
+    ],
+    "preview": "media/Clips/dock.mp4",
+    "poster": "media/Frames/dock.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "dock",
+          "color": "#3185ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "folder",
+    "name": "弹出文件夹",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://reactbits.dev/components/folder",
+    "keywords": "整理 归档 文件",
+    "defaults": {
+      "id": "folder",
+      "color": "#237bff",
+      "text": "Footage"
+    },
+    "index": 62,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "text",
+      "items"
+    ],
+    "preview": "media/Clips/folder.mp4",
+    "poster": "media/Frames/folder.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "folder",
+          "color": "#237bff",
+          "text": "Footage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "haptic",
+    "name": "触觉刻度环",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/loader-haptic-ring",
+    "keywords": "加载 环形 进度",
+    "defaults": {
+      "id": "haptic",
+      "color": "#e6eeff"
+    },
+    "index": 63,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "text",
+      "detail",
+      "amount"
+    ],
+    "preview": "media/Clips/haptic.mp4",
+    "poster": "media/Frames/haptic.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "haptic",
+          "color": "#e6eeff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scan",
+    "name": "面容扫光",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/loader-face-id-scan",
+    "keywords": "解锁 扫描 对勾",
+    "defaults": {
+      "id": "scan",
+      "color": "#65fab9"
+    },
+    "index": 64,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [],
+    "preview": "media/Clips/scan.mp4",
+    "poster": "media/Frames/scan.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "scan",
+          "color": "#65fab9"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ribbon",
+    "name": "惯性丝带",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/ribbons",
+    "keywords": "鼠标 拖尾 流线",
+    "defaults": {
+      "id": "ribbon",
+      "color": "#82dcff"
+    },
+    "index": 65,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "pointer"
+    ],
+    "preview": "media/Clips/ribbon.mp4",
+    "poster": "media/Frames/ribbon.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "ribbon",
+          "color": "#82dcff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "liquid-dots",
+    "name": "融合光点",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/meta-balls",
+    "keywords": "粘性 粒子 聚合",
+    "defaults": {
+      "id": "liquid-dots",
+      "color": "#a693ff"
+    },
+    "index": 66,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "pointer"
+    ],
+    "preview": "media/Clips/liquid-dots.mp4",
+    "poster": "media/Frames/liquid-dots.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "liquid-dots",
+          "color": "#a693ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "crosshair",
+    "name": "坐标瞄点",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/crosshair",
+    "keywords": "定位 标注 坐标",
+    "defaults": {
+      "id": "crosshair",
+      "color": "#ff6334"
+    },
+    "index": 67,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "pointer"
+    ],
+    "preview": "media/Clips/crosshair.mp4",
+    "poster": "media/Frames/crosshair.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "crosshair",
+          "color": "#ff6334"
+        }
+      ]
+    }
+  },
+  {
+    "id": "command",
+    "name": "命令行提示",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/ai-prompt-composer",
+    "keywords": "编程 演示 打字",
+    "defaults": {
+      "id": "command",
+      "color": "#8afed5",
+      "text": "render --fps 60",
+      "detail": "Export complete"
+    },
+    "index": 68,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "text",
+      "detail"
+    ],
+    "preview": "media/Clips/command.mp4",
+    "poster": "media/Frames/command.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "command",
+          "color": "#8afed5",
+          "text": "render --fps 60",
+          "detail": "Export complete"
+        }
+      ]
+    }
+  },
+  {
+    "id": "heart",
+    "name": "点赞回弹",
+    "group": "interaction",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/hover-burst",
+    "keywords": "点赞 互动 计数 反馈",
+    "defaults": {
+      "id": "heart",
+      "color": "#ff425f"
+    },
+    "index": 69,
+    "usage": "可编排的界面反馈与手势动效",
+    "controls": [
+      "amount"
+    ],
+    "preview": "media/Clips/heart.mp4",
+    "poster": "media/Frames/heart.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "heart",
+          "color": "#ff425f"
+        }
+      ]
+    }
+  },
+  {
+    "id": "orbit-deck",
+    "name": "图像公转",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/pulse-orbit",
+    "keywords": "照片 环绕 展示 循环",
+    "defaults": {
+      "id": "orbit-deck",
+      "color": "#ff7242"
+    },
+    "index": 70,
+    "usage": "图像编排，可替换图片或视频列表",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/orbit-deck.mp4",
+    "poster": "media/Frames/orbit-deck.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "orbit-deck",
+          "color": "#ff7242"
+        }
+      ]
+    }
+  },
+  {
+    "id": "spiral",
+    "name": "螺旋画廊",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/spiral-flux",
+    "keywords": "立体 螺旋 照片 作品",
+    "defaults": {
+      "id": "spiral",
+      "color": "#efefef"
+    },
+    "index": 71,
+    "usage": "图像编排，可替换图片或视频列表",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/spiral.mp4",
+    "poster": "media/Frames/spiral.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "spiral",
+          "color": "#efefef"
+        }
+      ]
+    }
+  },
+  {
+    "id": "accordion",
+    "name": "折叠相册",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://reactbits.dev/components/accordion-gallery",
+    "keywords": "滑动 展开 案例",
+    "defaults": {
+      "id": "accordion",
+      "color": "#eeeeee"
+    },
+    "index": 72,
+    "usage": "图像编排，可替换图片或视频列表",
+    "controls": [
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/accordion.mp4",
+    "poster": "media/Frames/accordion.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "accordion",
+          "color": "#eeeeee"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mosaic",
+    "name": "纵深拼贴",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/gallery-depth",
+    "keywords": "作品墙 纵深 拼图",
+    "defaults": {
+      "id": "mosaic",
+      "color": "#ffffff"
+    },
+    "index": 73,
+    "usage": "图像编排，可替换图片或视频列表",
+    "controls": [
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/mosaic.mp4",
+    "poster": "media/Frames/mosaic.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "mosaic",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tunnel",
+    "name": "穿越阵列",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/grid-tunnel",
+    "keywords": "相片 隧道 穿越",
+    "defaults": {
+      "id": "tunnel",
+      "color": "#ffffff"
+    },
+    "index": 74,
+    "usage": "图像编排，可替换图片或视频列表",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/tunnel.mp4",
+    "poster": "media/Frames/tunnel.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "tunnel",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fan",
+    "name": "扇形展开",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://reactbits.dev/components/bounce-cards",
+    "keywords": "照片 展开 合辑",
+    "defaults": {
+      "id": "fan",
+      "color": "#ffffff"
+    },
+    "index": 75,
+    "usage": "图像编排，可替换图片或视频列表",
+    "controls": [
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/fan.mp4",
+    "poster": "media/Frames/fan.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "fan",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "depth-deck",
+    "name": "景深轮播",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://reactbits.dev/components/depth-carousel",
+    "keywords": "景深 案例 相册",
+    "defaults": {
+      "id": "depth-deck",
+      "color": "#ffffff"
+    },
+    "index": 76,
+    "usage": "图像编排，可替换图片或视频列表",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/depth-deck.mp4",
+    "poster": "media/Frames/depth-deck.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "depth-deck",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pass",
+    "name": "吊绳工牌",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://reactbits.dev/components/lanyard",
+    "keywords": "身份 人物 名卡",
+    "defaults": {
+      "id": "pass",
+      "color": "#e7e7e7",
+      "text": "Forma",
+      "detail": "CREATOR"
+    },
+    "index": 77,
+    "usage": "第一张图片作为证件图",
+    "controls": [
+      "text",
+      "detail",
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/pass.mp4",
+    "poster": "media/Frames/pass.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "pass",
+          "color": "#e7e7e7",
+          "text": "Forma",
+          "detail": "CREATOR"
+        }
+      ]
+    }
+  },
+  {
+    "id": "foil",
+    "name": "全息卡片",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://reactbits.dev/components/holo-card",
+    "keywords": "全息 折射 闪卡",
+    "defaults": {
+      "id": "foil",
+      "color": "#dbccff",
+      "text": "Spectral",
+      "detail": "LIMITED SERIES"
+    },
+    "index": 78,
+    "usage": "默认第六张，传一张可直接指定",
+    "controls": [
+      "text",
+      "detail",
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/foil.mp4",
+    "poster": "media/Frames/foil.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "foil",
+          "color": "#dbccff",
+          "text": "Spectral",
+          "detail": "LIMITED SERIES"
+        }
+      ]
+    }
+  },
+  {
+    "id": "swap",
+    "name": "卡片置换",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://reactbits.dev/components/card-swap",
+    "keywords": "切换 作品 案例",
+    "defaults": {
+      "id": "swap",
+      "color": "#ffffff"
+    },
+    "index": 79,
+    "usage": "图像编排，可替换图片或视频列表",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/swap.mp4",
+    "poster": "media/Frames/swap.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "swap",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "compare",
+    "name": "拉杆对比",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/comparison-slider",
+    "keywords": "前后 对照 变换",
+    "defaults": {
+      "id": "compare",
+      "color": "#ffffff",
+      "text": "原图",
+      "detail": "处理后"
+    },
+    "index": 80,
+    "usage": "两份素材左右对比，一份时左侧灰度",
+    "controls": [
+      "text",
+      "detail",
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/compare.mp4",
+    "poster": "media/Frames/compare.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "compare",
+          "color": "#ffffff",
+          "text": "原图",
+          "detail": "处理后"
+        }
+      ]
+    }
+  },
+  {
+    "id": "image-trail",
+    "name": "鼠标图片拖尾",
+    "group": "gallery",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/image-trail",
+    "keywords": "照片 路径 拖尾 甩出",
+    "defaults": {
+      "id": "image-trail",
+      "color": "#ffffff"
+    },
+    "index": 81,
+    "usage": "图像编排，可替换图片或视频列表",
+    "controls": [
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/image-trail.mp4",
+    "poster": "media/Frames/image-trail.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "image-trail",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fluted",
+    "name": "长虹折射",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/fluted-glass",
+    "keywords": "磨砂 玻璃 条纹 折射",
+    "defaults": {
+      "id": "fluted",
+      "color": "#bfd4ff"
+    },
+    "index": 82,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/fluted.mp4",
+    "poster": "media/Frames/fluted.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "fluted",
+          "color": "#bfd4ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dots",
+    "name": "网点印刷",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/halftone-generator",
+    "keywords": "波普 漫画 印刷",
+    "defaults": {
+      "id": "dots",
+      "color": "#ff7146"
+    },
+    "index": 83,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/dots.mp4",
+    "poster": "media/Frames/dots.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "dots",
+          "color": "#ff7146"
+        }
+      ]
+    }
+  },
+  {
+    "id": "crt",
+    "name": "显像管",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/crt-filter",
+    "keywords": "怀旧 录像 电子 噪声",
+    "defaults": {
+      "id": "crt",
+      "color": "#21f3f3"
+    },
+    "index": 84,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/crt.mp4",
+    "poster": "media/Frames/crt.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "crt",
+          "color": "#21f3f3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "riso",
+    "name": "双色套印",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/riso-offset",
+    "keywords": "纸张 印刷 复古",
+    "defaults": {
+      "id": "riso",
+      "color": "#f12a6a"
+    },
+    "index": 85,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/riso.mp4",
+    "poster": "media/Frames/riso.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "riso",
+          "color": "#f12a6a"
+        }
+      ]
+    }
+  },
+  {
+    "id": "slit",
+    "name": "狭缝扫描",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/slit-scan",
+    "keywords": "扭曲 扫描 流动",
+    "defaults": {
+      "id": "slit",
+      "color": "#94cbff"
+    },
+    "index": 86,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/slit.mp4",
+    "poster": "media/Frames/slit.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "slit",
+          "color": "#94cbff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thermal",
+    "name": "热成像",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/thermal",
+    "keywords": "伪色 热量 温度",
+    "defaults": {
+      "id": "thermal",
+      "color": "#ff5600"
+    },
+    "index": 87,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/thermal.mp4",
+    "poster": "media/Frames/thermal.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "thermal",
+          "color": "#ff5600"
+        }
+      ]
+    }
+  },
+  {
+    "id": "etch",
+    "name": "铜版雕刻",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/engraving",
+    "keywords": "素描 雕刻 黑白",
+    "defaults": {
+      "id": "etch",
+      "color": "#36281d"
+    },
+    "index": 88,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/etch.mp4",
+    "poster": "media/Frames/etch.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "etch",
+          "color": "#36281d"
+        }
+      ]
+    }
+  },
+  {
+    "id": "glass",
+    "name": "玻璃放大镜",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://reactbits.dev/components/fluid-glass",
+    "keywords": "放大 透镜 指示 局部",
+    "defaults": {
+      "id": "glass",
+      "color": "#a2dafa"
+    },
+    "index": 89,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/glass.mp4",
+    "poster": "media/Frames/glass.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "glass",
+          "color": "#a2dafa"
+        }
+      ]
+    }
+  },
+  {
+    "id": "blueprint",
+    "name": "工程蓝图",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/blueprint",
+    "keywords": "边缘 线稿 工艺 结构",
+    "defaults": {
+      "id": "blueprint",
+      "color": "#1256cf"
+    },
+    "index": 90,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/blueprint.mp4",
+    "poster": "media/Frames/blueprint.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "blueprint",
+          "color": "#1256cf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vhs",
+    "name": "磁带掉帧",
+    "group": "texture",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/vhs-tracking",
+    "keywords": "噪声 条带 信号 失真",
+    "defaults": {
+      "id": "vhs",
+      "color": "#ffa1bf"
+    },
+    "index": 91,
+    "usage": "单路素材风格化",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/vhs.mp4",
+    "poster": "media/Frames/vhs.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "vhs",
+          "color": "#ffa1bf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pixels",
+    "name": "像素翻转",
+    "group": "wipe",
+    "alpha": false,
+    "reference": "https://reactbits.dev/animations/pixel-transition",
+    "keywords": "像素 随机 替换",
+    "defaults": {
+      "id": "pixels",
+      "color": "#ff612d"
+    },
+    "index": 92,
+    "usage": "双路素材转场，按图层时长从前切到后",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/pixels.mp4",
+    "poster": "media/Frames/pixels.jpg",
+    "example": {
+      "duration": 1.25,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "pixels",
+          "color": "#ff612d"
+        }
+      ]
+    }
+  },
+  {
+    "id": "curtain",
+    "name": "竖帘开场",
+    "group": "wipe",
+    "alpha": false,
+    "reference": "https://horizonx.so/tools/hover-curtain",
+    "keywords": "帷幕 揭开 转场",
+    "defaults": {
+      "id": "curtain",
+      "color": "#ffffff"
+    },
+    "index": 93,
+    "usage": "双路素材转场，按图层时长从前切到后",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/curtain.mp4",
+    "poster": "media/Frames/curtain.jpg",
+    "example": {
+      "duration": 1.25,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "curtain",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "liquify",
+    "name": "液体置换",
+    "group": "wipe",
+    "alpha": false,
+    "reference": "https://horizonx.so/tools/liquid-reveal",
+    "keywords": "溶解 融化 切换",
+    "defaults": {
+      "id": "liquify",
+      "color": "#ffffff"
+    },
+    "index": 94,
+    "usage": "双路素材转场，按图层时长从前切到后",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/liquify.mp4",
+    "poster": "media/Frames/liquify.jpg",
+    "example": {
+      "duration": 1.25,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "liquify",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zoom-rgb",
+    "name": "通道推镜",
+    "group": "wipe",
+    "alpha": false,
+    "reference": "https://horizonx.so/tools/channel-zoom",
+    "keywords": "缩放 色散 变焦",
+    "defaults": {
+      "id": "zoom-rgb",
+      "color": "#ffffff"
+    },
+    "index": 95,
+    "usage": "双路素材转场，按图层时长从前切到后",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/zoom-rgb.mp4",
+    "poster": "media/Frames/zoom-rgb.jpg",
+    "example": {
+      "duration": 1.25,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "zoom-rgb",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "burn",
+    "name": "漏光灼烧",
+    "group": "wipe",
+    "alpha": false,
+    "reference": "https://horizonx.so/textures/light-leak",
+    "keywords": "胶片 过曝 暖色",
+    "defaults": {
+      "id": "burn",
+      "color": "#ff5f17"
+    },
+    "index": 96,
+    "usage": "双路素材转场，按图层时长从前切到后",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/burn.mp4",
+    "poster": "media/Frames/burn.jpg",
+    "example": {
+      "duration": 1.25,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "burn",
+          "color": "#ff5f17"
+        }
+      ]
+    }
+  },
+  {
+    "id": "shutter",
+    "name": "旋转快门",
+    "group": "wipe",
+    "alpha": false,
+    "reference": "https://horizonx.so/tools/hover-shutter",
+    "keywords": "镜头 快门 扇叶",
+    "defaults": {
+      "id": "shutter",
+      "color": "#ffffff"
+    },
+    "index": 97,
+    "usage": "双路素材转场，按图层时长从前切到后",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/shutter.mp4",
+    "poster": "media/Frames/shutter.jpg",
+    "example": {
+      "duration": 1.25,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "shutter",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dither",
+    "name": "网屏显影",
+    "group": "wipe",
+    "alpha": false,
+    "reference": "https://reactbits.dev/animations/halftone-reveal",
+    "keywords": "圆点 显影 扩散",
+    "defaults": {
+      "id": "dither",
+      "color": "#ffffff"
+    },
+    "index": 98,
+    "usage": "双路素材转场，按图层时长从前切到后",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/dither.mp4",
+    "poster": "media/Frames/dither.jpg",
+    "example": {
+      "duration": 1.25,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "dither",
+          "color": "#ffffff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "frost",
+    "name": "毛玻璃扫过",
+    "group": "wipe",
+    "alpha": false,
+    "reference": "https://reactbits.dev/animations/gradual-blur",
+    "keywords": "失焦 朦胧 替换",
+    "defaults": {
+      "id": "frost",
+      "color": "#bfe4ff"
+    },
+    "index": 99,
+    "usage": "双路素材转场，按图层时长从前切到后",
+    "controls": [
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/frost.mp4",
+    "poster": "media/Frames/frost.jpg",
+    "example": {
+      "duration": 1.25,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "frost",
+          "color": "#bfe4ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "trace",
+    "name": "趋势追踪",
+    "group": "data",
+    "alpha": true,
+    "keywords": "折线图 变化 增长 曲线 趋势 数据",
+    "defaults": {
+      "id": "trace",
+      "color": "#a8ffba",
+      "text": "Watch time",
+      "detail": "h"
+    },
+    "index": 100,
+    "usage": "values 至少两个数据点，items 为横轴等距刻度",
+    "controls": [
+      "text",
+      "detail",
+      "values",
+      "items"
+    ],
+    "preview": "media/Clips/trace.mp4",
+    "poster": "media/Frames/trace.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "trace",
+          "color": "#a8ffba",
+          "text": "Watch time",
+          "detail": "h"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rank",
+    "name": "横向排名",
+    "group": "data",
+    "alpha": true,
+    "keywords": "排行 柱状图 比较 对比 评测",
+    "defaults": {
+      "id": "rank",
+      "color": "#ff6538",
+      "text": "Share",
+      "detail": "%"
+    },
+    "index": 101,
+    "usage": "values 非负，标签与数值一一对应，按传入次序排列。轻字重预设中 amount=0 按整数显示",
+    "controls": [
+      "text",
+      "detail",
+      "values",
+      "items",
+      "amount"
+    ],
+    "preview": "media/Clips/rank.mp4",
+    "poster": "media/Frames/rank.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "rank",
+          "color": "#ff6538",
+          "text": "Share",
+          "detail": "%"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ratio",
+    "name": "弧段分布",
+    "group": "data",
+    "alpha": true,
+    "keywords": "饼图 份额 占比 环图 百分比",
+    "defaults": {
+      "id": "ratio",
+      "color": "#b9a0ff",
+      "text": "Storage",
+      "detail": "GB"
+    },
+    "index": 102,
+    "usage": "values 非负，弧长为各值占总和比例。轻字重预设中 amount=0 按整数显示",
+    "controls": [
+      "text",
+      "detail",
+      "values",
+      "items",
+      "amount"
+    ],
+    "preview": "media/Clips/ratio.mp4",
+    "poster": "media/Frames/ratio.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "ratio",
+          "color": "#b9a0ff",
+          "text": "Storage",
+          "detail": "GB"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nodes",
+    "name": "信号路由",
+    "group": "data",
+    "alpha": true,
+    "keywords": "连接 网络 链路 架构 分支",
+    "defaults": {
+      "id": "nodes",
+      "color": "#81baff",
+      "text": "Source",
+      "detail": "Master"
+    },
+    "index": 103,
+    "usage": "text 输入，items 中间节点，detail 输出",
+    "controls": [
+      "text",
+      "detail",
+      "items"
+    ],
+    "preview": "media/Clips/nodes.mp4",
+    "poster": "media/Frames/nodes.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "nodes",
+          "color": "#81baff",
+          "text": "Source",
+          "detail": "Master"
+        }
+      ]
+    }
+  },
+  {
+    "id": "spectrum",
+    "name": "环形频谱",
+    "group": "data",
+    "alpha": true,
+    "keywords": "音频 音乐 律动 节奏 模拟声波",
+    "defaults": {
+      "id": "spectrum",
+      "color": "#ff6a45",
+      "text": "Audio"
+    },
+    "index": 104,
+    "usage": "values 为 0–1 的振幅轮廓，动画按时间驱动，不从声音自动提取",
+    "controls": [
+      "text",
+      "values"
+    ],
+    "preview": "media/Clips/spectrum.mp4",
+    "poster": "media/Frames/spectrum.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "spectrum",
+          "color": "#ff6a45",
+          "text": "Audio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "steps",
+    "name": "里程节点",
+    "group": "data",
+    "alpha": true,
+    "keywords": "流程 进度 阶段 步骤 过程",
+    "defaults": {
+      "id": "steps",
+      "color": "#95f5da"
+    },
+    "index": 105,
+    "usage": "2–6 个步骤，进度随图层时长变化",
+    "controls": [
+      "items"
+    ],
+    "preview": "media/Clips/steps.mp4",
+    "poster": "media/Frames/steps.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "steps",
+          "color": "#95f5da"
+        }
+      ]
+    }
+  },
+  {
+    "id": "matrix",
+    "name": "单位矩阵",
+    "group": "data",
+    "alpha": true,
+    "keywords": "百分比 网格 点阵 单位 比例",
+    "defaults": {
+      "id": "matrix",
+      "color": "#ffbc66",
+      "text": "Completion"
+    },
+    "index": 106,
+    "usage": "amount 为 0–100 的整数百分比",
+    "controls": [
+      "text",
+      "amount"
+    ],
+    "preview": "media/Clips/matrix.mp4",
+    "poster": "media/Frames/matrix.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "matrix",
+          "color": "#ffbc66",
+          "text": "Completion"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scope",
+    "name": "多轴能力图",
+    "group": "data",
+    "alpha": true,
+    "keywords": "雷达图 能力 分数 属性 评测",
+    "defaults": {
+      "id": "scope",
+      "color": "#b49aff"
+    },
+    "index": 107,
+    "usage": "3–8 个 0–100 的值",
+    "controls": [
+      "values",
+      "items"
+    ],
+    "preview": "media/Clips/scope.mp4",
+    "poster": "media/Frames/scope.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "scope",
+          "color": "#b49aff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "meter",
+    "name": "弧形仪表",
+    "group": "data",
+    "alpha": true,
+    "keywords": "表盘 数值 指针 速度 性能 仪表盘",
+    "defaults": {
+      "id": "meter",
+      "color": "#d4fa54",
+      "text": "Throughput",
+      "detail": "Mb/s"
+    },
+    "index": 108,
+    "usage": "amount 为 0–100 的整数读数",
+    "controls": [
+      "text",
+      "detail",
+      "amount"
+    ],
+    "preview": "media/Clips/meter.mp4",
+    "poster": "media/Frames/meter.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "meter",
+          "color": "#d4fa54",
+          "text": "Throughput",
+          "detail": "Mb/s"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lower",
+    "name": "署名条",
+    "group": "classic",
+    "keywords": "名字 身份 口播",
+    "alpha": true,
+    "defaults": {
+      "id": "lower"
+    },
+    "index": 109,
+    "usage": "首版预设",
+    "controls": [
+      "text",
+      "detail"
+    ],
+    "preview": "media/Clips/lower.mp4",
+    "poster": "media/Frames/lower.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "lower",
+          "text": "Forma",
+          "detail": "视频创作者"
+        }
+      ]
+    }
+  },
+  {
+    "id": "note",
+    "name": "引线标注",
+    "group": "classic",
+    "keywords": "注释 标注 解释",
+    "alpha": true,
+    "defaults": {
+      "id": "note"
+    },
+    "index": 110,
+    "usage": "首版预设",
+    "controls": [
+      "text",
+      "detail",
+      "dx",
+      "dy"
+    ],
+    "preview": "media/Clips/note.mp4",
+    "poster": "media/Frames/note.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "note",
+          "text": "注意这里",
+          "detail": "FOCUS"
+        }
+      ]
+    }
+  },
+  {
+    "id": "focus",
+    "name": "取景强调",
+    "group": "classic",
+    "keywords": "定位 框选 标注",
+    "alpha": true,
+    "defaults": {
+      "id": "focus"
+    },
+    "index": 111,
+    "usage": "首版预设",
+    "controls": [
+      "text"
+    ],
+    "preview": "media/Clips/focus.mp4",
+    "poster": "media/Frames/focus.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "focus",
+          "text": "重点",
+          "detail": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "marker",
+    "name": "手绘记号",
+    "group": "classic",
+    "keywords": "画圈 下划线 箭头",
+    "alpha": true,
+    "defaults": {
+      "id": "marker"
+    },
+    "index": 112,
+    "usage": "首版预设",
+    "controls": [
+      "stroke"
+    ],
+    "preview": "media/Clips/marker.mp4",
+    "poster": "media/Frames/marker.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "marker"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pointer",
+    "name": "点击指针",
+    "group": "classic",
+    "keywords": "光标 点击",
+    "alpha": true,
+    "defaults": {
+      "id": "pointer"
+    },
+    "index": 113,
+    "usage": "首版预设",
+    "controls": [
+      "text"
+    ],
+    "preview": "media/Clips/pointer.mp4",
+    "poster": "media/Frames/pointer.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "pointer",
+          "text": "看这里",
+          "detail": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "caption",
+    "name": "同步字幕",
+    "group": "classic",
+    "keywords": "逐词 字幕 卡点",
+    "alpha": true,
+    "defaults": {
+      "id": "caption"
+    },
+    "index": 114,
+    "usage": "text 用空格分组，starts 为逐组的秒数",
+    "controls": [
+      "text",
+      "starts"
+    ],
+    "preview": "media/Clips/caption.mp4",
+    "poster": "media/Frames/caption.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "caption",
+          "text": "让 每句话 都有 重音",
+          "detail": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "punch",
+    "name": "冲击花字",
+    "group": "classic",
+    "keywords": "重点 强调",
+    "alpha": true,
+    "defaults": {
+      "id": "punch"
+    },
+    "index": 115,
+    "usage": "首版预设",
+    "controls": [
+      "text"
+    ],
+    "preview": "media/Clips/punch.mp4",
+    "poster": "media/Frames/punch.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "punch",
+          "text": "关键一步",
+          "detail": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "type",
+    "name": "动感大字",
+    "group": "classic",
+    "keywords": "焦点 大标题",
+    "alpha": true,
+    "defaults": {
+      "id": "type"
+    },
+    "index": 116,
+    "usage": "首版预设",
+    "controls": [
+      "text",
+      "mode"
+    ],
+    "preview": "media/Clips/type.mp4",
+    "poster": "media/Frames/type.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "type",
+          "text": "进入心流",
+          "detail": ""
+        }
+      ]
+    }
+  },
+  {
+    "id": "number",
+    "name": "数字滚动",
+    "group": "classic",
+    "keywords": "增长 数字",
+    "alpha": true,
+    "defaults": {
+      "id": "number"
+    },
+    "index": 117,
+    "usage": "text 用数字，detail 为单位",
+    "controls": [
+      "text",
+      "detail"
+    ],
+    "preview": "media/Clips/number.mp4",
+    "poster": "media/Frames/number.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "number",
+          "text": "60",
+          "detail": "fps"
+        }
+      ]
+    }
+  },
+  {
+    "id": "chapter",
+    "name": "章节标题",
+    "group": "classic",
+    "keywords": "章节 分段",
+    "alpha": true,
+    "defaults": {
+      "id": "chapter"
+    },
+    "index": 118,
+    "usage": "首版预设",
+    "controls": [
+      "text",
+      "detail"
+    ],
+    "preview": "media/Clips/chapter.mp4",
+    "poster": "media/Frames/chapter.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "chapter",
+          "text": "光的形状",
+          "detail": "LIGHT STUDIES"
+        }
+      ]
+    }
+  },
+  {
+    "id": "wave",
+    "name": "语音波形",
+    "group": "classic",
+    "keywords": "音频 声波",
+    "alpha": true,
+    "defaults": {
+      "id": "wave"
+    },
+    "index": 119,
+    "usage": "首版预设",
+    "controls": [],
+    "preview": "media/Clips/wave.mp4",
+    "poster": "media/Frames/wave.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "wave"
+        }
+      ]
+    }
+  },
+  {
+    "id": "switch",
+    "name": "双态切换",
+    "group": "classic",
+    "keywords": "开关 切换",
+    "alpha": true,
+    "defaults": {
+      "id": "switch"
+    },
+    "index": 120,
+    "usage": "首版预设",
+    "controls": [
+      "text",
+      "detail"
+    ],
+    "preview": "media/Clips/switch.mp4",
+    "poster": "media/Frames/switch.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "switch",
+          "text": "原片",
+          "detail": "调色"
+        }
+      ]
+    }
+  },
+  {
+    "id": "alloy",
+    "name": "熔融金属",
+    "group": "classic",
+    "keywords": "银色 液态",
+    "alpha": false,
+    "defaults": {
+      "id": "alloy"
+    },
+    "index": 121,
+    "usage": "首版预设",
+    "controls": [],
+    "preview": "media/Clips/alloy.mp4",
+    "poster": "media/Frames/alloy.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "alloy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "satin",
+    "name": "蓝缎",
+    "group": "classic",
+    "keywords": "蓝色 丝带",
+    "alpha": false,
+    "defaults": {
+      "id": "satin"
+    },
+    "index": 122,
+    "usage": "首版预设",
+    "controls": [],
+    "preview": "media/Clips/satin.mp4",
+    "poster": "media/Frames/satin.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "satin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "field",
+    "name": "橙色粒子",
+    "group": "classic",
+    "keywords": "橙色 空间",
+    "alpha": false,
+    "defaults": {
+      "id": "field"
+    },
+    "index": 123,
+    "usage": "首版预设",
+    "controls": [],
+    "preview": "media/Clips/field.mp4",
+    "poster": "media/Frames/field.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "field"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pulse",
+    "name": "脉冲",
+    "group": "classic",
+    "keywords": "光束 脉冲",
+    "alpha": false,
+    "defaults": {
+      "id": "pulse"
+    },
+    "index": 124,
+    "usage": "首版预设",
+    "controls": [],
+    "preview": "media/Clips/pulse.mp4",
+    "poster": "media/Frames/pulse.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "pulse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tide",
+    "name": "粒子潮汐",
+    "group": "classic",
+    "keywords": "波动 流动",
+    "alpha": false,
+    "defaults": {
+      "id": "tide"
+    },
+    "index": 125,
+    "usage": "首版预设",
+    "controls": [],
+    "preview": "media/Clips/tide.mp4",
+    "poster": "media/Frames/tide.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "tide"
+        }
+      ]
+    }
+  },
+  {
+    "id": "orbit",
+    "name": "环绕粒子",
+    "group": "classic",
+    "keywords": "轨道 扭结",
+    "alpha": false,
+    "defaults": {
+      "id": "orbit"
+    },
+    "index": 126,
+    "usage": "首版预设",
+    "controls": [],
+    "preview": "media/Clips/orbit.mp4",
+    "poster": "media/Frames/orbit.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "orbit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thinking",
+    "name": "思考轨迹",
+    "group": "micro",
+    "alpha": true,
+    "reference": "https://reactbits.dev/micro/thought-line",
+    "keywords": "思考 生成 AI 进度 过程",
+    "defaults": {
+      "id": "thinking",
+      "color": "#b1adff",
+      "text": "Thinking"
+    },
+    "index": 127,
+    "usage": "微交互动效，支持透明叠加",
+    "controls": [
+      "text",
+      "items"
+    ],
+    "preview": "media/Clips/thinking.mp4",
+    "poster": "media/Frames/thinking.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "thinking",
+          "color": "#b1adff",
+          "text": "Thinking"
+        }
+      ]
+    }
+  },
+  {
+    "id": "slots",
+    "name": "逐格输入",
+    "group": "micro",
+    "alpha": true,
+    "reference": "https://reactbits.dev/micro/code-slots",
+    "keywords": "输入 号码 验证码 数字",
+    "defaults": {
+      "id": "slots",
+      "color": "#c5eeff",
+      "text": "041296"
+    },
+    "index": 128,
+    "usage": "微交互动效，支持透明叠加",
+    "controls": [
+      "text"
+    ],
+    "preview": "media/Clips/slots.mp4",
+    "poster": "media/Frames/slots.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "slots",
+          "color": "#c5eeff",
+          "text": "041296"
+        }
+      ]
+    }
+  },
+  {
+    "id": "liquid-level",
+    "name": "液位仪",
+    "group": "micro",
+    "alpha": true,
+    "reference": "https://reactbits.dev/micro/slosh-gauge",
+    "keywords": "液体 进度 摇晃 水位 电池",
+    "defaults": {
+      "id": "liquid-level",
+      "color": "#fdfdfd"
+    },
+    "index": 129,
+    "usage": "微交互动效，支持透明叠加",
+    "controls": [
+      "amount"
+    ],
+    "preview": "media/Clips/liquid-level.mp4",
+    "poster": "media/Frames/liquid-level.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "liquid-level",
+          "color": "#fdfdfd"
+        }
+      ]
+    }
+  },
+  {
+    "id": "refine",
+    "name": "去噪生成",
+    "group": "micro",
+    "alpha": true,
+    "reference": "https://reactbits.dev/micro/refine-frame",
+    "keywords": "生成 图片 AI 像素 清晰化",
+    "defaults": {
+      "id": "refine",
+      "color": "#dddfff",
+      "text": "Generating",
+      "detail": "Refining"
+    },
+    "index": 130,
+    "usage": "微交互动效，支持透明叠加",
+    "controls": [
+      "text",
+      "detail",
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/refine.mp4",
+    "poster": "media/Frames/refine.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "refine",
+          "color": "#dddfff",
+          "text": "Generating",
+          "detail": "Refining"
+        }
+      ]
+    }
+  },
+  {
+    "id": "checklist",
+    "name": "回弹清单",
+    "group": "micro",
+    "alpha": true,
+    "reference": "https://reactbits.dev/micro/spring-check",
+    "keywords": "待办 勾选 划线 任务",
+    "defaults": {
+      "id": "checklist",
+      "color": "#ecff99"
+    },
+    "index": 131,
+    "usage": "微交互动效，支持透明叠加",
+    "controls": [
+      "items"
+    ],
+    "preview": "media/Clips/checklist.mp4",
+    "poster": "media/Frames/checklist.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "checklist",
+          "color": "#ecff99"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ticket",
+    "name": "撕开票根",
+    "group": "micro",
+    "alpha": true,
+    "reference": "https://reactbits.dev/micro/tear-ticket",
+    "keywords": "撕纸 票券 标题 活动 邀请",
+    "defaults": {
+      "id": "ticket",
+      "color": "#f7a86e",
+      "text": "Light Studies",
+      "detail": "ADMIT ONE"
+    },
+    "index": 132,
+    "usage": "微交互动效，支持透明叠加",
+    "controls": [
+      "text",
+      "detail",
+      "images",
+      "sourceStart",
+      "amount"
+    ],
+    "preview": "media/Clips/ticket.mp4",
+    "poster": "media/Frames/ticket.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "ticket",
+          "color": "#f7a86e",
+          "text": "Light Studies",
+          "detail": "ADMIT ONE"
+        }
+      ]
+    }
+  },
+  {
+    "id": "peel",
+    "name": "贴纸卷边",
+    "group": "micro",
+    "alpha": true,
+    "reference": "https://reactbits.dev/animations/sticker-peel",
+    "keywords": "标签 纸张 贴纸 翻页",
+    "defaults": {
+      "id": "peel",
+      "color": "#603bff",
+      "text": "NEW"
+    },
+    "index": 133,
+    "usage": "微交互动效，支持透明叠加",
+    "controls": [
+      "text"
+    ],
+    "preview": "media/Clips/peel.mp4",
+    "poster": "media/Frames/peel.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "peel",
+          "color": "#603bff",
+          "text": "NEW"
+        }
+      ]
+    }
+  },
+  {
+    "id": "glow-mark",
+    "name": "辉光标志",
+    "group": "micro",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/horizonx-glow",
+    "keywords": "发光 标志 光晕 镭射 金属",
+    "defaults": {
+      "id": "glow-mark",
+      "color": "#749dff"
+    },
+    "index": 134,
+    "usage": "微交互动效，支持透明叠加",
+    "controls": [
+      "pointer"
+    ],
+    "preview": "media/Clips/glow-mark.mp4",
+    "poster": "media/Frames/glow-mark.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "glow-mark",
+          "color": "#749dff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rocker",
+    "name": "点阵拨杆",
+    "group": "micro",
+    "alpha": true,
+    "reference": "https://horizonx.so/tools/glyph-rocker",
+    "keywords": "立体 按钮 开关 模式 灯光",
+    "defaults": {
+      "id": "rocker",
+      "color": "#ffad40",
+      "text": "DAY",
+      "detail": "NIGHT"
+    },
+    "index": 135,
+    "usage": "微交互动效，支持透明叠加",
+    "controls": [
+      "text",
+      "detail",
+      "pointer"
+    ],
+    "preview": "media/Clips/rocker.mp4",
+    "poster": "media/Frames/rocker.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "rocker",
+          "color": "#ffad40",
+          "text": "DAY",
+          "detail": "NIGHT"
+        }
+      ]
+    }
+  },
+  {
+    "id": "spotlight",
+    "name": "追踪聚光",
+    "group": "annotation",
+    "alpha": true,
+    "keywords": "局部 高亮 镂空 聚焦 引导 标注",
+    "defaults": {
+      "id": "spotlight",
+      "color": "#fff0a6"
+    },
+    "index": 136,
+    "usage": "pointer 控制高亮位置，size 为半径",
+    "controls": [
+      "size",
+      "pointer"
+    ],
+    "preview": "media/Clips/spotlight.mp4",
+    "poster": "media/Frames/spotlight.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "spotlight",
+          "color": "#fff0a6"
+        }
+      ]
+    }
+  },
+  {
+    "id": "snippet",
+    "name": "逐行代码",
+    "group": "annotation",
+    "alpha": true,
+    "keywords": "讲解 编程 代码 高亮 行号 片段",
+    "defaults": {
+      "id": "snippet",
+      "color": "#baff97",
+      "text": "motion.ts"
+    },
+    "index": 137,
+    "usage": "items 指定每行代码，text 指定文件名",
+    "controls": [
+      "text",
+      "items"
+    ],
+    "preview": "media/Clips/snippet.mp4",
+    "poster": "media/Frames/snippet.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "snippet",
+          "color": "#baff97",
+          "text": "motion.ts"
+        }
+      ]
+    }
+  },
+  {
+    "id": "quote",
+    "name": "引文摘录",
+    "group": "annotation",
+    "alpha": true,
+    "keywords": "评语 摘录 来源 名言 引用",
+    "defaults": {
+      "id": "quote",
+      "color": "#ff7133",
+      "text": "好镜头，有呼吸。",
+      "detail": "导演手记"
+    },
+    "index": 138,
+    "usage": "口播标注，适合透明叠加在视频素材上",
+    "controls": [
+      "text",
+      "detail"
+    ],
+    "preview": "media/Clips/quote.mp4",
+    "poster": "media/Frames/quote.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "quote",
+          "color": "#ff7133",
+          "text": "好镜头，有呼吸。",
+          "detail": "导演手记"
+        }
+      ]
+    }
+  },
+  {
+    "id": "karaoke",
+    "name": "逐词填色",
+    "group": "annotation",
+    "alpha": true,
+    "keywords": "歌词 滚动 字幕 对齐 节拍 跟唱",
+    "defaults": {
+      "id": "karaoke",
+      "color": "#eaff42",
+      "text": "让 画面 跟上 你的 节奏"
+    },
+    "index": 139,
+    "usage": "items 指定逐词分组，或按 text 空格分组。starts 指定起点，ends 可指定每词结束。",
+    "controls": [
+      "text",
+      "captionStyle",
+      "items",
+      "ends",
+      "starts",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/karaoke.mp4",
+    "poster": "media/Frames/karaoke.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "karaoke",
+          "color": "#eaff42",
+          "text": "让 画面 跟上 你的 节奏"
+        }
+      ]
+    }
+  },
+  {
+    "id": "measure",
+    "name": "尺寸引线",
+    "group": "annotation",
+    "alpha": true,
+    "keywords": "尺寸 线段 间距 测量 标注",
+    "defaults": {
+      "id": "measure",
+      "color": "#ff743c",
+      "text": "720 px"
+    },
+    "index": 140,
+    "usage": "dx dy 为长度与方向分量，text 指定显示读数",
+    "controls": [
+      "text",
+      "dx",
+      "dy"
+    ],
+    "preview": "media/Clips/measure.mp4",
+    "poster": "media/Frames/measure.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "measure",
+          "color": "#ff743c",
+          "text": "720 px"
+        }
+      ]
+    }
+  },
+  {
+    "id": "loupe",
+    "name": "跟随放大窗",
+    "group": "annotation",
+    "alpha": true,
+    "keywords": "放大 讲解 截图 鼠标 细节 特写",
+    "defaults": {
+      "id": "loupe",
+      "color": "#eff5ff"
+    },
+    "index": 141,
+    "usage": "同源放大窗。把同一个视频同时传到 footage 与此层，用 pointer 跟随细节",
+    "controls": [
+      "images",
+      "sourceStart",
+      "size",
+      "amount",
+      "pointer"
+    ],
+    "preview": "media/Clips/loupe.mp4",
+    "poster": "media/Frames/loupe.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "loupe",
+          "color": "#eff5ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "thread",
+    "name": "对话气泡",
+    "group": "annotation",
+    "alpha": true,
+    "keywords": "消息 聊天 反馈 对话 旁白",
+    "defaults": {
+      "id": "thread",
+      "color": "#366aff"
+    },
+    "index": 142,
+    "usage": "口播标注，适合透明叠加在视频素材上",
+    "controls": [
+      "items"
+    ],
+    "preview": "media/Clips/thread.mp4",
+    "poster": "media/Frames/thread.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "thread",
+          "color": "#366aff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "torn",
+    "name": "撕纸花字",
+    "group": "annotation",
+    "alpha": true,
+    "keywords": "纸张 拼贴 手帐 记号 重点",
+    "defaults": {
+      "id": "torn",
+      "color": "#ffd63e",
+      "text": "保留一点意外"
+    },
+    "index": 143,
+    "usage": "口播标注，适合透明叠加在视频素材上",
+    "controls": [
+      "text",
+      "size"
+    ],
+    "preview": "media/Clips/torn.mp4",
+    "poster": "media/Frames/torn.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "torn",
+          "color": "#ffd63e",
+          "text": "保留一点意外"
+        }
+      ]
+    }
+  },
+  {
+    "id": "edit-track",
+    "name": "剪辑时间线",
+    "group": "annotation",
+    "alpha": true,
+    "keywords": "剪辑 轨道 切点 视频 进度 编排",
+    "defaults": {
+      "id": "edit-track",
+      "color": "#ae9cfa"
+    },
+    "index": 144,
+    "usage": "items 剪辑名，values 片段时长，images 缩略图。波形为示意",
+    "controls": [
+      "images",
+      "sourceStart",
+      "items",
+      "values"
+    ],
+    "preview": "media/Clips/edit-track.mp4",
+    "poster": "media/Frames/edit-track.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "edit-track",
+          "color": "#ae9cfa"
+        }
+      ]
+    }
+  },
+  {
+    "id": "caldera",
+    "name": "熔金海平线",
+    "group": "cinema",
+    "alpha": false,
+    "keywords": "海洋 日落 巨星 光晕 远山 气氛 史诗 揭幕",
+    "defaults": {
+      "id": "caldera",
+      "color": "#ff883d"
+    },
+    "index": 145,
+    "usage": "程序化场景或透明光效，使用强度、时间和镜头构图",
+    "controls": [
+      "seed",
+      "intensity",
+      "pointer"
+    ],
+    "preview": "media/Clips/caldera.mp4",
+    "poster": "media/Frames/caldera.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "caldera",
+          "color": "#ff883d"
+        }
+      ]
+    }
+  },
+  {
+    "id": "monument",
+    "name": "光门遗迹",
+    "group": "cinema",
+    "alpha": false,
+    "keywords": "建筑 巨构 拱门 镜面 雾 纵深 片头",
+    "defaults": {
+      "id": "monument",
+      "color": "#ff7536"
+    },
+    "index": 146,
+    "usage": "程序化场景或透明光效，使用强度、时间和镜头构图",
+    "controls": [
+      "seed",
+      "intensity",
+      "pointer"
+    ],
+    "preview": "media/Clips/monument.mp4",
+    "poster": "media/Frames/monument.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "monument",
+          "color": "#ff7536"
+        }
+      ]
+    }
+  },
+  {
+    "id": "iris-drive",
+    "name": "微距镜组",
+    "group": "cinema",
+    "alpha": false,
+    "keywords": "摄影机 光圈 快门 机械 镀膜 镜头",
+    "defaults": {
+      "id": "iris-drive",
+      "color": "#72c6ff"
+    },
+    "index": 147,
+    "usage": "程序化场景或透明光效，使用强度、时间和镜头构图",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/iris-drive.mp4",
+    "poster": "media/Frames/iris-drive.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "iris-drive",
+          "color": "#72c6ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "photon",
+    "name": "光纤声场",
+    "group": "cinema",
+    "alpha": false,
+    "keywords": "流线 振幅 能量 声音 波形 声轨",
+    "defaults": {
+      "id": "photon",
+      "color": "#ff6731"
+    },
+    "index": 148,
+    "usage": "程序化场景或透明光效，使用强度、时间和镜头构图",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/photon.mp4",
+    "poster": "media/Frames/photon.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "photon",
+          "color": "#ff6731"
+        }
+      ]
+    }
+  },
+  {
+    "id": "wafer",
+    "name": "硅片城市",
+    "group": "cinema",
+    "alpha": false,
+    "keywords": "芯片 电路 AI 处理器 推理 运算",
+    "defaults": {
+      "id": "wafer",
+      "color": "#62ccff"
+    },
+    "index": 149,
+    "usage": "程序化场景或透明光效，使用强度、时间和镜头构图",
+    "controls": [
+      "seed",
+      "intensity",
+      "pointer"
+    ],
+    "preview": "media/Clips/wafer.mp4",
+    "poster": "media/Frames/wafer.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "wafer",
+          "color": "#62ccff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "meridian",
+    "name": "行星晨昏线",
+    "group": "cinema",
+    "alpha": false,
+    "keywords": "弧光 星球 太空 轨道 史诗 大气层",
+    "defaults": {
+      "id": "meridian",
+      "color": "#ff9949"
+    },
+    "index": 150,
+    "usage": "程序化场景或透明光效，使用强度、时间和镜头构图",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/meridian.mp4",
+    "poster": "media/Frames/meridian.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "meridian",
+          "color": "#ff9949"
+        }
+      ]
+    }
+  },
+  {
+    "id": "streak",
+    "name": "横向镜头光斑",
+    "group": "cinema",
+    "alpha": true,
+    "keywords": "炫光 镜头 光晕 光斑 变形宽银幕 叠加",
+    "defaults": {
+      "id": "streak",
+      "color": "#ffac63"
+    },
+    "index": 151,
+    "usage": "程序化场景或透明光效，使用强度、时间和镜头构图",
+    "controls": [
+      "seed",
+      "intensity",
+      "pointer"
+    ],
+    "preview": "media/Clips/streak.mp4",
+    "poster": "media/Frames/streak.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "streak",
+          "color": "#ffac63"
+        }
+      ]
+    }
+  },
+  {
+    "id": "luma-dust",
+    "name": "焦外浮尘",
+    "group": "cinema",
+    "alpha": true,
+    "keywords": "景深 粉尘 漂浮 散景 空气 微粒",
+    "defaults": {
+      "id": "luma-dust",
+      "color": "#ffda9c"
+    },
+    "index": 152,
+    "usage": "程序化场景或透明光效，使用强度、时间和镜头构图",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/luma-dust.mp4",
+    "poster": "media/Frames/luma-dust.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "luma-dust",
+          "color": "#ffda9c"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gobo",
+    "name": "遮扉光影",
+    "group": "cinema",
+    "alpha": true,
+    "keywords": "窗影 投影 明暗 光栅 斜光 氛围",
+    "defaults": {
+      "id": "gobo",
+      "color": "#ffc992"
+    },
+    "index": 153,
+    "usage": "程序化场景或透明光效，使用强度、时间和镜头构图",
+    "controls": [
+      "seed",
+      "intensity"
+    ],
+    "preview": "media/Clips/gobo.mp4",
+    "poster": "media/Frames/gobo.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "gobo",
+          "color": "#ffc992"
+        }
+      ]
+    }
+  },
+  {
+    "id": "workstation",
+    "name": "悬浮桌面窗",
+    "group": "stage",
+    "alpha": true,
+    "keywords": "录屏 软件 教程 浏览器 容器",
+    "defaults": {
+      "id": "workstation",
+      "color": "#afcfff",
+      "text": "Workspace"
+    },
+    "index": 154,
+    "usage": "桌面窗，slot 0 装入子时间线。box 为内容尺寸",
+    "controls": [
+      "text",
+      "images",
+      "sourceStart",
+      "layers",
+      "camera",
+      "box",
+      "pointer"
+    ],
+    "preview": "media/Clips/workstation.mp4",
+    "poster": "media/Frames/workstation.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "workstation",
+          "color": "#afcfff",
+          "text": "Workspace"
+        }
+      ]
+    }
+  },
+  {
+    "id": "handset",
+    "name": "钛边移动屏",
+    "group": "stage",
+    "alpha": true,
+    "keywords": "手机 竖屏 演示 产品 容器",
+    "defaults": {
+      "id": "handset",
+      "color": "#b4ccf8"
+    },
+    "index": 155,
+    "usage": "移动屏，slot 0 按纵向容器重新排版",
+    "controls": [
+      "images",
+      "sourceStart",
+      "layers",
+      "camera",
+      "box",
+      "pointer"
+    ],
+    "preview": "media/Clips/handset.mp4",
+    "poster": "media/Frames/handset.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "handset",
+          "color": "#b4ccf8"
+        }
+      ]
+    }
+  },
+  {
+    "id": "duet",
+    "name": "主辅画中画",
+    "group": "stage",
+    "alpha": true,
+    "keywords": "口播 录屏 双路 分屏 主讲 画中画",
+    "defaults": {
+      "id": "duet",
+      "color": "#ff7b36"
+    },
+    "index": 156,
+    "usage": "主画面和圆形画中画，slot 0 和 1",
+    "controls": [
+      "images",
+      "sourceStart",
+      "layers",
+      "camera",
+      "box"
+    ],
+    "preview": "media/Clips/duet.mp4",
+    "poster": "media/Frames/duet.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "duet",
+          "color": "#ff7b36"
+        }
+      ]
+    }
+  },
+  {
+    "id": "triptych",
+    "name": "三联分镜",
+    "group": "stage",
+    "alpha": true,
+    "keywords": "分栏 竖画幅 三屏 对比 作品",
+    "defaults": {
+      "id": "triptych",
+      "color": "#f6e4c5"
+    },
+    "index": 157,
+    "usage": "slot 0、1、2 三联分屏，自动适配横竖版",
+    "controls": [
+      "images",
+      "sourceStart",
+      "layers",
+      "camera",
+      "box"
+    ],
+    "preview": "media/Clips/triptych.mp4",
+    "poster": "media/Frames/triptych.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "triptych",
+          "color": "#f6e4c5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "planes",
+    "name": "分层解构",
+    "group": "stage",
+    "alpha": true,
+    "keywords": "爆炸图 图层 结构 拆解 立体",
+    "defaults": {
+      "id": "planes",
+      "color": "#9fd8ff"
+    },
+    "index": 158,
+    "usage": "三个图层分开和聚合，slot 0–2 从后往前，items 为图层名",
+    "controls": [
+      "items",
+      "images",
+      "sourceStart",
+      "layers",
+      "camera",
+      "box",
+      "pointer"
+    ],
+    "preview": "media/Clips/planes.mp4",
+    "poster": "media/Frames/planes.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "planes",
+          "color": "#9fd8ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "flywall",
+    "name": "透视影廊",
+    "group": "stage",
+    "alpha": true,
+    "keywords": "样片 作品 纵深 飞越 并行 多画幅",
+    "defaults": {
+      "id": "flywall",
+      "color": "#ff9447"
+    },
+    "index": 159,
+    "usage": "多素材透视墙，传入 images 数组",
+    "controls": [
+      "images",
+      "sourceStart",
+      "pointer"
+    ],
+    "preview": "media/Clips/flywall.mp4",
+    "poster": "media/Frames/flywall.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "flywall",
+          "color": "#ff9447"
+        }
+      ]
+    }
+  },
+  {
+    "id": "portal",
+    "name": "圆形景窗",
+    "group": "stage",
+    "alpha": true,
+    "keywords": "遮罩 开孔 局部 重点 容器",
+    "defaults": {
+      "id": "portal",
+      "color": "#f9d7a4"
+    },
+    "index": 160,
+    "usage": "圆形遮罩，slot 0 装入任意图层",
+    "controls": [
+      "images",
+      "sourceStart",
+      "layers",
+      "camera",
+      "box"
+    ],
+    "preview": "media/Clips/portal.mp4",
+    "poster": "media/Frames/portal.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "portal",
+          "color": "#f9d7a4"
+        }
+      ]
+    }
+  },
+  {
+    "id": "louvers",
+    "name": "翻棱屏风",
+    "group": "stage",
+    "alpha": true,
+    "keywords": "立体 翻面 双素材 揭示 转场",
+    "defaults": {
+      "id": "louvers",
+      "color": "#acc8ff"
+    },
+    "index": 161,
+    "usage": "两路图片或视频，按片段进度翻面",
+    "controls": [
+      "images",
+      "sourceStart",
+      "box"
+    ],
+    "preview": "media/Clips/louvers.mp4",
+    "poster": "media/Frames/louvers.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "louvers",
+          "color": "#acc8ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "proof-sheet",
+    "name": "底片接触印样",
+    "group": "stage",
+    "alpha": true,
+    "keywords": "胶片 档案 取景 剪辑 作品集",
+    "defaults": {
+      "id": "proof-sheet",
+      "color": "#ffaa56",
+      "text": "FRAME STUDIES"
+    },
+    "index": 162,
+    "usage": "按顺序展示图片或视频列表",
+    "controls": [
+      "text",
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/proof-sheet.mp4",
+    "poster": "media/Frames/proof-sheet.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "proof-sheet",
+          "color": "#ffaa56",
+          "text": "FRAME STUDIES"
+        }
+      ]
+    }
+  },
+  {
+    "id": "token-stream",
+    "name": "分词流",
+    "group": "intelligence",
+    "alpha": true,
+    "keywords": "token 拆词 AI 输入 生成 语言模型",
+    "defaults": {
+      "id": "token-stream",
+      "color": "#6f9fff",
+      "text": "The light bends around us."
+    },
+    "index": 163,
+    "usage": "items 指定分词，values 可给定真实 token ID。未给时仅按字词示意",
+    "controls": [
+      "text",
+      "items",
+      "values"
+    ],
+    "preview": "media/Clips/token-stream.mp4",
+    "poster": "media/Frames/token-stream.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "token-stream",
+          "color": "#6f9fff",
+          "text": "The light bends around us."
+        }
+      ]
+    }
+  },
+  {
+    "id": "retrieval",
+    "name": "语义邻域",
+    "group": "intelligence",
+    "alpha": true,
+    "keywords": "向量检索 RAG 相似度 空间 召回",
+    "defaults": {
+      "id": "retrieval",
+      "color": "#ff963e",
+      "text": "光的折射"
+    },
+    "index": 164,
+    "usage": "items 为文档名，values 为对应相似度，0–1。点云为示意",
+    "controls": [
+      "text",
+      "items",
+      "values"
+    ],
+    "preview": "media/Clips/retrieval.mp4",
+    "poster": "media/Frames/retrieval.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "retrieval",
+          "color": "#ff963e",
+          "text": "光的折射"
+        }
+      ]
+    }
+  },
+  {
+    "id": "attention",
+    "name": "词间注意力",
+    "group": "intelligence",
+    "alpha": true,
+    "keywords": "注意力 矩阵 模型 多头 关联",
+    "defaults": {
+      "id": "attention",
+      "color": "#c7abff"
+    },
+    "index": 165,
+    "usage": "items 为词，values 按行展开 N×N 权重，0–1",
+    "controls": [
+      "items",
+      "values"
+    ],
+    "preview": "media/Clips/attention.mp4",
+    "poster": "media/Frames/attention.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "attention",
+          "color": "#c7abff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "branch",
+    "name": "分支决策",
+    "group": "intelligence",
+    "alpha": true,
+    "keywords": "思维树 并行 Agent 分叉 流程",
+    "defaults": {
+      "id": "branch",
+      "color": "#75e1cf",
+      "text": "Agent"
+    },
+    "index": 166,
+    "usage": "技术讲解图解，替换示例数据与术语",
+    "controls": [
+      "text",
+      "items"
+    ],
+    "preview": "media/Clips/branch.mp4",
+    "poster": "media/Frames/branch.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "branch",
+          "color": "#75e1cf",
+          "text": "Agent"
+        }
+      ]
+    }
+  },
+  {
+    "id": "patch",
+    "name": "代码改动对照",
+    "group": "intelligence",
+    "alpha": true,
+    "keywords": "程序 diff 开发 改动 前后",
+    "defaults": {
+      "id": "patch",
+      "color": "#80ebbb",
+      "text": "cut.ts"
+    },
+    "index": 167,
+    "usage": "items 各行以 + 或 - 开头显示增删",
+    "controls": [
+      "text",
+      "items"
+    ],
+    "preview": "media/Clips/patch.mp4",
+    "poster": "media/Frames/patch.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "patch",
+          "color": "#80ebbb",
+          "text": "cut.ts"
+        }
+      ]
+    }
+  },
+  {
+    "id": "context",
+    "name": "上下文容量",
+    "group": "intelligence",
+    "alpha": true,
+    "keywords": "token 上下文 预算 占用 容量",
+    "defaults": {
+      "id": "context",
+      "color": "#ffc379",
+      "text": "Context",
+      "detail": "tokens"
+    },
+    "index": 168,
+    "usage": "items 和 values 为分组与用量，amount 为容量上限",
+    "controls": [
+      "text",
+      "detail",
+      "items",
+      "values",
+      "amount"
+    ],
+    "preview": "media/Clips/context.mp4",
+    "poster": "media/Frames/context.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "context",
+          "color": "#ffc379",
+          "text": "Context",
+          "detail": "tokens"
+        }
+      ]
+    }
+  },
+  {
+    "id": "citation",
+    "name": "文献批注",
+    "group": "intelligence",
+    "alpha": true,
+    "keywords": "文章 论文 出处 参考文献 引用 高亮",
+    "defaults": {
+      "id": "citation",
+      "color": "#ff7a42",
+      "text": "由时间驱动每一帧。",
+      "detail": "Forma  /  制作手记"
+    },
+    "index": 169,
+    "usage": "技术讲解图解，替换示例数据与术语",
+    "controls": [
+      "text",
+      "detail",
+      "items",
+      "amount"
+    ],
+    "preview": "media/Clips/citation.mp4",
+    "poster": "media/Frames/citation.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "citation",
+          "color": "#ff7a42",
+          "text": "由时间驱动每一帧。",
+          "detail": "Forma  /  制作手记"
+        }
+      ]
+    }
+  },
+  {
+    "id": "benchmark",
+    "name": "区间对照",
+    "group": "intelligence",
+    "alpha": true,
+    "keywords": "评测 误差线 对比 差异 数据",
+    "defaults": {
+      "id": "benchmark",
+      "color": "#ff9260",
+      "text": "Latency",
+      "detail": "ms"
+    },
+    "index": 170,
+    "usage": "values 按 [均值,误差,均值,误差,…] 排列，amount 可指定量程",
+    "controls": [
+      "text",
+      "detail",
+      "items",
+      "values",
+      "amount"
+    ],
+    "preview": "media/Clips/benchmark.mp4",
+    "poster": "media/Frames/benchmark.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "benchmark",
+          "color": "#ff9260",
+          "text": "Latency",
+          "detail": "ms"
+        }
+      ]
+    }
+  },
+  {
+    "id": "equation",
+    "name": "公式推导",
+    "group": "intelligence",
+    "alpha": true,
+    "keywords": "数学 演算 公式 计算 讲解",
+    "defaults": {
+      "id": "equation",
+      "color": "#9cbcff",
+      "text": "Frame rate"
+    },
+    "index": 171,
+    "usage": "items 每项是一行推导，按顺序过渡",
+    "controls": [
+      "text",
+      "items"
+    ],
+    "preview": "media/Clips/equation.mp4",
+    "poster": "media/Frames/equation.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "equation",
+          "color": "#9cbcff",
+          "text": "Frame rate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "verbatim",
+    "name": "声纹游标",
+    "group": "editorial",
+    "alpha": true,
+    "keywords": "音频 口播 波形 振幅 节奏 音轨",
+    "defaults": {
+      "id": "verbatim",
+      "color": "#ff7f37",
+      "text": "VOICE"
+    },
+    "index": 172,
+    "usage": "wave 指定音频或视频文件，可用 waveStart 截取，或给定 bars 振幅数组",
+    "controls": [
+      "text",
+      "bars",
+      "wave",
+      "waveStart",
+      "values"
+    ],
+    "preview": "media/Clips/verbatim.mp4",
+    "poster": "media/Frames/verbatim.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "verbatim",
+          "color": "#ff7f37",
+          "text": "VOICE"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jumpcut",
+    "name": "停顿折叠",
+    "group": "editorial",
+    "alpha": true,
+    "keywords": "静音 停顿 口播 折叠 剪辑 音轨",
+    "defaults": {
+      "id": "jumpcut",
+      "color": "#ff6641"
+    },
+    "index": 173,
+    "usage": "可视化压缩，starts 为停顿起止秒数。实际去停顿用项目剪辑表",
+    "controls": [
+      "bars",
+      "wave",
+      "waveStart",
+      "values",
+      "starts"
+    ],
+    "preview": "media/Clips/jumpcut.mp4",
+    "poster": "media/Frames/jumpcut.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "jumpcut",
+          "color": "#ff6641"
+        }
+      ]
+    }
+  },
+  {
+    "id": "pursuit",
+    "name": "随动定位框",
+    "group": "editorial",
+    "alpha": true,
+    "keywords": "标注 追踪 角标 坐标 定位",
+    "defaults": {
+      "id": "pursuit",
+      "color": "#c5ff54",
+      "text": "TRACK"
+    },
+    "index": 174,
+    "usage": "pointer 为追踪坐标关键帧，box 为框大小",
+    "controls": [
+      "text",
+      "box",
+      "pointer"
+    ],
+    "preview": "media/Clips/pursuit.mp4",
+    "poster": "media/Frames/pursuit.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "pursuit",
+          "color": "#c5ff54",
+          "text": "TRACK"
+        }
+      ]
+    }
+  },
+  {
+    "id": "inflect",
+    "name": "重音切片",
+    "group": "editorial",
+    "alpha": true,
+    "keywords": "双语 花字 强调 动态标题 口播",
+    "defaults": {
+      "id": "inflect",
+      "color": "#ff6037",
+      "text": "让重点浮现",
+      "detail": "EMPHASIS"
+    },
+    "index": 175,
+    "usage": "录屏、口播和剪辑动效",
+    "controls": [
+      "text",
+      "detail",
+      "amount",
+      "size",
+      "weight"
+    ],
+    "preview": "media/Clips/inflect.mp4",
+    "poster": "media/Frames/inflect.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "inflect",
+          "color": "#ff6037",
+          "text": "让重点浮现",
+          "detail": "EMPHASIS"
+        }
+      ]
+    }
+  },
+  {
+    "id": "progress-line",
+    "name": "章节导航条",
+    "group": "editorial",
+    "alpha": true,
+    "keywords": "分段 章节 进度 导航 时间",
+    "defaults": {
+      "id": "progress-line",
+      "color": "#ffc163"
+    },
+    "index": 176,
+    "usage": "starts 从 0 开始，逐项给定章节起点",
+    "controls": [
+      "items",
+      "starts"
+    ],
+    "preview": "media/Clips/progress-line.mp4",
+    "poster": "media/Frames/progress-line.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "progress-line",
+          "color": "#ffc163"
+        }
+      ]
+    }
+  },
+  {
+    "id": "locator",
+    "name": "航线地图",
+    "group": "editorial",
+    "alpha": true,
+    "keywords": "地图 出发点 到达 飞行 全球 连线",
+    "defaults": {
+      "id": "locator",
+      "color": "#ff8232",
+      "text": "Taipei",
+      "detail": "London"
+    },
+    "index": 177,
+    "usage": "values 为 [起点经度,纬度,终点经度,纬度]",
+    "controls": [
+      "text",
+      "detail",
+      "values"
+    ],
+    "preview": "media/Clips/locator.mp4",
+    "poster": "media/Frames/locator.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "locator",
+          "color": "#ff8232",
+          "text": "Taipei",
+          "detail": "London"
+        }
+      ]
+    }
+  },
+  {
+    "id": "end-roll",
+    "name": "滚动片尾",
+    "group": "editorial",
+    "alpha": true,
+    "keywords": "主创 制作人员 片尾 鸣谢 字幕",
+    "defaults": {
+      "id": "end-roll",
+      "color": "#ff7742",
+      "text": "CREDITS"
+    },
+    "index": 178,
+    "usage": "items 中职务与人名之间保留两个空格",
+    "controls": [
+      "text",
+      "items"
+    ],
+    "preview": "media/Clips/end-roll.mp4",
+    "poster": "media/Frames/end-roll.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "end-roll",
+          "color": "#ff7742",
+          "text": "CREDITS"
+        }
+      ]
+    }
+  },
+  {
+    "id": "redact",
+    "name": "跟随马赛克",
+    "group": "editorial",
+    "alpha": false,
+    "keywords": "隐私 遮挡 模糊 局部 像素 录屏",
+    "defaults": {
+      "id": "redact",
+      "color": "#ff895e"
+    },
+    "index": 179,
+    "usage": "在素材上按 pointer、box、size 移动像素化区域。仅用于视觉处理",
+    "controls": [
+      "images",
+      "sourceStart",
+      "box",
+      "size",
+      "pointer"
+    ],
+    "preview": "media/Clips/redact.mp4",
+    "poster": "media/Frames/redact.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "redact",
+          "color": "#ff895e"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cursor-zoom",
+    "name": "操作聚焦镜头",
+    "group": "editorial",
+    "alpha": false,
+    "keywords": "录屏 教程 光标 追随 放大 点击 演示",
+    "defaults": {
+      "id": "cursor-zoom",
+      "color": "#ff9254"
+    },
+    "index": 180,
+    "usage": "pointer 为操作位置，amount 为放大倍数，镜头自动避开边界",
+    "controls": [
+      "images",
+      "sourceStart",
+      "amount",
+      "pointer"
+    ],
+    "preview": "media/Clips/cursor-zoom.mp4",
+    "poster": "media/Frames/cursor-zoom.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "cursor-zoom",
+          "color": "#ff9254"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lens-stack",
+    "name": "电影镜组",
+    "group": "studio",
+    "alpha": true,
+    "keywords": "光圈 焦距 光学 爆炸图 对焦 镜头 产品",
+    "defaults": {
+      "id": "lens-stack",
+      "color": "#656aff",
+      "text": "FORMA    /    CINE",
+      "detail": "1 : 1.4     50 mm     Ø 82"
+    },
+    "index": 181,
+    "usage": "变焦镜头，text 与 detail 为刻字。rig.drive 调光圈，split 做拆解。",
+    "controls": [
+      "text",
+      "detail",
+      "rig",
+      "intensity",
+      "view",
+      "transparent"
+    ],
+    "preview": "media/Clips/lens-stack.mp4",
+    "poster": "media/Frames/lens-stack.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "lens-stack",
+          "color": "#656aff",
+          "text": "FORMA    /    CINE",
+          "detail": "1 : 1.4     50 mm     Ø 82"
+        }
+      ]
+    }
+  },
+  {
+    "id": "alloy-mark",
+    "name": "切削标记",
+    "group": "studio",
+    "alpha": true,
+    "keywords": "金属 品牌 标志 分解 组装 铭牌",
+    "defaults": {
+      "id": "alloy-mark",
+      "color": "#6654ff"
+    },
+    "index": 182,
+    "usage": "分层切削标。可传入 SVG 的闭合路径 svgPath，用 split 拆分镀层，sweep 转动反光条。",
+    "controls": [
+      "rig",
+      "intensity",
+      "view",
+      "svgPath",
+      "finish",
+      "transparent"
+    ],
+    "preview": "media/Clips/alloy-mark.mp4",
+    "poster": "media/Frames/alloy-mark.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "alloy-mark",
+          "color": "#6654ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "studio-key",
+    "name": "机械按键",
+    "group": "studio",
+    "alpha": true,
+    "keywords": "录制 触感 按压 键帽 开关",
+    "defaults": {
+      "id": "studio-key",
+      "color": "#ff361b",
+      "text": "REC"
+    },
+    "index": 183,
+    "usage": "按键机身，text 为键面短文字，drive 为压入程度。",
+    "controls": [
+      "text",
+      "rig",
+      "intensity",
+      "view",
+      "transparent"
+    ],
+    "preview": "media/Clips/studio-key.mp4",
+    "poster": "media/Frames/studio-key.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "studio-key",
+          "color": "#ff361b",
+          "text": "REC"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lamella",
+    "name": "扭转翼片",
+    "group": "studio",
+    "alpha": true,
+    "keywords": "鳍片 叶片 螺旋 铝合金 扭转 结构",
+    "defaults": {
+      "id": "lamella",
+      "color": "#7875ff"
+    },
+    "index": 184,
+    "usage": "117 片独立扭转翼片。drive 调整弯曲程度，split 张开叶片。",
+    "controls": [
+      "rig",
+      "intensity",
+      "view",
+      "transparent"
+    ],
+    "preview": "media/Clips/lamella.mp4",
+    "poster": "media/Frames/lamella.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "lamella",
+          "color": "#7875ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "arc-glass",
+    "name": "光学晶环",
+    "group": "studio",
+    "alpha": true,
+    "keywords": "玻璃 彩边 扭结 色散 反射 折射",
+    "defaults": {
+      "id": "arc-glass",
+      "color": "#6485ff"
+    },
+    "index": 185,
+    "usage": "封闭扭结。finish 支持 glass、chrome、ceramic。view=set 可观察机位。",
+    "controls": [
+      "rig",
+      "intensity",
+      "view",
+      "finish",
+      "transparent"
+    ],
+    "preview": "media/Clips/arc-glass.mp4",
+    "poster": "media/Frames/arc-glass.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "arc-glass",
+          "color": "#6485ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "filament",
+    "name": "发丝粒子",
+    "group": "studio",
+    "alpha": true,
+    "keywords": "毛丝 声音 汇聚 频谱 微粒 动态",
+    "defaults": {
+      "id": "filament",
+      "color": "#ad97ff"
+    },
+    "index": 186,
+    "usage": "18.9 万粒子。drive 从环形变为波形，split 控制扩散。",
+    "controls": [
+      "rig",
+      "intensity",
+      "transparent"
+    ],
+    "preview": "media/Clips/filament.mp4",
+    "poster": "media/Frames/filament.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": true,
+      "layers": [
+        {
+          "id": "filament",
+          "color": "#ad97ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "micro-slats",
+    "name": "翻片字幕",
+    "group": "studio",
+    "alpha": false,
+    "keywords": "点阵 像素 机械 阵列 翻牌 花字",
+    "defaults": {
+      "id": "micro-slats",
+      "color": "#eff1ff",
+      "text": "Forma"
+    },
+    "index": 187,
+    "usage": "4536 枚机械翻片，text 用短词。drive 从 0 到 1 汇成文字。",
+    "controls": [
+      "text",
+      "rig",
+      "intensity"
+    ],
+    "preview": "media/Clips/micro-slats.mp4",
+    "poster": "media/Frames/micro-slats.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "micro-slats",
+          "color": "#eff1ff",
+          "text": "Forma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vault",
+    "name": "动态影廊",
+    "group": "studio",
+    "alpha": false,
+    "keywords": "片库 预览 矩阵 影墙 飞行 织幕",
+    "defaults": {
+      "id": "vault",
+      "color": "#8599ff"
+    },
+    "index": 188,
+    "usage": "曲面屏幕阵列。images 传单张图片或视频图集。rig.atlas 设置列数与行数，默认 18 列 10 行。drive 控制弯曲。",
+    "controls": [
+      "rig",
+      "intensity",
+      "images",
+      "sourceStart"
+    ],
+    "preview": "media/Clips/vault.mp4",
+    "poster": "media/Frames/vault.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "vault",
+          "color": "#8599ff"
+        }
+      ]
+    }
+  },
+  {
+    "id": "drape",
+    "name": "流光帷幔",
+    "group": "studio",
+    "alpha": false,
+    "keywords": "波浪 布料 光感 渐变 颗粒 背景",
+    "defaults": {
+      "id": "drape",
+      "color": "#8062ff"
+    },
+    "index": 189,
+    "usage": "颗粒渐变折面，rig.sweep 改变走向，drive 控制波动，paper 切换亮底。",
+    "controls": [
+      "rig",
+      "intensity"
+    ],
+    "preview": "media/Clips/drape.mp4",
+    "poster": "media/Frames/drape.jpg",
+    "example": {
+      "duration": 4,
+      "alpha": false,
+      "layers": [
+        {
+          "id": "drape",
+          "color": "#8062ff"
+        }
+      ]
+    }
+  }
+]

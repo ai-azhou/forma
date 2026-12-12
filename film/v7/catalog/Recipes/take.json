@@ -1,0 +1,119 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "alloy-mark",
+      "color": "#ff7026",
+      "rig": {
+        "studio": "soft",
+        "ease": "continuous",
+        "grain": 0.009,
+        "bloom": 0.09,
+        "dolly": [
+          [
+            0,
+            2.6
+          ],
+          [
+            3,
+            5.2
+          ]
+        ],
+        "azimuth": [
+          [
+            0,
+            -57
+          ],
+          [
+            3,
+            59
+          ]
+        ],
+        "elevation": 7,
+        "iris": 0.4,
+        "split": 0,
+        "take": [
+          0,
+          3
+        ],
+        "sweep": [
+          [
+            0,
+            -1
+          ],
+          [
+            3,
+            1.3
+          ]
+        ]
+      },
+      "start": 0,
+      "duration": 1.5,
+      "finish": "ceramic"
+    },
+    {
+      "id": "alloy-mark",
+      "color": "#004eff",
+      "rig": {
+        "studio": "soft",
+        "ease": "continuous",
+        "grain": 0.009,
+        "bloom": 0.09,
+        "dolly": [
+          [
+            0,
+            2.6
+          ],
+          [
+            3,
+            5.2
+          ]
+        ],
+        "azimuth": [
+          [
+            0,
+            -57
+          ],
+          [
+            3,
+            59
+          ]
+        ],
+        "elevation": 7,
+        "iris": 0.4,
+        "split": 0,
+        "take": [
+          1.5,
+          3
+        ],
+        "sweep": [
+          [
+            0,
+            -1
+          ],
+          [
+            3,
+            1.3
+          ]
+        ]
+      },
+      "start": 1.5,
+      "duration": 1.5,
+      "finish": "ceramic"
+    }
+  ]
+}

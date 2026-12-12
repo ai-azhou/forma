@@ -1,0 +1,12 @@
+node_modules
+.venv
+.work
+lib
+dist
+output
+*.tgz
+.DS_Store
+
+film/v7/catalog/.tmp/
+__pycache__/
+*.pyc

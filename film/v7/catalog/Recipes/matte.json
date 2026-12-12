@@ -1,0 +1,49 @@
+{
+  "$schema": "../../../../agent/recipe.schema.json",
+  "duration": 3,
+  "fps": 24,
+  "width": 768,
+  "height": 432,
+  "background": "#0b0b10",
+  "design": {
+    "preset": "light-sans",
+    "weight": 365,
+    "face": "sans",
+    "tracking": -0.045,
+    "radius": 9,
+    "accent": "#c4ccff",
+    "ink": "#f6f5f9"
+  },
+  "layers": [
+    {
+      "id": "footage",
+      "images": [
+        "src/plates/cine144.jpg"
+      ]
+    },
+    {
+      "id": "footage",
+      "images": [
+        "src/plates/cine146.jpg"
+      ],
+      "matte": {
+        "shape": "iris",
+        "open": [
+          [
+            0,
+            0.12
+          ],
+          [
+            1.6,
+            0.76
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "feather": 7
+      }
+    }
+  ]
+}
